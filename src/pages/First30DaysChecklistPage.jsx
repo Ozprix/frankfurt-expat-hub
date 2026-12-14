@@ -9,6 +9,7 @@ import { downloadPDF } from '@/utils/pdfGenerator';
 import { schemaBreadcrumb, schemaHowTo } from '@/utils/structuredData';
 import { useRetentionState } from '@/hooks/useRetentionState';
 import { trackConversionEvent } from '@/utils/conversionTracking';
+import { trackChecklistExportInGA } from '@/utils/googleAnalytics';
 import { supabaseClient } from '@/config/supabaseClient';
 import InlinePartnerCallout from '@/components/InlinePartnerCallout';
 import { findChecklistPartnerSlug } from '@/utils/partnerReferrals';
@@ -48,6 +49,8 @@ const First30DaysChecklistPage = () => {
   const { saveChecklist, syncError } = useRetentionState();
   const checklistSlug = 'frankfurt-first-30-days';
   const [partners, setPartners] = React.useState([]);
+  const exportInProgress = React.useRef(false);
+  const [isExporting, setIsExporting] = React.useState(false);
 
   React.useEffect(() => {
     let cancelled = false;
@@ -84,6 +87,9 @@ const First30DaysChecklistPage = () => {
   }, [partners]);
 
   const exportChecklist = async () => {
+    if (exportInProgress.current) return;
+    exportInProgress.current = true;
+    setIsExporting(true);
     try {
       await downloadPDF({
         title: 'Frankfurt First 30 Days Checklist',
@@ -94,9 +100,13 @@ const First30DaysChecklistPage = () => {
           description: item.description,
         })),
       });
+      trackChecklistExportInGA(checklistSlug);
       void trackConversionEvent('checklist_export', { checklist: checklistSlug }, { userId: user?.id });
     } catch {
       toast({ title: 'Could not download the checklist', description: 'Try again, or use the checklist below.', variant: 'destructive' });
+    } finally {
+      exportInProgress.current = false;
+      setIsExporting(false);
     }
   };
 
@@ -182,10 +192,11 @@ const First30DaysChecklistPage = () => {
                 <button
                   type="button"
                   onClick={exportChecklist}
+                  disabled={isExporting}
                   className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-[#0f766e] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#115e59]"
                 >
                   <Download aria-hidden="true" className="h-4 w-4" />
-                  Download free PDF
+                  {isExporting ? 'Preparing PDF…' : 'Download free PDF'}
                 </button>
                 <button
                   type="button"

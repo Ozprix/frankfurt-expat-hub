@@ -2,15 +2,14 @@ import { useEffect, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import { hasConsent } from '@/utils/consent';
 
-// A GA4 measurement ID is a public browser identifier. Keeping an environment
-// override lets production use a different property without changing source.
-const MEASUREMENT_ID = import.meta.env.VITE_GA_MEASUREMENT_ID || 'G-1V4T4RGBME';
+import { GA_MEASUREMENT_ID as MEASUREMENT_ID } from '@/utils/googleAnalytics';
+
 const SCRIPT_ID = 'google-analytics-script';
 
 const removeAnalyticsCookies = () => {
   const expires = 'expires=Thu, 01 Jan 1970 00:00:00 GMT';
   const domain = window.location.hostname;
-  const names = ['_ga', `_ga_${MEASUREMENT_ID.replace('G-', '')}`];
+  const names = new Set(['_ga', `_ga_${MEASUREMENT_ID.replace('G-', '')}`, '_ga_1V4T4RGBME']);
   const domains = ['', `; domain=${domain}`, `; domain=.${domain}`];
   names.forEach((name) => domains.forEach((scope) => {
     document.cookie = `${name}=; ${expires}; path=/${scope}`;
