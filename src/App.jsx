@@ -9,6 +9,7 @@ import ScrollToTop from '@/components/ScrollToTop';
 import AnswerAttributionTracker from '@/components/AnswerAttributionTracker';
 import DatabaseErrorBoundary from '@/components/DatabaseErrorBoundary';
 import GoogleAnalytics from '@/components/GoogleAnalytics';
+import NotFoundPage from '@/pages/NotFoundPage';
 
 // Public Pages
 const HomePage = lazy(() => import('@/pages/HomePage'));
@@ -198,7 +199,7 @@ function App() {
                 <Route path="/admin/testing" element={<ProtectedAdminRoute><TestingDashboardPage /></ProtectedAdminRoute>} />
                 <Route path="/admin/analytics" element={<ProtectedAdminRoute><AnalyticsDashboardPage /></ProtectedAdminRoute>} />
 
-                <Route path="*" element={<Navigate to="/" replace />} />
+                <Route path="*" element={<NotFoundPage />} />
               </Route>
             </Routes>
           </Suspense>

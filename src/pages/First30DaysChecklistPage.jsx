@@ -83,46 +83,35 @@ const First30DaysChecklistPage = () => {
     }, {});
   }, [partners]);
 
-  const exportChecklist = () => {
-    downloadPDF({
-      title: 'Frankfurt First 30 Days Checklist',
-      category: 'Relocation',
-      description:
-        'A practical step-by-step guide to the most important tasks in your first 30 days in Frankfurt. Work through these in order for the smoothest possible start.',
-      tasks: first30DaysChecklist.map((item) => ({
-        title: `${item.title} (${item.dayRange})`,
-        description: item.description,
-      })),
-    });
+  const exportChecklist = async () => {
+    try {
+      await downloadPDF({
+        title: 'Frankfurt First 30 Days Checklist',
+        category: 'Relocation',
+        description: 'A practical step-by-step guide to the most important tasks in your first 30 days in Frankfurt.',
+        tasks: first30DaysChecklist.map((item) => ({
+          title: `${item.title} (${item.dayRange})`,
+          description: item.description,
+        })),
+      });
+      void trackConversionEvent('checklist_export', { checklist: checklistSlug }, { userId: user?.id });
+    } catch {
+      toast({ title: 'Could not download the checklist', description: 'Try again, or use the checklist below.', variant: 'destructive' });
+    }
   };
 
-  const handleGatedAction = (action) => {
+  const handleSaveChecklist = () => {
     if (!isAuthenticated) {
-      toast({
-        title: 'Create a free account',
-        description: `Sign up to ${action === 'save' ? 'save this checklist' : 'download the PDF'} and keep your Frankfurt setup progress in your dashboard.`,
-      });
+      navigate('/signup?next=%2Ffrankfurt-first-30-days-checklist');
       return;
     }
-
-    if (action === 'save') {
-      saveChecklist();
-      trackConversionEvent('checklist_save', { checklist: 'frankfurt-first-30-days' }, { userId: user?.id });
-      toast({
-        title: 'Checklist saved',
-        description: syncError
-          ? 'Saved locally for now. Cross-device sync will retry when the database is available.'
-          : 'Your First 30 Days checklist is available from your dashboard on signed-in devices.',
-      });
-      return;
-    }
-
-    exportChecklist();
-    trackConversionEvent('checklist_export', { checklist: 'frankfurt-first-30-days' }, { userId: user?.id });
-
+    saveChecklist();
+    void trackConversionEvent('checklist_save', { checklist: checklistSlug }, { userId: user?.id });
     toast({
-      title: 'Checklist exported',
-      description: 'Your PDF download has started.',
+      title: 'Checklist saved',
+      description: syncError
+        ? 'Saved locally for now. Cross-device sync will retry when the database is available.'
+        : 'Your First 30 Days checklist is available from your dashboard on signed-in devices.',
     });
   };
 
@@ -192,19 +181,19 @@ const First30DaysChecklistPage = () => {
               <div className="mt-7 flex flex-wrap gap-3">
                 <button
                   type="button"
-                  onClick={() => handleGatedAction('save')}
-                  className="inline-flex items-center gap-2 rounded-lg bg-[#0f766e] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#115e59]"
+                  onClick={exportChecklist}
+                  className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-[#0f766e] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#115e59]"
                 >
-                  <CheckCircle className="h-4 w-4" />
-                  Save to dashboard
+                  <Download aria-hidden="true" className="h-4 w-4" />
+                  Download free PDF
                 </button>
                 <button
                   type="button"
-                  onClick={() => handleGatedAction('export')}
-                  className="inline-flex items-center gap-2 rounded-lg border border-[#0f766e] bg-white px-5 py-3 text-sm font-bold text-[#0f766e] transition hover:bg-[#ecfdf5]"
+                  onClick={handleSaveChecklist}
+                  className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-[#0f766e] bg-white px-5 py-3 text-sm font-bold text-[#0f766e] transition hover:bg-[#ecfdf5]"
                 >
-                  <Download className="h-4 w-4" />
-                  Export checklist
+                  <CheckCircle aria-hidden="true" className="h-4 w-4" />
+                  Save to dashboard
                 </button>
                 <button
                   type="button"
@@ -221,7 +210,7 @@ const First30DaysChecklistPage = () => {
               <Lock className="h-6 w-6 text-[#0f766e]" />
               <h2 className="mt-4 text-xl font-black">Save progress with a free account</h2>
               <p className="mt-2 text-sm leading-relaxed text-[#475569]">
-                Browse the checklist publicly. Create an account to save completed steps, receive reminders,
+                Read or download the checklist without an account. Sign in to save completed steps, receive reminders,
                 and keep your Frankfurt setup organized.
               </p>
               <div className="mt-5 flex flex-wrap gap-3">
@@ -239,6 +228,18 @@ const First30DaysChecklistPage = () => {
                 </Link>
               </div>
             </aside>
+          </div>
+        </section>
+
+        <section id="housing-anmeldung" tabIndex={-1} aria-labelledby="housing-anmeldung-title" className="scroll-mt-24 border-y border-[#d7ddd3] bg-[#edf6f1] px-4 py-10 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-7xl">
+            <h2 id="housing-anmeldung-title" className="text-2xl font-black">Housing &amp; Anmeldung</h2>
+            <p className="mt-2 text-sm text-[#475569]">If your address is still uncertain, start here before you book or schedule registration.</p>
+            <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-3 text-sm font-bold text-[#0f675b]">
+              <li><a href="/answers/temporary-housing-anmeldung" className="underline underline-offset-4">Can I register from temporary housing?</a></li>
+              <li><Link to="/blog/anmeldung-frankfurt-checklist" className="underline underline-offset-4">What to bring for Frankfurt Anmeldung</Link></li>
+              <li><Link to="/directory/housing-relocation-frankfurt" className="underline underline-offset-4">Find English-speaking housing help</Link></li>
+            </ul>
           </div>
         </section>
 

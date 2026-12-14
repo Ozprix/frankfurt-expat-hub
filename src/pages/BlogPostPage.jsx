@@ -1,7 +1,8 @@
 import React from 'react';
 import SEOHead from '@/components/SEOHead';
+import NotFoundPage from '@/pages/NotFoundPage';
 import { schemaArticle, schemaHowTo } from '@/utils/structuredData';
-import { Link, Navigate, useParams } from 'react-router-dom';
+import { Link, useParams } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, CalendarDays } from '@/lib/icons';
 import { blogPosts as staticBlogPosts, getBlogPostBySlug } from '@/data/blogPosts';
 import { fetchPostBySlug, fetchAllPosts } from '@/services/contentful';
@@ -37,6 +38,7 @@ const BlogPostPage = () => {
   // Try Contentful first; fall back to static data
   React.useEffect(() => {
     let cancelled = false;
+    setPost(getBlogPostBySlug(slug));
     setLoadingPost(true);
     Promise.all([fetchPostBySlug(slug), fetchAllPosts()]).then(([ctfPost, ctfAll]) => {
       if (cancelled) return;
@@ -102,7 +104,7 @@ const BlogPostPage = () => {
   }
 
   if (!post) {
-    return <Navigate to="/blog" replace />;
+    return <NotFoundPage />;
   }
 
   const relatedPosts = getRelatedPosts(post, allPosts);
@@ -181,16 +183,16 @@ const BlogPostPage = () => {
                 <section className="rounded-xl border border-[#dbe1d8] bg-white p-6">
                   <h2 className="text-xl font-black text-[#0f172a]">Useful next steps</h2>
                   <div className="mt-4 grid gap-3 sm:grid-cols-2">
-                    {post.links.map((link) => (
-                      <Link
-                        key={`${link.href}-${link.label}`}
-                        to={link.href}
-                        className="inline-flex items-center justify-between gap-3 rounded-lg border border-[#e2e8f0] px-4 py-3 text-sm font-bold text-[#0f766e] transition hover:border-[#99f6e4] hover:bg-[#ecfdf5]"
-                      >
-                        {link.label}
-                        <ArrowRight className="h-4 w-4" />
-                      </Link>
-                    ))}
+                    {post.links.map((link) => {
+                      const linkClass = 'inline-flex items-center justify-between gap-3 rounded-lg border border-[#e2e8f0] px-4 py-3 text-sm font-bold text-[#0f766e] transition hover:border-[#99f6e4] hover:bg-[#ecfdf5]';
+                      const content = <>{link.label}<ArrowRight aria-hidden="true" className="h-4 w-4" /></>;
+                      const key = `${link.href}-${link.label}`;
+                      // Answers are prebuilt HTML, not React Router pages.
+                      if (link.href.startsWith('/answers/') || /^https?:\/\//i.test(link.href)) {
+                        return <a key={key} href={link.href} className={linkClass}>{content}</a>;
+                      }
+                      return <Link key={key} to={link.href} className={linkClass}>{content}</Link>;
+                    })}
                   </div>
                 </section>
               )}

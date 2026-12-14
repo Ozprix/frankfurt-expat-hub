@@ -1082,6 +1082,7 @@ export const blogPosts = [
       'How to check whether a furnished apartment, serviced flat, sublet, or temporary stay can be used for Anmeldung in Frankfurt.',
     category: 'Bureaucracy',
     date: '2026-04-16',
+    updatedAt: '2026-12-14',
     readingTime: '5 min read',
     imageUrl:
       'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1400&q=80',
@@ -1110,7 +1111,7 @@ export const blogPosts = [
     ],
     links: [
       { label: 'Open the First 30 Days checklist', href: '/frankfurt-first-30-days-checklist' },
-      { label: 'Ask the Anmeldung forum', href: '/forum/anmeldung' },
+      { label: 'Quick answer: temporary housing and Anmeldung', href: '/answers/temporary-housing-anmeldung' },
       { label: 'Browse housing support', href: '/directory/housing-relocation-frankfurt' },
     ],
   },
@@ -1283,6 +1284,7 @@ export const blogPosts = [
       'What to prepare before your Frankfurt registration appointment, from landlord confirmation to translated address details.',
     category: 'Bureaucracy',
     date: '2026-04-15',
+    updatedAt: '2026-12-14',
     readingTime: '5 min read',
     imageUrl:
       'https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1400&q=80',
@@ -1308,6 +1310,13 @@ export const blogPosts = [
         body:
           'Store the registration certificate safely. You may need it for banking, tax ID follow-up, health insurance, mobile contracts, and other first-month setup tasks.',
       },
+    ],
+    links: [
+      { label: 'Frankfurt First 30 Days Checklist', href: '/frankfurt-first-30-days-checklist' },
+      { label: 'Temporary housing and Anmeldung', href: '/answers/temporary-housing-anmeldung' },
+      { label: 'City of Frankfurt: registration of residence', href: 'https://frankfurt.de/english/service-and-city-hall/service-and-administration/municipal-offices/citizens-office-statistics-and-elections/our-services/registration-of-residence' },
+      { label: 'City of Frankfurt: confirmation from the landlord', href: 'https://frankfurt.de/english/service-and-city-hall/service-and-administration/municipal-offices/citizens-office-statistics-and-elections/our-services/confirmation-from-the-landlord' },
+      { label: 'City of Frankfurt: appointments', href: 'https://frankfurt.de/english/service-and-city-hall/service-and-administration/municipal-offices/citizens-office-statistics-and-elections/our-services/appointment-service' },
     ],
   },
   {

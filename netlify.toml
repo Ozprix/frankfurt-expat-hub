@@ -6,12 +6,6 @@
 [build.environment]
   NODE_VERSION = "20"
 
-# SPA fallback — all routes handled by React Router
-[[redirects]]
-  from   = "/*"
-  to     = "/index.html"
-  status = 200
-
 # Security headers
 [[headers]]
   for = "/*"

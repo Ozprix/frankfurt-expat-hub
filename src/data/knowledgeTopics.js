@@ -27,6 +27,11 @@ export const knowledgeTopics = [
     documents: ['Wohnungsgeberbestätigung / confirmation from the landlord, if registration is required', 'Passport or ID / Reisepass oder Ausweis'],
     sources: [{ title: 'Federal Registration Act §27: exemptions from registration duty', url: 'https://www.gesetze-im-internet.de/bmg/__27.html' }, { title: 'City of Frankfurt: Registration of residence', url: 'https://frankfurt.de/english/service-and-city-hall/service-and-administration/municipal-offices/citizens-office-statistics-and-elections/our-services/registration-of-residence' }],
     cta: { label: 'Open the First 30 Days checklist', path: '/frankfurt-first-30-days-checklist' },
+    relatedLinks: [
+      { label: 'Read the longer temporary housing guide', path: '/blog/anmeldung-temporary-housing-frankfurt' },
+      { label: 'Open the housing and Anmeldung checklist', path: '/frankfurt-first-30-days-checklist#housing-anmeldung' },
+    ],
+    updatedAt: '2026-12-14',
     lastVerified: '2026-08-11', nextReview: '2026-09-11',
   },
   {

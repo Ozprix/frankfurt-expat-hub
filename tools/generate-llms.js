@@ -25,14 +25,16 @@ const corePages = [
   {
     path: '/',
     title: 'Frankfurt Expat Services',
-    description: 'Free Frankfurt relocation tools, checklists, guides, forum access, and curated English-speaking service providers.',
+    description: 'A practical English-language starting point for Frankfurt housing, Anmeldung, and your first month.',
+    lastmod: '2026-12-14',
     changefreq: 'weekly',
     priority: '1.0',
   },
   {
     path: '/frankfurt-first-30-days-checklist',
     title: 'Frankfurt First 30 Days Checklist',
-    description: 'A practical first-month setup checklist for Anmeldung, tax ID, bank account, health insurance, housing, and everyday Frankfurt tasks.',
+    description: 'Read or download a free first-month checklist for Frankfurt housing, Anmeldung, tax ID, healthcare, and banking.',
+    lastmod: '2026-12-14',
     changefreq: 'weekly',
     priority: '0.9',
   },
@@ -193,6 +195,7 @@ function normalizePath(urlPath) {
 
 function toAbsoluteUrl(urlPath) {
   const normalized = normalizePath(urlPath);
+  if (normalized === '/answers') return `${BASE_URL}/answers/`;
   return normalized === '/' ? `${BASE_URL}/` : `${BASE_URL}${normalized}`;
 }
 
@@ -229,7 +232,7 @@ function getPublicPages() {
     description: post.description,
     changefreq: 'monthly',
     priority: ['Bureaucracy', 'Housing', 'Tax', 'Healthcare', 'Visa', 'Banking'].includes(post.category) ? '0.8' : '0.7',
-    lastmod: post.date,
+    lastmod: post.updatedAt || post.date,
   }));
 
   // A knowledge topic does not appear here until an editor has explicitly
@@ -245,7 +248,7 @@ function getPublicPages() {
       ? topic.cadence
       : 'monthly',
     priority: '0.8',
-    lastmod: topic.lastVerified || TODAY,
+    lastmod: topic.updatedAt || topic.lastVerified || TODAY,
     answer: topic,
   }));
 
@@ -341,6 +344,10 @@ function writeAnswerPages(pages) {
       `<li><a href="${escapeHtml(source.url)}" rel="noopener noreferrer">${escapeHtml(source.title || source.url)}</a></li>`
     )).join('');
     const steps = (answer.steps || []).map((step) => `<li>${escapeHtml(step)}</li>`).join('');
+    const related = (answer.relatedLinks || []).map(({ label, path: href }) => (
+      `<li><a href="${escapeHtml(href)}">${escapeHtml(label)}</a></li>`
+    )).join('');
+
     const documents = (answer.documents || []).map((document) => `<li>${escapeHtml(document)}</li>`).join('');
     const trackingPath = answer.cta
       ? `${answer.cta.path}${answer.cta.path.includes('?') ? '&' : '?'}source=answer_library&topic=${encodeURIComponent(answer.id)}&cta=${encodeURIComponent(answer.primaryCta || 'next_step')}`
@@ -378,7 +385,8 @@ function writeAnswerPages(pages) {
       <div class="card"><p class="meta"><strong>Last verified:</strong> ${escapeHtml(answer.lastVerified || page.lastmod)} &nbsp; <strong>Next review:</strong> ${escapeHtml(answer.nextReview || 'Scheduled editorial review')}</p></div>
       <h2>What to do</h2><ol>${steps}</ol>
       <h2>Documents and terms</h2><ul>${documents}</ul>
-      ${cta}
+      ${cta}${related ? `
+      <h2>Related Frankfurt guides</h2><ul>${related}</ul>` : ''}
       <h2>Official sources</h2>
       <ul>${sourceLinks}</ul>
       <p class="meta">This information is general guidance, not individual legal, tax, insurance, or medical advice. <a href="/contact">Report a correction</a>.</p>
@@ -393,11 +401,10 @@ function writeAnswerPages(pages) {
 
 function writeSitemap(pages) {
   const urlEntries = pages.map((page) => {
-    const lastmod = page.lastmod || TODAY;
     return [
       '  <url>',
       `    <loc>${escapeXml(toAbsoluteUrl(page.path))}</loc>`,
-      `    <lastmod>${escapeXml(lastmod)}</lastmod>`,
+      ...(page.lastmod ? [`    <lastmod>${escapeXml(page.lastmod)}</lastmod>`] : []),
       `    <changefreq>${escapeXml(page.changefreq)}</changefreq>`,
       `    <priority>${escapeXml(page.priority)}</priority>`,
       '  </url>',

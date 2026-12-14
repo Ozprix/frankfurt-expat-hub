@@ -13,7 +13,11 @@ const cleanPath = (pathname) => (pathname === '/' ? '/' : pathname.replace(/\/$/
 
 const sitemap = await readFile(path.join(root, 'public/sitemap.xml'), 'utf8');
 const routes = [...sitemap.matchAll(/<loc>https:\/\/frankfurtexpatservices\.com([^<]*)<\/loc>/g)]
-  .map((match) => cleanPath(match[1] || '/'));
+  .map((match) => cleanPath(match[1] || '/'))
+  // Answer pages are prebuilt files in public/answers; don't overwrite them.
+  .filter((route) => !/^\/answers(?:\/|$)/.test(route))
+  // Save the homepage last so Vite's previews never inherit its rendered meta.
+  .sort((a, b) => Number(a === '/') - Number(b === '/'));
 
 const server = await preview({ root, preview: { port: 4173, strictPort: true } });
 const baseUrl = server.resolvedUrls.local[0].replace(/\/$/, '');
@@ -40,7 +44,11 @@ for (const route of routes) {
     await page.goto(`${baseUrl}${route}`, { waitUntil: 'networkidle0', timeout: 30000 });
     // Helmet sets the canonical tag on every page; wait for it rather than a
     // blind delay, since render time varies per route.
-    await page.waitForSelector('link[rel="canonical"]', { timeout: 20000 });
+    await page.waitForFunction(
+      (expected) => document.querySelector('link[rel="canonical"]')?.href === expected,
+      { timeout: 20000 },
+      `https://frankfurtexpatservices.com${route}`,
+    );
     const html = `<!doctype html>\n${await page.evaluate(() => document.documentElement.outerHTML)}`;
     // Write /blog/x as blog/x.html, not blog/x/index.html: Netlify 301s the
     // folder form to a trailing slash, which made every sitemap URL redirect.

@@ -8,14 +8,12 @@ import CookieConsentBanner from '@/components/CookieConsentBanner';
 
 const footerLinks = [
   {
-    heading: 'Tools',
+    heading: 'Start Here',
     links: [
-      { label: 'Tax Calculator', to: '/tools#tax' },
-      { label: 'Checklist Tracker', to: '/frankfurt-first-30-days-checklist' },
-      { label: 'Currency Converter', to: '/tools#currency' },
-      { label: 'QR Code Generator', to: '/tools#qr' },
-      { label: 'Password Generator', to: '/tools#password' },
-      { label: 'Creator Taxes', to: '/creator-taxes' },
+      { label: 'First 30 Days Checklist', to: '/frankfurt-first-30-days-checklist' },
+      { label: 'Frankfurt Guides', to: '/blog' },
+      { label: 'Housing & Anmeldung', to: '/frankfurt-first-30-days-checklist#housing-anmeldung' },
+      { label: 'All Free Tools', to: '/tools' },
     ],
   },
   {
@@ -59,6 +57,7 @@ const Layout = ({ children }) => {
         isOpen={mobileMenuOpen}
         onClose={() => setMobileMenuOpen(false)}
         user={user}
+        isAuthenticated={isAuthenticated}
         isAdmin={isAdmin}
         logout={logout}
       />
@@ -85,8 +84,7 @@ const Layout = ({ children }) => {
               </Link>
 
 	              <p className="max-w-xs text-sm leading-relaxed text-[#94a3b8]">
-	                Free account tools and a vetted English-speaking service directory to help newcomers
-	                settle into Frankfurt with confidence.
+	                Practical English-language guides for your first weeks in Frankfurt, plus a directory of local help.
 	              </p>
 
               <div className="flex flex-wrap gap-2">
@@ -94,9 +92,9 @@ const Layout = ({ children }) => {
                   className="rounded-lg bg-[#0f766e] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#0d9488]">
                   Create Free Account
                 </Link>
-                <Link to="/tools"
+                <Link to="/frankfurt-first-30-days-checklist"
                   className="rounded-lg border border-[#1e3a35] px-4 py-2 text-xs font-bold text-[#cbd5e1] transition hover:border-[#0f766e] hover:text-white">
-                  Open Free Tools
+                  Open the free checklist
                 </Link>
               </div>
             </div>
