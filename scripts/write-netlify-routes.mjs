@@ -1,4 +1,4 @@
-import { copyFile, readFile, writeFile } from 'node:fs/promises';
+import { copyFile, readFile, unlink, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { createClient } from 'contentful';
 import { loadEnv } from 'vite';
@@ -34,7 +34,16 @@ for (const route of appRoutes) {
 }
 for (const [, url] of sitemap.matchAll(/<loc>https:\/\/frankfurtexpatservices\.com([^<]*)<\/loc>/g)) {
   const route = url.replace(/\/$/, '');
-  if (route && !/^\/answers(?:\/|$)/.test(route)) routes.add(route);
+  if (/^\/answers\/[a-z0-9-]+$/.test(route)) {
+    // Serve answer detail pages at their existing slashless canonical. Netlify
+    // normalizes a directory index to a trailing slash when no flat file
+    // exists. Keep the library itself as /answers/ and flatten only its details.
+    const directoryIndex = file(`dist${route}/index.html`);
+    await copyFile(directoryIndex, file(`dist${route}.html`));
+    await unlink(directoryIndex);
+  } else if (route && route !== '/answers') {
+    routes.add(route);
+  }
 }
 const isSlug = (slug) => typeof slug === 'string' && /^[a-z0-9][a-z0-9_-]*$/i.test(slug);
 for (const { slug } of blogPosts) {
