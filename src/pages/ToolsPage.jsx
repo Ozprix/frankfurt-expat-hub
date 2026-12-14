@@ -19,14 +19,12 @@ import {
   UserPlus,
 } from '@/lib/icons';
 import { useAuth } from '@/context/AuthContext';
+import SalaryCalculator2026 from '@/components/SalaryCalculator2026';
 import {
-  calculateGermanNetSalary,
   convertCurrency,
   currencyCodes,
   fallbackRates,
   formatCurrencyAmount,
-  formatEuro,
-  germanStates,
 } from '@/utils/publicTools';
 
 /* ─── shared field styles ─────────────────────────────────────────────────── */
@@ -74,161 +72,6 @@ const ChecklistLeadMagnet = () => (
     </div>
   </div>
 );
-
-/* ─── TAX CALCULATOR ──────────────────────────────────────────────────────── */
-const TaxCalculator = () => {
-  const [form, setForm] = useState({
-    gross: '3000',
-    period: 'month',
-    taxClass: '1',
-    churchTax: 'no',
-    state: 'Hessen',
-    age: '30',
-    children: 'no',
-    healthType: 'statutory',
-    healthExtra: '1.3',
-    pensionOption: 'statutory',
-    unemploymentOption: 'statutory',
-  });
-
-  const result = useMemo(() => calculateGermanNetSalary(form), [form]);
-
-  const update = (e) => {
-    const { name, value } = e.target;
-    setForm((prev) => {
-      if (name === 'healthType') {
-        return { ...prev, healthType: value, healthExtra: value === 'private' ? '450' : '1.3' };
-      }
-      return { ...prev, [name]: value };
-    });
-  };
-
-  return (
-    <div id="tax" className="rounded-2xl border border-[#dbe1d8] bg-white p-6 shadow-sm sm:p-8">
-      <div className="mb-6 flex items-start gap-3">
-        <div className="rounded-xl bg-[#ecfdf5] p-3 text-[#0f766e]">
-          <Calculator className="h-5 w-5" />
-        </div>
-        <div>
-          <h2 className="text-xl font-black">German Wage Tax Calculator</h2>
-          <p className="mt-0.5 text-sm text-[#64748b]">
-            Estimate monthly take-home pay from gross salary, tax class, and insurance setup.
-          </p>
-        </div>
-      </div>
-
-      <p className="mb-6 rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm text-amber-950">
-        <strong>Illustrative estimate based on 2025 assumptions.</strong>{' '}
-        Do not use this estimate for a 2026 or 2027 payslip. Use the{' '}
-        <a
-          href="https://www.bmf-steuerrechner.de/"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="font-semibold underline underline-offset-2"
-        >
-          Federal Ministry of Finance wage-tax calculator
-        </a>{' '}
-        for wage tax only, and check total deductions with payroll.
-      </p>
-
-      <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
-        {[
-          { id: 'gross', label: 'Gross Salary', type: 'number', min: 0, step: 50 },
-          { id: 'age', label: 'Age', type: 'number', min: 18, max: 80 },
-        ].map(({ id, label, ...rest }) => (
-          <div key={id}>
-            <label className={labelClass} htmlFor={id}>{label}</label>
-            <input id={id} name={id} value={form[id]} onChange={update} className={fieldClass} {...rest} />
-          </div>
-        ))}
-
-        {[
-          {
-            id: 'period', label: 'Period',
-            options: [['month', 'Monthly'], ['year', 'Annual']],
-          },
-          {
-            id: 'taxClass', label: 'Tax Class',
-            options: [
-              ['1', 'Class 1 – Single'],
-              ['2', 'Class 2 – Single Parent'],
-              ['3', 'Class 3 – Married (Higher Earner)'],
-              ['4', 'Class 4 – Married (Equal Income)'],
-              ['5', 'Class 5 – Married (Lower Earner)'],
-              ['6', 'Class 6 – Second Job'],
-            ],
-          },
-          {
-            id: 'state', label: 'Federal State',
-            options: germanStates.map((s) => [s, s]),
-          },
-          {
-            id: 'churchTax', label: 'Church Tax',
-            options: [['no', 'No'], ['yes', 'Yes']],
-          },
-          {
-            id: 'children', label: 'Children',
-            options: [['no', 'No'], ['yes', 'Yes']],
-          },
-          {
-            id: 'healthType', label: 'Health Insurance',
-            options: [['statutory', 'Statutory (GKV)'], ['private', 'Private (PKV)']],
-          },
-          {
-            id: 'pensionOption', label: 'Pension Insurance',
-            options: [['statutory', 'Statutory'], ['exempt', 'Exempt / Private']],
-          },
-          {
-            id: 'unemploymentOption', label: 'Unemployment Insurance',
-            options: [['statutory', 'Compulsory'], ['exempt', 'Exempt']],
-          },
-        ].map(({ id, label, options }) => (
-          <div key={id}>
-            <label className={labelClass} htmlFor={id}>{label}</label>
-            <select id={id} name={id} value={form[id]} onChange={update} className={fieldClass}>
-              {options.map(([val, txt]) => <option key={val} value={val}>{txt}</option>)}
-            </select>
-          </div>
-        ))}
-
-        <div>
-          <label className={labelClass} htmlFor="healthExtra">
-            {form.healthType === 'private' ? 'Monthly Private Premium (€)' : 'Health Add-On Rate (%)'}
-          </label>
-          <input id="healthExtra" name="healthExtra" type="number" min="0" step="0.1"
-            value={form.healthExtra} onChange={update} className={fieldClass} />
-        </div>
-      </div>
-
-      <div className={resultBox}>
-        {result.error ? (
-          <p className="text-sm font-semibold text-red-600">{result.error}</p>
-        ) : (
-          <div className="grid gap-5 sm:grid-cols-3">
-            <div>
-              <p className="text-xs font-black uppercase tracking-wide text-[#64748b]">Take-Home Pay</p>
-              <p className="mt-1.5 text-3xl font-black text-[#0f766e]">{formatEuro(result.monthlyNet)}</p>
-              <p className="text-sm text-[#475569]">{formatEuro(result.annualNet)} / year</p>
-            </div>
-            <div>
-              <p className="text-xs font-black uppercase tracking-wide text-[#64748b]">Taxes</p>
-              <p className="mt-1.5 text-sm text-[#475569]">Income tax: {formatEuro(result.incomeTax)}</p>
-              <p className="text-sm text-[#475569]">Solidarity: {formatEuro(result.solidarity)}</p>
-              <p className="text-sm text-[#475569]">Church: {formatEuro(result.churchTax)}</p>
-            </div>
-            <div>
-              <p className="text-xs font-black uppercase tracking-wide text-[#64748b]">Social Contributions</p>
-              <p className="mt-1.5 text-sm text-[#475569]">Health: {formatEuro(result.contributions?.health)}</p>
-              <p className="text-sm text-[#475569]">Care: {formatEuro(result.contributions?.care)}</p>
-              <p className="text-sm text-[#475569]">Pension: {formatEuro(result.contributions?.pension)}</p>
-            </div>
-          </div>
-        )}
-        {result.note && <p className="mt-3 text-xs font-semibold text-[#0f766e]">{result.note}</p>}
-      </div>
-    </div>
-  );
-};
 
 /* ─── CURRENCY CONVERTER ─────────────────────────────────────────────────── */
 const CurrencyConverter = () => {
@@ -646,7 +489,7 @@ const ToolsPage = () => {
       <>
       <SEOHead
 	        title="Free Frankfurt Expat Tools | Frankfurt Expat Services"
-	        description="Free account tools for Frankfurt expats: German income tax calculator, live EUR currency converter, QR code generator, secure password generator, and relocation checklist."
+	        description="Free account tools for Frankfurt expats: 2026 German gross-to-net salary calculator, live EUR currency converter, QR code generator, secure password generator, and relocation checklist."
 	        canonical="/tools"
 	      />
         <ToolSignupGate />
@@ -658,7 +501,7 @@ const ToolsPage = () => {
     <>
       <SEOHead
 	        title="Free Frankfurt Expat Tools | Frankfurt Expat Services"
-	        description="Free account tools for Frankfurt expats: German income tax calculator, live EUR currency converter, QR code generator, secure password generator, and relocation checklist."
+	        description="Free account tools for Frankfurt expats: 2026 German gross-to-net salary calculator, live EUR currency converter, QR code generator, secure password generator, and relocation checklist."
 	        canonical="/tools"
       >
         <script type="application/ld+json">{JSON.stringify(schemaSoftwareApp())}</script>
@@ -704,7 +547,7 @@ const ToolsPage = () => {
         <section className="px-4 py-10 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-7xl space-y-8">
             <ChecklistLeadMagnet />
-            <TaxCalculator />
+            <SalaryCalculator2026 />
             <CurrencyConverter />
             <div className="grid gap-8 xl:grid-cols-2">
               <QrCodeGenerator />

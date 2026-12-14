@@ -1,0 +1,240 @@
+[
+  {
+    "input": {
+      "gross": "3000",
+      "taxClass": "1",
+      "churchRate": "9",
+      "childAllowance": "0",
+      "saxon": "no",
+      "careStatus": "surcharge",
+      "careChildren": "0",
+      "healthExtra": "2.90"
+    },
+    "expected": {
+      "wageTax": 29308,
+      "solidarity": 0,
+      "churchTax": 2637
+    }
+  },
+  {
+    "input": {
+      "gross": "2000.01",
+      "taxClass": "1",
+      "churchRate": "0",
+      "childAllowance": "0",
+      "saxon": "no",
+      "careStatus": "noSurcharge",
+      "careChildren": "0",
+      "healthExtra": "2.90"
+    },
+    "expected": {
+      "wageTax": 9100,
+      "solidarity": 0,
+      "churchTax": 0
+    }
+  },
+  {
+    "input": {
+      "gross": "3578.27",
+      "taxClass": "2",
+      "churchRate": "9",
+      "childAllowance": "1",
+      "saxon": "no",
+      "careStatus": "parent",
+      "careChildren": "2",
+      "healthExtra": "3.29"
+    },
+    "expected": {
+      "wageTax": 32900,
+      "solidarity": 0,
+      "churchTax": 1046
+    }
+  },
+  {
+    "input": {
+      "gross": "5812.50",
+      "taxClass": "4",
+      "churchRate": "8",
+      "childAllowance": "0.5",
+      "saxon": "yes",
+      "careStatus": "parent",
+      "careChildren": "3",
+      "healthExtra": "3.25"
+    },
+    "expected": {
+      "wageTax": 102050,
+      "solidarity": 0,
+      "churchTax": 7573
+    }
+  },
+  {
+    "input": {
+      "gross": "5812.51",
+      "taxClass": "5",
+      "churchRate": "9",
+      "childAllowance": "0",
+      "saxon": "no",
+      "careStatus": "surcharge",
+      "careChildren": "0",
+      "healthExtra": "2.90"
+    },
+    "expected": {
+      "wageTax": 155275,
+      "solidarity": 0,
+      "churchTax": 13974
+    }
+  },
+  {
+    "input": {
+      "gross": "7100",
+      "taxClass": "4",
+      "churchRate": "9",
+      "childAllowance": "0",
+      "saxon": "no",
+      "careStatus": "surcharge",
+      "careChildren": "0",
+      "healthExtra": "2.90"
+    },
+    "expected": {
+      "wageTax": 146775,
+      "solidarity": 0,
+      "churchTax": 13209
+    }
+  },
+  {
+    "input": {
+      "gross": "8450.00",
+      "taxClass": "1",
+      "churchRate": "9",
+      "childAllowance": "0",
+      "saxon": "no",
+      "careStatus": "surcharge",
+      "careChildren": "0",
+      "healthExtra": "2.90"
+    },
+    "expected": {
+      "wageTax": 198175,
+      "solidarity": 3402,
+      "churchTax": 17835
+    }
+  },
+  {
+    "input": {
+      "gross": "8450.01",
+      "taxClass": "3",
+      "churchRate": "9",
+      "childAllowance": "2",
+      "saxon": "no",
+      "careStatus": "parent",
+      "careChildren": "5",
+      "healthExtra": "2.90"
+    },
+    "expected": {
+      "wageTax": 131500,
+      "solidarity": 0,
+      "churchTax": 7340
+    }
+  },
+  {
+    "input": {
+      "gross": "12000",
+      "taxClass": "1",
+      "churchRate": "9",
+      "childAllowance": "1.5",
+      "saxon": "yes",
+      "careStatus": "parent",
+      "careChildren": "0",
+      "healthExtra": "4.39"
+    },
+    "expected": {
+      "wageTax": 345700,
+      "solidarity": 14863,
+      "churchTax": 26503
+    }
+  },
+  {
+    "input": {
+      "gross": "24000",
+      "taxClass": "5",
+      "churchRate": "9",
+      "childAllowance": "0",
+      "saxon": "yes",
+      "careStatus": "surcharge",
+      "careChildren": "0",
+      "healthExtra": "2.51"
+    },
+    "expected": {
+      "wageTax": 919916,
+      "solidarity": 50595,
+      "churchTax": 82792
+    }
+  },
+  {
+    "input": {
+      "gross": "35000",
+      "taxClass": "3",
+      "churchRate": "8",
+      "childAllowance": "0",
+      "saxon": "no",
+      "careStatus": "parent",
+      "careChildren": "1",
+      "healthExtra": "0.00"
+    },
+    "expected": {
+      "wageTax": 1225466,
+      "solidarity": 67400,
+      "churchTax": 98037
+    }
+  },
+  {
+    "input": {
+      "gross": "2500",
+      "taxClass": "5",
+      "churchRate": "0",
+      "childAllowance": "0",
+      "saxon": "no",
+      "careStatus": "noSurcharge",
+      "careChildren": "0",
+      "healthExtra": "2.90"
+    },
+    "expected": {
+      "wageTax": 47200,
+      "solidarity": 0,
+      "churchTax": 0
+    }
+  },
+  {
+    "input": {
+      "gross": "4250",
+      "taxClass": "5",
+      "churchRate": "8",
+      "childAllowance": "0",
+      "saxon": "no",
+      "careStatus": "parent",
+      "careChildren": "2",
+      "healthExtra": "2.90"
+    },
+    "expected": {
+      "wageTax": 104391,
+      "solidarity": 0,
+      "churchTax": 8351
+    }
+  },
+  {
+    "input": {
+      "gross": "27000",
+      "taxClass": "5",
+      "churchRate": "9",
+      "childAllowance": "0",
+      "saxon": "no",
+      "careStatus": "surcharge",
+      "careChildren": "0",
+      "healthExtra": "2.90"
+    },
+    "expected": {
+      "wageTax": 1055708,
+      "solidarity": 58063,
+      "churchTax": 95013
+    }
+  }
+]

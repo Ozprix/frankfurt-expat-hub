@@ -8,55 +8,43 @@
 export const toolLandingPages = [
   {
     slug: 'german-tax-calculator-frankfurt',
-    toolId: 'tax',         // maps to the anchor/section in /tools
-    title: 'German Tax Calculator Frankfurt | Frankfurt Expat Services',
-    heading: 'German Income Tax Calculator for Frankfurt Expats',
-    tagline: 'Estimate your net salary in Germany — including income tax, solidarity surcharge, and social insurance — before signing your contract.',
+    toolId: 'tax',
+    title: '2026 German Gross-to-Net Salary Calculator | Frankfurt Expat Services',
+    heading: '2026 German Salary Calculator for Frankfurt Expats',
+    tagline: 'See what a gross salary offer could mean for your monthly budget. Estimate your 2026 take-home pay after wage tax and employee social contributions.',
     metaDescription:
-      'Free German income tax calculator for Frankfurt expats. Estimate net salary after Lohnsteuer, Solidaritätszuschlag, and social insurance. Useful for salary negotiations and budget planning.',
+      'Estimate German take-home pay in 2026 for a regular employee with statutory health insurance. Includes wage tax, solidarity surcharge and social contributions.',
     icon: '🧮',
     questions: [
       {
-        heading: 'What affects your net salary in Germany?',
-        body: 'German payroll deductions fall into two categories: taxes and social insurance. Taxes include income tax (Lohnsteuer) and solidarity surcharge (Solidaritätszuschlag). Social insurance includes health, pension, unemployment, and long-term care contributions. Together these typically reduce gross pay by 35–45% depending on income level and tax class.',
+        heading: 'What do I need to calculate my take-home pay?',
+        body: 'Start with gross monthly pay from your job offer or payslip, before taxes and contributions. Add your tax class, your health insurer’s full Zusatzbeitrag (add-on rate), and any church tax rate. If you have children, use the child allowance in your payroll details and enter your care insurance information separately.',
       },
       {
-        heading: 'What are German tax classes and which applies to you?',
-        body: 'Germany assigns workers to one of six Steuerklassen (tax classes). Class 1 is for single employees — the most common starting point for expats. Class 3 applies to married couples where one partner earns significantly more; the higher earner gets Class 3 and the lower earner Class 5. Tax class affects monthly payroll deductions but not your total annual liability — the Steuererklärung reconciles the difference.',
+        heading: 'What gets deducted from German gross pay?',
+        body: 'The estimate separates wage tax (Lohnsteuer), solidarity surcharge and any church tax from your shares of statutory health, long-term care, pension and unemployment insurance. Use the monthly result for budgeting. The annual figure simply multiplies an unchanged monthly payslip estimate by 12.',
       },
       {
-        heading: 'How do Frankfurt newcomers estimate monthly take-home pay?',
-        body: 'A reliable estimate starts with your gross annual salary and applies the relevant tax class, church tax choice (Kirchensteuer), and 2025 social insurance rates. Our calculator models all of these. As a rough rule: in tax class 1, expect to net around 60–65% of gross at mid-level salaries (€50,000–80,000/year), rising slightly at higher levels.',
-      },
-      {
-        heading: 'When should Frankfurt expats speak to a tax advisor?',
-        body: 'If you have freelance income alongside employment, investments, cross-border income (US, UK, or other countries), or if your employer handles relocation packages or stock grants, a qualified Steuerberater experienced with expats will likely recover their fee several times over. The calculator is useful for planning — but not a substitute for professional advice in complex situations.',
+        heading: 'Who can use this estimate?',
+        body: 'It covers 2026 regular monthly pay above €2,000 for employees aged 18–63 with one job, statutory health insurance and standard social contributions. It does not cover private insurance, Minijobs, Midijobs, bonuses, tax class VI, or tax class IV with a factor. If your offer is for 2027, do not use this as a 2027 payslip forecast.',
       },
     ],
     faqs: [
       {
-        question: 'Is the German salary calculator accurate?',
-        answer: 'It uses simplified 2025 rate assumptions for income tax, solidarity surcharge, and social insurance contributions. It is reliable for planning and salary negotiations, but should not be used as definitive payroll or tax advice. Actual deductions depend on individual circumstances, additional income sources, and employer-specific payroll settings.',
+        question: 'Where do the 2026 figures come from?',
+        answer: 'Wage withholding follows the Federal Ministry of Finance’s official 2026 payroll specification. The 2026 monthly contribution ceilings are €5,812.50 for health and care and €8,450 for pension and unemployment. The health insurer add-on defaults to the 2.90% official benchmark; replace it with your fund’s actual rate.',
       },
       {
-        question: 'Does church tax affect my German salary?',
-        answer: 'If you are registered with a recognised church (Catholic, Protestant, and some others), church tax (Kirchensteuer) is automatically deducted from payroll at 8–9% of your income tax amount. If you are not a member, or if you deregister, it does not apply. The calculator includes a Kirchensteuer toggle.',
+        question: 'Is the salary estimate the same as my final income tax?',
+        answer: 'No. The calculator estimates what payroll withholds from regular wages, not what your tax return will ultimately assess. If you have freelance income, cross-border pay, bonuses or other special circumstances, ask payroll or a qualified tax adviser.',
       },
       {
-        question: 'What is the solidarity surcharge in 2025?',
-        answer: 'The Solidaritätszuschlag (Soli) was significantly reduced from 2021. In 2025, most employees with incomes below roughly €18,000/year in income tax pay no Soli. Above certain thresholds, a partial or full 5.5% Soli applies to the income tax amount. The calculator applies the correct 2025 rules.',
-      },
-      {
-        question: 'Are social insurance contributions fixed in Germany?',
-        answer: 'Rates are set annually by the government and differ slightly year to year. In 2025, total employee social insurance contributions are approximately 20–21% of gross salary (health ~7.3%, pension 9.3%, unemployment 1.3%, care 1.7–2.0%). Contributions are capped at the Beitragsbemessungsgrenze (assessment ceiling).',
-      },
-      {
-        question: 'How is the tax different for freelancers vs employees in Germany?',
-        answer: 'Freelancers (Freiberufler or Selbständige) do not have payroll deductions — instead they pay quarterly estimated taxes and file a full annual income tax return. They also pay trade tax (Gewerbesteuer) if operating as a business. Our calculator is designed for employed workers; freelancer tax planning requires separate modelling.',
+        question: 'Do I have to share or save my salary?',
+        answer: 'No. You need a free account to open the tools, but the salary calculation runs in your browser. The calculator does not save or send what you enter.',
       },
     ],
-    ctaHeading: 'Save and personalise your estimate',
-    ctaBody: 'Create a free account to run multiple salary scenarios, save your results, and access the full relocation budget planner.',
+    ctaHeading: 'Estimate your monthly take-home pay',
+    ctaBody: 'Create a free account to use the 2026 calculator and the other relocation tools.',
     relatedDirectory: { label: 'Find a tax advisor', path: '/directory/tax-advisors-frankfurt' },
     relatedBlog: [
       { label: 'German tax class basics for expats', slug: 'german-tax-class-frankfurt-expats' },
