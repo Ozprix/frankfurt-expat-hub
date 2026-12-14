@@ -1,11 +1,12 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import SEOHead from '@/components/SEOHead';
 
 const privacySections = [
   {
     title: '1. Controller',
     body: [
-      'Frankfurt Expat Services is responsible for this website. The full legal operator details must match the Imprint before public launch.',
+      'Michael Kwame Adjei operates Frankfurt Expat Services as a sole proprietor. Postal contact: Lindigstraße 12, 63801 Kleinostheim, Germany.',
       'Privacy requests can be sent to privacy@frankfurtexpatservices.com.',
     ],
   },
@@ -20,7 +21,7 @@ const privacySections = [
     title: '3. Purposes And Legal Bases',
     body: [
       'We use submitted data to respond to requests, operate accounts and forum features, review provider submissions, maintain fraud and abuse controls, improve reliability, and comply with legal obligations.',
-      'Where the GDPR applies, processing may rely on contract necessity, consent, legitimate interests, or legal obligations depending on the workflow. Legitimate interests include site security, abuse prevention, product improvement, and responding to voluntarily submitted inquiries.',
+      'We use information needed to provide an account or service you request under Article 6(1)(b) GDPR, where applicable. We use our legitimate interests under Article 6(1)(f) to respond to general inquiries and protect the site against abuse. Optional analytics are based on consent under Article 6(1)(a). We process data under Article 6(1)(c) where the law requires it.',
     ],
   },
   {
@@ -35,15 +36,16 @@ const privacySections = [
 	    body: [
 	      'You can read or download the First 30 Days checklist without an account. The calculators require a free account. Salary calculator inputs and generated passwords are processed in your browser. Checklist progress, onboarding answers, document checklist status, and reminder preferences may be saved to your account so they work across devices.',
 	      'The currency converter loads exchange-rate data from an external API. The QR generator sends the entered QR content to an external QR-code service to create the preview image, so sensitive information should not be entered there.',
-	      'Non-essential analytics, advertising, affiliate tracking, or similar cookies and local storage should only be enabled after a valid consent choice where required. You can reopen the consent controls from Cookie Settings in the footer.',
+	      'We store your cookie choice in this browser (fes_cookie_consent). Necessary Only leaves optional analytics off. Allow Analytics enables Google Analytics 4 and lets the site record interactions such as checklist downloads using a browser-generated identifier. You can withdraw consent any time by choosing Necessary Only under Cookie Settings in the footer. This clears the site’s analytics identifier and Google Analytics cookies for this site and stops future analytics; it does not delete data already collected.',
 	    ],
   },
 	  {
 	    title: '6. Service Providers And Recipients',
 	    body: [
-	      'We may use hosting, database, authentication, email, analytics, security, and support providers to operate the site. These providers process data only for the platform purposes described here.',
-	      'Current and planned processors include Vercel for hosting and deployment, Supabase for authentication, database, storage, and edge functions, and email providers such as Resend, Brevo, Postmark, or an SMTP relay if transactional emails are enabled. Stripe code remains paused, but Stripe may be used later if paid checkout returns.',
-	      'Analytics providers, advertising networks, affiliate platforms, and remarketing pixels are not treated as essential. They should only load after the relevant consent choice allows them.',
+	      'Netlify hosts and delivers the website. Supabase supports sign-in, account data, forms and site features. Hosting and security systems may receive technical request information such as IP addresses.',
+	      'Where enabled, our email workflows use Resend to deliver messages such as requested checklists and reminders. Pages with externally hosted photos request those images from Unsplash; the image host receives the technical information needed to serve the image.',
+	      'When analytics are on, some events such as saving a checklist can be linked to your account ID if you are signed in. These site events are stored in Supabase.',
+      'Google Analytics receives site usage information only after you opt in to analytics. We do not serve display ads. Links to other websites can take you to services that operate under their own privacy notices.',
 	      'We do not sell personal data. We may disclose data if required by law, to enforce our rights, to protect users, or as part of a business transfer with appropriate safeguards.',
 	    ],
 	  },
@@ -83,8 +85,8 @@ const privacySections = [
   {
     title: '12. Sponsored Content And Ads',
     body: [
-      'Directory placements are editorial unless clearly labelled otherwise. Sponsored placements, affiliate links, or advertisements should be clearly labelled as Sponsored, Advertisement, or Affiliate before a user clicks.',
-      'Advertising and affiliate tracking should remain disabled unless the relevant consent choice allows it.',
+      'Directory placements are editorial unless labelled otherwise. Sponsored placements and affiliate links are labelled where used.',
+      'The analytics choice does not give permission for advertising cookies.',
     ],
   },
   {
@@ -107,16 +109,14 @@ const PrivacyPolicyPage = () => {
       <div className="bg-[#f3f4ef] px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-5xl rounded-3xl border border-[#dbe1d8] bg-white p-8 sm:p-12">
           <h1 className="text-4xl font-black text-[#0f172a]">Privacy Policy</h1>
-          <p className="mt-3 text-sm text-[#64748b]">Last updated: April 15, 2026</p>
+          <p className="mt-3 text-sm text-[#64748b]">Last updated: December 14, 2026</p>
 
-          <div className="mt-8 rounded-2xl border border-amber-200 bg-amber-50 p-5">
-            <h2 className="text-xl font-black text-amber-950">Required Before Public Launch</h2>
-	            <p className="mt-3 text-sm leading-relaxed text-amber-950">
-	              Add the final legal controller details, confirm the exact processor list, confirm the
-	              cookie/analytics configuration, and add data protection officer details if one is required.
-	              This page is a stronger working draft, not a substitute for legal review.
-	            </p>
-          </div>
+          <p className="mt-5 text-sm text-[#475569]">
+            See the <Link className="underline underline-offset-2" to="/imprint">imprint</Link> for operator details, or{' '}
+            <button type="button" className="underline underline-offset-2" onClick={() => window.dispatchEvent(new Event('fes:open-consent'))}>
+              open Cookie Settings
+            </button>.
+          </p>
 
           <div className="mt-8 space-y-7 text-sm leading-relaxed text-[#475569]">
             {privacySections.map((section) => (

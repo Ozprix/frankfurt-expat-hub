@@ -236,7 +236,8 @@ const First30DaysChecklistPage = () => {
             <h2 id="housing-anmeldung-title" className="text-2xl font-black">Housing &amp; Anmeldung</h2>
             <p className="mt-2 text-sm text-[#475569]">If your address is still uncertain, start here before you book or schedule registration.</p>
             <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-3 text-sm font-bold text-[#0f675b]">
-              <li><a href="/answers/temporary-housing-anmeldung" className="underline underline-offset-4">Can I register from temporary housing?</a></li>
+              <li><Link to="/blog/anmeldung-temporary-housing-frankfurt" className="underline underline-offset-4">Can I register from temporary housing?</Link></li>
+              <li><Link to="/blog/frankfurt-renter-packet-checklist-newcomers" className="underline underline-offset-4">Rental application checklist and German viewing message</Link></li>
               <li><Link to="/blog/anmeldung-frankfurt-checklist" className="underline underline-offset-4">What to bring for Frankfurt Anmeldung</Link></li>
               <li><Link to="/directory/housing-relocation-frankfurt" className="underline underline-offset-4">Find English-speaking housing help</Link></li>
             </ul>

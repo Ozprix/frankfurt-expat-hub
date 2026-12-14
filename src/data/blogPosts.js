@@ -1091,7 +1091,7 @@ export const blogPosts = [
       {
         heading: 'The short answer',
         body:
-          'You can usually register from temporary housing only if the provider allows address registration and gives you a Wohnungsgeberbestaetigung. The label "temporary" is not the main issue. The practical question is whether the landlord, serviced apartment operator, or main tenant can legally confirm that you moved into that address.',
+          'A furnished or temporary let can be your registered address if you actually move in as a resident and registration applies to your stay. For a residential move the usual deadline is two weeks after moving in. Short stays and commercial accommodation can have different rules. Ask the Frankfurt Bürgeramt about your situation rather than treating a booking receipt or hotel check-in form as Anmeldung.',
       },
       {
         heading: 'Ask before you book',
@@ -1105,58 +1105,72 @@ export const blogPosts = [
       {
         heading: 'Sublets need extra care',
         body:
-          'For a sublet, the main tenant may need permission from the landlord, and the confirmation must still be accurate. Make sure your name, move-in date, full address, and the provider details match your registration form. If the mailbox does not show your name, important letters such as the tax ID can fail to arrive.',
+          'Ask who will issue the Wohnungsgeberbestätigung. In a genuine sublet this can be the main tenant as the housing provider; if the provider is not the owner, the form must also identify the owner. Check the names of everyone moving in, the full address and the actual move-in date. Ask how to label the mailbox so official letters reach you.',
       },
       {
-        heading: 'When temporary housing is still useful',
+        heading: 'If the provider will not give you the confirmation',
         body:
-          'Even if a short stay cannot be used for Anmeldung, it can give you time to attend viewings and prepare a stronger rental packet. Treat non-registerable housing as a bridge, not as your official first address.',
+          'Before booking, ask the Bürgeramt what applies if the provider says it cannot issue the form. If you have already moved in and the provider refuses or cannot give you the confirmation in time, notify the registration office promptly. Do not pay for a stand-alone registration address you will not live at.',
       },
     ],
     links: [
       { label: 'Open the First 30 Days checklist', href: '/frankfurt-first-30-days-checklist' },
       { label: 'Quick answer: temporary housing and Anmeldung', href: '/answers/temporary-housing-anmeldung' },
-      { label: 'Browse housing support', href: '/directory/housing-relocation-frankfurt' },
+      { label: 'Prepare your rental application', href: '/blog/frankfurt-renter-packet-checklist-newcomers' },
+      { label: 'Federal registration rules: confirmation from the housing provider (§ 19 BMG)', href: 'https://www.gesetze-im-internet.de/bmg/__19.html' },
+      { label: 'Federal registration rules: temporary-stay exceptions (§ 27 BMG)', href: 'https://www.gesetze-im-internet.de/bmg/__27.html' },
+      { label: 'Federal registration rules: commercial accommodation (§ 29 BMG)', href: 'https://www.gesetze-im-internet.de/bmg/__29.html' },
       { label: 'City of Frankfurt: confirmation from the landlord', href: 'https://frankfurt.de/english/service-and-city-hall/service-and-administration/municipal-offices/citizens-office-statistics-and-elections/our-services/confirmation-from-the-landlord' },
     ],
   },
   {
     slug: 'frankfurt-renter-packet-checklist-newcomers',
-    title: 'Frankfurt renter packet checklist for newcomers',
+    title: 'Frankfurt Rental Application Checklist for Newcomers',
     description:
-      'The documents and short explanation newcomers should prepare before applying for apartments in Frankfurt.',
+      'What to send at each stage of a Frankfurt apartment application, what to keep private, and a German viewing request you can copy.',
     category: 'Housing',
     date: '2026-04-16',
-    readingTime: '6 min read',
+    updatedAt: '2026-12-14',
+    readingTime: '5 min read',
     imageUrl:
       'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Rental application documents on a desk',
     sections: [
       {
-        heading: 'Why a renter packet matters',
+        heading: '1. First contact: ask for a viewing',
         body:
-          'Frankfurt rental decisions can move quickly. A clear renter packet helps landlords understand who you are, how you will pay, when you can move in, and whether your paperwork is easy to process. It also helps you respond fast after a viewing.',
+          'Give your name, how to reach you and when you can view the flat. You can mention your preferred move-in date and household size to help the landlord check the fit. Do not attach your passport, bank statements, salary slips or a full credit report to a first message.',
       },
       {
-        heading: 'Core documents to prepare',
-        body:
-          'Prepare a passport or ID copy, employment contract, recent payslips if available, proof of savings where helpful, Schufa if you already have one, and a short introduction. If you are new to Germany, explain your job start date, visa status, household size, preferred move-in date, and whether your employer can confirm your role.',
+        heading: 'Copy this German viewing request',
+        body: `Guten Tag,
+
+ich interessiere mich für die Wohnung in [Straße oder Stadtteil] und würde sie gern besichtigen. Ein Einzug wäre für mich ab dem [Datum] möglich. Ich ziehe mit [Anzahl] Person(en) ein. Haben Sie in den nächsten Tagen einen Besichtigungstermin frei?
+
+Vielen Dank und freundliche Grüße
+[Name]`,
       },
       {
-        heading: 'What to do without Schufa',
+        heading: '2. At the viewing: check the cost and the paperwork',
         body:
-          'New arrivals often cannot provide a meaningful Schufa report immediately. Do not hide that. Offer alternatives: signed work contract, salary confirmation, prior landlord reference, savings proof, or a short note explaining that you have just registered in Germany.',
+          'Ask what the Warmmiete includes, especially heating, electricity and any extra fees. Ask when you can move in and who will issue the Wohnungsgeberbestätigung. After the viewing, if you want to apply, ask what information the landlord needs and where you can share it securely.',
       },
       {
-        heading: 'Keep it clean and safe',
+        heading: '3. When you are selected: share only what is needed',
         body:
-          'Send one tidy PDF when possible. Do not overshare sensitive documents before you know the listing is legitimate. Watermark copies if needed, avoid sending unnecessary bank details, and be cautious with requests for money before a viewing or contract.',
+          'Prepare income evidence in advance but do not send it with every application. Once the landlord has chosen you and needs to verify affordability, ask which proof they will accept. Redact unrelated transactions and other details they do not need. If you do not have a German SCHUFA record yet, ask whether an employer confirmation showing start date and salary would work. The landlord may not accept the substitute.',
+      },
+      {
+        heading: 'Before you transfer money',
+        body:
+          'Verify the provider’s identity and authority to rent the flat. Read the contract, check the deposit and payment dates, and make sure the payment details match the verified landlord or agent. Treat requests to pay for a viewing or send money before you can verify the flat as warning signs.',
       },
     ],
     links: [
-      { label: 'Use the apartment finder', href: '/apartments' },
-      { label: 'Ask the housing forum', href: '/forum/housing' },
-      { label: 'Browse relocation providers', href: '/directory/housing-relocation-frankfurt' },
+      { label: 'Use the Frankfurt housing guide', href: '/apartments' },
+      { label: 'Check whether you can register from temporary housing', href: '/blog/anmeldung-temporary-housing-frankfurt' },
+      { label: 'Open the First 30 Days checklist', href: '/frankfurt-first-30-days-checklist' },
+      { label: 'German data protection authorities: what landlords can ask at each stage', href: 'https://www.datenschutzkonferenz-online.de/media/oh/OH_Einholung_von_Selbstauskuenften_Mietinteressenten_V2.pdf' },
     ],
   },
   {

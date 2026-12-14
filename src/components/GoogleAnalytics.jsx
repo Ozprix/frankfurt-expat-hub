@@ -18,7 +18,7 @@ const removeAnalyticsCookies = () => {
 };
 
 const GoogleAnalytics = () => {
-  const { pathname, search } = useLocation();
+  const { pathname } = useLocation();
   const [enabled, setEnabled] = useState(() => hasConsent('analytics'));
 
   useEffect(() => {
@@ -40,7 +40,11 @@ const GoogleAnalytics = () => {
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || function gtag() { window.dataLayer.push(arguments); };
     window.gtag('js', new Date());
-    window.gtag('config', MEASUREMENT_ID, { send_page_view: false });
+    window.gtag('config', MEASUREMENT_ID, {
+      send_page_view: false,
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
+    });
 
     if (!document.getElementById(SCRIPT_ID)) {
       const script = document.createElement('script');
@@ -57,11 +61,11 @@ const GoogleAnalytics = () => {
     if (!enabled || !window.gtag) return;
     window.gtag('event', 'page_view', {
       page_path: pathname,
-      page_location: window.location.href,
+      page_location: new URL(pathname, window.location.origin).href,
       page_title: document.title,
       send_to: MEASUREMENT_ID,
     });
-  }, [enabled, pathname, search]);
+  }, [enabled, pathname]);
 
   return null;
 };

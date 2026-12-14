@@ -175,7 +175,7 @@ const BlogPostPage = () => {
               {post.sections.map((section) => (
                 <section key={section.heading}>
                   <h2 className="text-2xl font-black text-[#0f172a]">{section.heading}</h2>
-                  <p className="mt-3 text-base leading-8 text-[#475569]">{section.body}</p>
+                  <p className="mt-3 whitespace-pre-line text-base leading-8 text-[#475569]">{section.body}</p>
                 </section>
               ))}
 
