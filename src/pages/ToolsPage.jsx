@@ -117,6 +117,20 @@ const TaxCalculator = () => {
         </div>
       </div>
 
+      <p className="mb-6 rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm text-amber-950">
+        <strong>Illustrative estimate based on 2025 assumptions.</strong>{' '}
+        Do not use this estimate for a 2026 or 2027 payslip. Use the{' '}
+        <a
+          href="https://www.bmf-steuerrechner.de/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-semibold underline underline-offset-2"
+        >
+          Federal Ministry of Finance wage-tax calculator
+        </a>{' '}
+        for wage tax only, and check total deductions with payroll.
+      </p>
+
       <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
         {[
           { id: 'gross', label: 'Gross Salary', type: 'number', min: 0, step: 50 },

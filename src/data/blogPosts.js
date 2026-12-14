@@ -1758,7 +1758,7 @@ Vielen Dank und freundliche Grüße
       },
       {
         heading: 'Family cover',
-        body: 'Your spouse and children can be insured at no extra cost under family insurance (Familienversicherung) if they live in Germany and their own income stays below €603 a month in 2026, and they are not insured some other way. Private insurance works differently: each family member needs their own policy and their own premium, so a family changes the maths a lot.',
+        body: 'Spouses and children may qualify for free statutory family cover (Familienversicherung) if they meet the eligibility rules. In 2026, the general limit for regular total income is €565 per month, or €603 per month for a family member with a Minijob. Ask your statutory insurer to confirm eligibility, especially if one parent has private cover. Private insurance works differently: each family member needs their own policy and their own premium, so a family changes the maths a lot.',
       },
       {
         heading: 'PKV: the private option',
@@ -1789,11 +1789,17 @@ Vielen Dank und freundliche Grüße
         body: 'Your employer needs to know your insurer when you start, so decide before your first payroll run. If you are unsure, do not commit to a long-term private policy on the strength of the first quoted premium. Ask for a comparison that reflects your family plans, how long you expect to stay in Germany, and the long-term cost.',
       },
       {
+        heading: 'What changes on 1 January 2027',
+        body: 'The Bundesrat approved two different limits for 2027. The general employee compulsory-insurance threshold (Versicherungspflichtgrenze) rises from €77,400 to €84,150 per year. The statutory health and long-term care contribution ceiling (Beitragsbemessungsgrenze) rises from €69,750 to €76,500 per year. The first helps determine whether an employee can choose private cover; the second caps the earnings on which statutory contributions are calculated. Ask your insurer or payroll team which rules apply to you before switching.',
+      },
+      {
         heading: 'What to consider as a Frankfurt expat',
-        body: 'Ask yourself how long you plan to stay, whether you have dependants without their own income, where your salary sits against the threshold, and your health history. The Versicherungspflichtgrenze is expected to rise to about €84,150 in 2027, according to the private insurers\' association, so someone just above the line today may become compulsorily insured again. Most expats on mid-range salaries, or planning a family, find the public system simpler and cheaper overall. An independent broker can model both options for your situation.',
+        body: 'Ask yourself how long you plan to stay, whether you have dependants without their own income, where your salary sits against the threshold, and your health history. Most expats on mid-range salaries, or planning a family, find the public system simpler and cheaper overall. An independent broker can model both options for your situation.',
       },
     ],
     links: [
+      { label: 'Federal Government: 2027 social insurance thresholds', href: 'https://www.bundesregierung.de/breg-de/suche/beitragsbemessungsgrenzen-2027-2454638' },
+      { label: 'Federal Health Ministry: 2026 family insurance income limits', href: 'https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/die-pflegeversicherung/finanzierung' },
       { label: 'How to use your health insurance card', href: '/blog/how-to-use-health-insurance-card-germany' },
       { label: 'Life insurance in Germany', href: '/blog/term-life-insurance-risikolebensversicherung-germany-expats' },
       { label: 'Ask the healthcare forum', href: '/forum/healthcare' },
