@@ -18,21 +18,13 @@ const ImprintPage = () => {
           </p>
 
 	          <div className="mt-10 space-y-8">
-	            <section className="rounded-2xl border border-amber-200 bg-amber-50 p-5">
-	              <h2 className="text-xl font-black text-amber-950">Address Notice</h2>
-	              <p className="mt-3 text-sm leading-relaxed text-amber-950">
-	                Frankfurt Expat Services is operated as a registered solo online side business. A separate
-	                public business office is not currently maintained. A serviceable postal address will be added
-	                when a privacy-preserving business address is available.
-	              </p>
-	            </section>
-
 	            <section>
 	              <h2 className="text-xl font-black text-[#0f172a]">Service Provider</h2>
 	              <p className="mt-3 text-sm leading-relaxed text-[#475569]">
 	                Frankfurt Expat Services<br />
-	                Michael K. A., sole proprietor<br />
-	                Frankfurt am Main<br />
+	                Michael Kwame Adjei, sole proprietor<br />
+	                Lindigstraße 12<br />
+	                63801 Kleinostheim<br />
 	                Germany
 	              </p>
 	            </section>
@@ -47,7 +39,7 @@ const ImprintPage = () => {
 	            <section>
 	              <h2 className="text-xl font-black text-[#0f172a]">Responsible for Content</h2>
 	              <p className="mt-3 text-sm leading-relaxed text-[#475569]">
-	                Michael K. A.<br />
+	                Michael Kwame Adjei<br />
 	                Frankfurt Expat Services
 	              </p>
 	            </section>

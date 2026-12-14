@@ -60,7 +60,7 @@ const ContactPage = () => {
       return;
     }
 
-    setSuccess('Thanks. Your message has been submitted and we will respond within 24-48 business hours.');
+    setSuccess('Thanks. Your message was submitted.');
     setForm(initialForm);
   };
 
@@ -76,7 +76,7 @@ const ContactPage = () => {
         <div className="mx-auto grid max-w-6xl gap-6 lg:grid-cols-[1.5fr_1fr]">
           <section className="rounded-3xl border border-[#dbe1d8] bg-white p-8 sm:p-10">
             <p className="text-xs font-black uppercase tracking-[0.2em] text-[#0f766e]">Contact</p>
-            <h1 className="mt-3 text-4xl font-black text-[#0f172a]">Let&apos;s build your Frankfurt plan together</h1>
+            <h1 className="mt-3 text-4xl font-black text-[#0f172a]">Contact Frankfurt Expat Services</h1>
             <p className="mt-4 text-sm text-[#475569]">Reach out for tool support, provider listings, or partnership ideas.</p>
 
             <form onSubmit={onSubmit} className="mt-8 space-y-4">
@@ -143,7 +143,7 @@ const ContactPage = () => {
                 <Handshake className="h-5 w-5" />
               </div>
               <h2 className="mt-3 text-xl font-black text-[#0f172a]">Partnerships</h2>
-              <p className="mt-3 text-sm leading-relaxed text-[#475569]">We are onboarding verified partners in tax, relocation, legal, and financial categories.</p>
+              <p className="mt-3 text-sm leading-relaxed text-[#475569]">If you provide a service in English, tell us what you offer and where you work.</p>
             </article>
           </aside>
         </div>

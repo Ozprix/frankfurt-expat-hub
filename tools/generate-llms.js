@@ -47,8 +47,8 @@ const corePages = [
   },
   {
     path: '/jobs',
-    title: 'International Jobs in Frankfurt',
-    description: 'A curated, trust-led starting point for international professionals seeking English-friendly jobs in Frankfurt and the Rhine-Main region.',
+    title: 'Finding Work in Frankfurt: Job Search Resources',
+    description: 'Official job search links for Frankfurt and Rhine-Main, with practical questions about language and location.',
     changefreq: 'weekly',
     priority: '0.8',
   },
@@ -75,7 +75,7 @@ const corePages = [
   },
   {
     path: '/apartments',
-    title: 'Frankfurt Apartment Finder',
+    title: 'Frankfurt Housing Search Guide',
     description: 'A housing search hub with original portal links, neighborhood notes, and scam checks without copying third-party listings.',
     changefreq: 'monthly',
     priority: '0.7',
@@ -140,13 +140,6 @@ const corePages = [
     path: '/features',
     title: 'Features',
     description: 'Overview of Frankfurt Expat Services tools, forum, directory, apartment search hub, and dashboard features.',
-    changefreq: 'monthly',
-    priority: '0.5',
-  },
-  {
-    path: '/tutorials',
-    title: 'Frankfurt Expat Tutorials',
-    description: 'Tutorial resources for Frankfurt bureaucracy, housing, health insurance, and relocation planning.',
     changefreq: 'monthly',
     priority: '0.5',
   },
@@ -286,7 +279,7 @@ function writeLlmsTxt(pages) {
   const content = [
     '# Frankfurt Expat Services',
     '',
-    'Frankfurt Expat Services helps international residents settle in Frankfurt with practical guides, free account tools, a curated provider directory, a trust-led international jobs hub, a public-read forum, and clearly labelled partner offers.',
+    'Frankfurt Expat Services helps international residents settle in Frankfurt with practical guides, free account tools, a curated provider directory, official job links, public discussions, and clearly labelled partner offers.',
     '',
     ...priorityGroups.flatMap((group) => [
       `## ${group.heading}`,

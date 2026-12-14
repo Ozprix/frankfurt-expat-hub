@@ -1,6 +1,6 @@
 import React from 'react';
 import SEOHead from '@/components/SEOHead';
-import { AlertTriangle, CheckCircle, ExternalLink, Home, MapPin, Search, ShieldCheck } from '@/lib/icons';
+import { AlertTriangle, CheckCircle, ExternalLink, Home, MapPin, Search } from '@/lib/icons';
 import LeadCaptureForm from '@/components/LeadCaptureForm';
 
 const searchPortals = [
@@ -77,8 +77,8 @@ const ApartmentFinderPage = () => {
   return (
     <>
       <SEOHead
-        title="Frankfurt Apartment Finder | Frankfurt Expat Services"
-        description="Track viewings, save listings, and compare Frankfurt apartments in one place. Built for expats searching for rental housing in Frankfurt."
+        title="Finding an Apartment in Frankfurt | Frankfurt Expat Services"
+        description="Start your Frankfurt rental search with links to housing portals, viewing questions and checks for temporary stays and Anmeldung."
         canonical="/apartments"
       />
 
@@ -87,27 +87,15 @@ const ApartmentFinderPage = () => {
           <div className="mx-auto max-w-7xl">
             <p className="text-xs font-black uppercase tracking-[0.2em] text-[#0f766e]">Housing Search</p>
             <h1 className="mt-3 max-w-4xl text-4xl font-black leading-tight sm:text-5xl">
-              Find Frankfurt housing without copying portal listings.
+              Where to look for a rental in Frankfurt
             </h1>
             <p className="mt-4 max-w-3xl text-sm leading-relaxed text-[#475569]">
-              We do not republish third-party apartment listings, photos, prices, or descriptions. Instead,
-              use this page as a clean search hub: compare trusted portals, shortlist neighborhoods, and use
-              the viewing checklist before contacting landlords or agents.
+              Pick a portal for your type of stay, then use the viewing checklist before you pay a deposit or arrange a handover. This page links to listings; it does not host or save them.
             </p>
 
-            <div className="mt-6 grid gap-3 sm:grid-cols-3">
-              {[
-                ['No copied listings', 'We link out to original sources.'],
-                ['No scraped photos', 'Images and descriptions stay with the owner.'],
-                ['Original guidance', 'Neighborhood and safety notes are written for expats.'],
-              ].map(([title, copy]) => (
-                <div key={title} className="rounded-xl border border-[#dbe1d8] bg-[#f8faf8] p-4">
-                  <ShieldCheck className="mb-2 h-5 w-5 text-[#0f766e]" />
-                  <p className="text-sm font-black">{title}</p>
-                  <p className="mt-1 text-xs leading-relaxed text-[#64748b]">{copy}</p>
-                </div>
-              ))}
-            </div>
+            <p className="mt-5">
+              <a href="/answers/temporary-housing-anmeldung" className="text-sm font-bold text-[#0f675b] underline underline-offset-4">Booking temporary housing? Check Anmeldung before you pay.</a>
+            </p>
           </div>
         </section>
 

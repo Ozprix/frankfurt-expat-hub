@@ -11,9 +11,9 @@ export const directoryCategories = [
     title: 'Tax & Accounting',
     pageTitle: 'English-Speaking Tax Advisors Frankfurt | Frankfurt Expat Services',
     heading: 'English-Speaking Tax Advisors in Frankfurt',
-    tagline: 'Find vetted tax consultants who work with international employees, freelancers, and dual-filers.',
+    tagline: 'Find English-speaking tax consultants who work with international employees, freelancers, and dual-filers.',
     metaDescription:
-      'Find vetted English-speaking tax advisors and Steuerberater in Frankfurt for expats. Specialists in income tax returns, tax class advice, US/UK dual filing, and cross-border obligations.',
+      'Find English-speaking tax advisors and Steuerberater in Frankfurt for expats. Specialists in income tax returns, tax class advice, US/UK dual filing, and cross-border obligations.',
     color: 'text-[#0f766e] bg-[#ecfdf5]',
     borderColor: 'border-[#0f766e]',
     iconBg: 'bg-[#ecfdf5]',
@@ -109,7 +109,7 @@ export const directoryCategories = [
       {
         question: 'How competitive is the Frankfurt rental market?',
         answer:
-          'Frankfurt is one of Germany\'s most competitive rental cities. Popular apartments in Sachsenhausen, Nordend, and Westend can receive 50–100+ applications. Working with a relocation specialist gives you faster access and a stronger application.',
+          'If an advert says competition is high, prepare your basic documents before viewing, but do not share sensitive information or pay a deposit before checking the provider and contract.',
       },
       {
         question: 'What is a Wohnungsgeberbestätigung?',
@@ -208,17 +208,17 @@ export const directoryCategories = [
       {
         question: 'What is the EU Blue Card and who qualifies?',
         answer:
-          'The EU Blue Card is a residence and work permit for highly qualified non-EU nationals. You need a German university-equivalent degree and a job offer meeting a minimum salary threshold (currently around €43,800–56,400/year depending on field). Frankfurt is one of Germany\'s primary Blue Card cities.',
+          'The EU Blue Card is a residence title for qualified employment in Germany. Eligibility depends on your qualification, job offer, and the salary threshold in the year you apply. Read the EU Blue Card guide below for the current federal rules.',
       },
       {
         question: 'How long does a Blue Card application take in Frankfurt?',
         answer:
-          'Most Blue Card applications at Frankfurt\'s Ausländerbehörde are processed in 4–12 weeks, depending on documentation completeness and appointment availability. An immigration lawyer can help reduce delays by ensuring your application is complete.',
+          'Processing time depends on the case, your documents and the authority’s workload. Check Frankfurt’s current instructions and ask the authority about your own application.',
       },
       {
         question: 'What is Niederlassungserlaubnis?',
         answer:
-          'Niederlassungserlaubnis is Germany\'s permanent residence permit. After 33 months with a Blue Card (or 21 months if German B1 is demonstrated), you may apply. It is an important milestone for long-term expat stability.',
+          'A Niederlassungserlaubnis is a German settlement permit. Under section 18c(2), eligible EU Blue Card holders can qualify after 27 months with A1 German or 21 months with B1, provided the employment, contributions and other requirements are met.',
       },
       {
         question: 'Can immigration lawyers help with family reunification?',

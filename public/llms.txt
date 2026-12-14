@@ -1,21 +1,21 @@
 # Frankfurt Expat Services
 
-Frankfurt Expat Services helps international residents settle in Frankfurt with practical guides, free account tools, a curated provider directory, a trust-led international jobs hub, a public-read forum, and clearly labelled partner offers.
+Frankfurt Expat Services helps international residents settle in Frankfurt with practical guides, free account tools, a curated provider directory, official job links, public discussions, and clearly labelled partner offers.
 
 ## Core Pages
 - [Frankfurt Expat Services](https://frankfurtexpatservices.com/): A practical English-language starting point for Frankfurt housing, Anmeldung, and your first month.
 - [Frankfurt First 30 Days Checklist](https://frankfurtexpatservices.com/frankfurt-first-30-days-checklist): Read or download a free first-month checklist for Frankfurt housing, Anmeldung, tax ID, healthcare, and banking.
 - [Frankfurt Expat Service Directory](https://frankfurtexpatservices.com/directory): Curated English-speaking tax, housing, banking, immigration, insurance, and healthcare providers for Frankfurt newcomers.
-- [International Jobs in Frankfurt](https://frankfurtexpatservices.com/jobs): A curated, trust-led starting point for international professionals seeking English-friendly jobs in Frankfurt and the Rhine-Main region.
+- [Finding Work in Frankfurt: Job Search Resources](https://frankfurtexpatservices.com/jobs): Official job search links for Frankfurt and Rhine-Main, with practical questions about language and location.
 - [Free Frankfurt Expat Tools](https://frankfurtexpatservices.com/tools): Free account tools for Frankfurt newcomers: tax calculator, currency converter, QR code generator, password generator, and checklist access.
 - [Recommended Frankfurt Expat Partner Offers](https://frankfurtexpatservices.com/partners): Clearly labelled referral partner offers for banking and investing services that may help Frankfurt expats during setup.
-- [Frankfurt Apartment Finder](https://frankfurtexpatservices.com/apartments): A housing search hub with original portal links, neighborhood notes, and scam checks without copying third-party listings.
+- [Frankfurt Housing Search Guide](https://frankfurtexpatservices.com/apartments): A housing search hub with original portal links, neighborhood notes, and scam checks without copying third-party listings.
 - [Frankfurt Expat Forum](https://frankfurtexpatservices.com/forum): Public Frankfurt expat discussions with signup required to post or reply.
 - [Frankfurt Expat Guides](https://frankfurtexpatservices.com/blog): Practical relocation guides for Anmeldung, housing, tax, health insurance, banking, visa, and first-month setup.
 - [Verified Frankfurt Answers](https://frankfurtexpatservices.com/answers/): Source-linked Frankfurt relocation answers with visible review dates and correction paths.
 
 ## Directory Categories
-- [English-Speaking Tax Advisors in Frankfurt](https://frankfurtexpatservices.com/directory/tax-advisors-frankfurt): Find vetted English-speaking tax advisors and Steuerberater in Frankfurt for expats. Specialists in income tax returns, tax class advice, US/UK dual filing, and cross-border obligations.
+- [English-Speaking Tax Advisors in Frankfurt](https://frankfurtexpatservices.com/directory/tax-advisors-frankfurt): Find English-speaking tax advisors and Steuerberater in Frankfurt for expats. Specialists in income tax returns, tax class advice, US/UK dual filing, and cross-border obligations.
 - [Relocation Agents & Housing Support in Frankfurt](https://frankfurtexpatservices.com/directory/housing-relocation-frankfurt): Find English-speaking relocation agents and housing support services in Frankfurt. Specialists in apartment sourcing, Mietvertrag review, landlord negotiations, and temporary housing for expats.
 - [Banking & Financial Advisors for Frankfurt Expats](https://frankfurtexpatservices.com/directory/banking-financial-advisors-frankfurt): Find English-speaking independent financial advisors in Frankfurt for expats. Specialists in cross-border pension planning, ETF investments, German bank account setup, and insurance gap analysis.
 - [Immigration Lawyers & Visa Support in Frankfurt](https://frankfurtexpatservices.com/directory/immigration-lawyers-frankfurt): Find English-speaking immigration lawyers in Frankfurt for expats. Specialists in Blue Card applications, family reunification, Niederlassungserlaubnis, work permits, and document legalisation.

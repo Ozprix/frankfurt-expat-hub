@@ -13,13 +13,13 @@ const FeatureAnnouncementBanner = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-col sm:flex-row items-center justify-between gap-4">
         <div className="flex items-center gap-2 text-sm font-medium">
           <Sparkles className="w-4 h-4 text-amber-300" />
-          <span>New tools available! Check out our Forum, Video Tutorials, and Cost Calculator.</span>
+          <span>Working through your move? Pick up where you left off on the first-month checklist.</span>
         </div>
         <div className="flex items-center gap-4">
-          <Link to="/features" className="text-xs bg-white text-teal-700 px-3 py-1.5 rounded-full font-bold hover:bg-teal-50 transition-colors whitespace-nowrap">
-            Explore Features
+          <Link to="/frankfurt-first-30-days-checklist" className="text-xs bg-white text-teal-700 px-3 py-1.5 rounded-full font-bold hover:bg-teal-50 transition-colors whitespace-nowrap">
+            Open checklist
           </Link>
-          <button 
+          <button type="button" aria-label="Dismiss checklist reminder"
             onClick={() => setIsVisible(false)}
             className="text-teal-200 hover:text-white transition-colors"
           >

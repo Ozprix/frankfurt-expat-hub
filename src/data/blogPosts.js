@@ -1099,6 +1099,10 @@ export const blogPosts = [
           'Before paying a deposit or booking fee, ask in writing: "Can you provide the landlord confirmation for Anmeldung in Frankfurt for this exact address?" A clear yes is useful. A vague answer such as "many guests register" is not enough. Keep the written confirmation with your booking documents.',
       },
       {
+        heading: 'A message to send before booking',
+        body: 'English: Can you issue a Wohnungsgeberbestätigung for this exact Frankfurt address after I move in? German: Können Sie mir nach dem Einzug eine Wohnungsgeberbestätigung für diese genaue Adresse in Frankfurt ausstellen? Get the reply in writing and check the City’s registration guidance if the arrangement is unclear.',
+      },
+      {
         heading: 'Sublets need extra care',
         body:
           'For a sublet, the main tenant may need permission from the landlord, and the confirmation must still be accurate. Make sure your name, move-in date, full address, and the provider details match your registration form. If the mailbox does not show your name, important letters such as the tax ID can fail to arrive.',
@@ -1113,6 +1117,7 @@ export const blogPosts = [
       { label: 'Open the First 30 Days checklist', href: '/frankfurt-first-30-days-checklist' },
       { label: 'Quick answer: temporary housing and Anmeldung', href: '/answers/temporary-housing-anmeldung' },
       { label: 'Browse housing support', href: '/directory/housing-relocation-frankfurt' },
+      { label: 'City of Frankfurt: confirmation from the landlord', href: 'https://frankfurt.de/english/service-and-city-hall/service-and-administration/municipal-offices/citizens-office-statistics-and-elections/our-services/confirmation-from-the-landlord' },
     ],
   },
   {
@@ -1802,7 +1807,7 @@ export const blogPosts = [
       },
       {
         heading: 'Getting covered quickly',
-        body: 'Online providers like HUK24, Getsafe, and Feather offer English-language sign-up and can provide coverage within 24 hours. For the most suitable policy structure (especially if you have a family, a dog, or rental obligations), an English-speaking insurance broker can compare options across multiple providers.',
+        body: 'Check directly whether the insurer offers the application and policy documents in English. Before relying on cover, confirm its start date, what the policy covers, who is included, and any exclusions in writing. If you use a broker, confirm their registration and fee arrangements.',
       },
       {
         heading: 'What Haftpflicht does not cover',
@@ -1886,26 +1891,31 @@ export const blogPosts = [
       'Everything Frankfurt expats need to know about the EU Blue Card — eligibility, salary thresholds, application steps, and what it leads to.',
     category: 'Visa',
     date: '2026-04-16',
+    updatedAt: '2026-12-14',
     readingTime: '7 min read',
     imageUrl: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Professional at work in an office',
     sections: [
       {
         heading: 'What the EU Blue Card is',
-        body: 'The EU Blue Card (Blaue Karte EU) is a combined work and residence permit for highly qualified non-EU nationals. It offers faster processing, a shorter path to permanent residence, and the right to bring family members. Frankfurt, as a major financial centre, processes a significant volume of Blue Card applications.',
+        body: 'The EU Blue Card (Blaue Karte EU) is a residence title for eligible non-EU nationals taking up qualified employment in Germany. It can shorten the route to a settlement permit for eligible holders. Family members may qualify under separate rules.',
       },
       {
         heading: 'Eligibility requirements',
-        body: 'You need: a recognized university degree (or equivalent qualification), a job offer in Germany in a profession matching your qualification, and a minimum annual salary of approximately €43,800 for regulated professions (doctors, engineers, IT) or €56,400 for general applicants in 2025. Exact thresholds are updated annually.',
+        body: 'In 2026 the standard minimum salary is €50,700 gross per year. A lower threshold of €45,934.20 can apply to eligible shortage occupations and recent graduates, subject to the applicable approval rules. A qualifying job offer generally needs to last at least six months. Special rules apply to some IT professionals without a degree. Check the federal Blue Card page for the salary threshold in the year you apply and for all qualification requirements.',
       },
       {
         heading: 'The application process at Frankfurt Ausländerbehörde',
-        body: 'Submit your application at the Frankfurt Ausländerbehörde (foreigners\' authority). Required documents typically include: passport, biometric photo, university degree (certified translation if not in German/English), employment contract, proof of health insurance, and the application form. Processing time is typically 4–12 weeks depending on workload and document completeness.',
+        body: 'Check the Frankfurt foreigners authority for the current application process and its document checklist. Depending on your case, prepare your passport, proof of qualification, employment offer and proof of health insurance. There is no single processing timeline for every application.',
       },
       {
         heading: 'What the Blue Card leads to',
-        body: 'After 33 months of Blue Card holding (or 21 months with B1 German language certification), you can apply for the Niederlassungserlaubnis (permanent residence permit). After 8 years of legal residence, German citizenship may be possible depending on individual circumstances.',
+        body: 'Under section 18c(2) of the Residence Act, eligible EU Blue Card holders may qualify for a settlement permit after 27 months of qualifying employment and contributions with A1 German, or after 21 months with B1. Other conditions apply. Naturalisation is a separate process.',
       },
+    ],
+    links: [
+      { label: 'Federal guidance: EU Blue Card qualifications and current salary thresholds', href: 'https://www.make-it-in-germany.com/en/visa-recognition/visa-types/eu-blue-card' },
+      { label: 'Residence Act: settlement permits for skilled workers and Blue Card holders', href: 'https://www.gesetze-im-internet.de/aufenthg_2004/__18c.html' },
     ],
   },
   {
@@ -2002,13 +2012,14 @@ export const blogPosts = [
       'The Niederlassungserlaubnis and EU long-term residence — eligibility timelines, language requirements, and financial conditions for Frankfurt expats.',
     category: 'Visa',
     date: '2026-04-08',
+    updatedAt: '2026-12-14',
     readingTime: '5 min read',
     imageUrl: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Frankfurt city skyline from Sachsenhausen',
     sections: [
       {
         heading: 'What permanent residence gives you',
-        body: 'The Niederlassungserlaubnis (NE) is an unlimited residence permit with no renewal requirement. It allows you to work in any occupation without restrictions, access public benefits on equal terms with German citizens, and is a stepping stone toward German citizenship. It is one of the most significant immigration milestones for long-term Frankfurt residents.',
+        body: 'A Niederlassungserlaubnis (NE) is a permanent residence permit. It generally allows employment or self-employment. It is not citizenship, and benefit eligibility depends on the rules for each benefit. Check how extended absences can affect your residence status.',
       },
       {
         heading: 'Standard eligibility conditions',
@@ -2016,12 +2027,16 @@ export const blogPosts = [
       },
       {
         heading: 'The Blue Card fast-track',
-        body: 'Blue Card holders can apply for NE after just 33 months (or 21 months with B1 German). This makes the Blue Card significantly more advantageous than a standard work permit for long-term Frankfurt residents.',
+        body: 'Eligible EU Blue Card holders can qualify after 27 months of qualifying employment and contributions with A1 German, or 21 months with B1. Check the remaining requirements under section 18c(2) of the Residence Act.',
       },
       {
         heading: 'Planning ahead',
         body: 'Start thinking about NE eligibility at least 12 months before your target date. Ensure your pension contributions are documented, language certification is current, and your income projections are solid. An immigration lawyer familiar with Frankfurt cases can review your eligibility and documentation well in advance.',
       },
+    ],
+    links: [
+      { label: 'Federal guidance: settlement permits by residence category', href: 'https://www.make-it-in-germany.com/en/arriving-living/long-term/settlement-permit' },
+      { label: 'Residence Act: skilled-worker and EU Blue Card routes', href: 'https://www.gesetze-im-internet.de/aufenthg_2004/__18c.html' },
     ],
   },
 ];

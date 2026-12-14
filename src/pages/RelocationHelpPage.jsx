@@ -18,23 +18,23 @@ const NEEDS = [
 ];
 
 const TRUST = [
-  { icon: BadgeCheck, title: '100% English-speaking', desc: 'No German required. Every specialist works fluently in English.' },
-  { icon: MapPin, title: 'Local Frankfurt experts', desc: 'People who actually know the Bürgeramt, the districts, and the process.' },
-  { icon: Banknote, title: 'Free to get matched', desc: 'Tell us what you need — getting connected costs you nothing.' },
+  { icon: BadgeCheck, title: 'Request help in English', desc: 'Confirm that the provider can work with you in English before booking.' },
+  { icon: MapPin, title: 'Frankfurt area', desc: 'Use the form for housing, registration or other Frankfurt relocation questions.' },
+  { icon: Banknote, title: 'No fee to ask', desc: 'There is no fee to send a request. Providers set their own fees.' },
 ];
 
 const FAQ = [
   {
     q: 'How much does this cost?',
-    a: 'Getting matched is free. Each specialist sets their own transparent fees, which they share with you up front before you commit to anything.',
+    a: 'Sending a request is free. If you choose to hire a provider, agree on the scope and fee directly with them.',
   },
   {
     q: 'Who will I be connected with?',
-    a: 'Vetted English-speaking relocation specialists, advisors, and service providers based in and around Frankfurt — matched to whatever you selected above.',
+    a: 'If we can suggest a provider for your needs, we will let you know. An enquiry does not guarantee an introduction.',
   },
   {
     q: 'How fast will I hear back?',
-    a: 'You will get an email confirmation immediately, and we aim to connect you with the right specialist within 24–48 business hours.',
+    a: 'We review requests as they come in. We do not promise a response time or provider availability.',
   },
 ];
 
@@ -78,8 +78,8 @@ const RelocationHelpPage = () => {
   return (
     <div className="min-h-screen bg-[#f3f4ef]">
       <SEOHead
-        title="Get Matched With a Vetted English-Speaking Frankfurt Expert"
-        description="Relocating to Frankfurt? Tell us what you need — visa & Anmeldung, apartment hunting, or tax setup — and we'll connect you with a trusted English-speaking local specialist. Free."
+        title="Request Relocation Help in Frankfurt"
+        description="Send a Frankfurt relocation enquiry in English. Ask about finding housing, registering your address, or locating local professional help."
         canonical="/relocation-help"
         noindex
       />
@@ -90,11 +90,10 @@ const RelocationHelpPage = () => {
           <section>
             <p className="text-xs font-black uppercase tracking-[0.2em] text-[#0f766e]">Frankfurt Expat Services</p>
             <h1 className="mt-3 text-4xl font-black leading-tight text-[#0f172a] sm:text-5xl">
-              Relocating to Frankfurt? Get matched with a vetted English-speaking expert.
+              Request relocation help in Frankfurt
             </h1>
             <p className="mt-5 text-lg leading-relaxed text-[#475569]">
-              Skip the confusing German paperwork and the guesswork. Tell us what you need — Anmeldung &amp; visa,
-              apartment hunting, or tax setup — and we&apos;ll connect you with the right trusted local specialist.
+              Tell us what you need help with, such as housing or Anmeldung. If we can suggest a relevant service provider, we’ll reply by email.
             </p>
 
             <div className="mt-8 space-y-4">
@@ -117,16 +116,15 @@ const RelocationHelpPage = () => {
             {done ? (
               <div className="flex flex-col items-center py-10 text-center">
                 <CheckCircle className="h-12 w-12 text-[#0f766e]" />
-                <h2 className="mt-4 text-2xl font-black text-[#0f172a]">You&apos;re matched into the queue.</h2>
+                <h2 className="mt-4 text-2xl font-black text-[#0f172a]">Request received</h2>
                 <p className="mt-3 text-sm leading-relaxed text-[#475569]">
-                  Check your inbox for a confirmation. We&apos;ll connect you with the right Frankfurt specialist
-                  within 24–48 business hours.
+                  We’ll review your request. You can use the first-month checklist while you wait.
                 </p>
               </div>
             ) : (
               <>
-                <h2 className="text-2xl font-black text-[#0f172a]">Get matched — free</h2>
-                <p className="mt-1 text-sm text-[#475569]">Takes 30 seconds. No obligation.</p>
+                <h2 className="text-2xl font-black text-[#0f172a]">Send a relocation request</h2>
+                <p className="mt-1 text-sm text-[#475569]">No fee to send a request.</p>
 
                 <form onSubmit={onSubmit} className="mt-6 space-y-4">
                   {/* honeypot: hidden from users, catches bots */}
@@ -175,7 +173,7 @@ const RelocationHelpPage = () => {
                     className="inline-flex w-full items-center justify-center rounded-xl bg-[#0f766e] px-6 py-3.5 text-sm font-bold text-white transition hover:bg-[#115e59] disabled:cursor-not-allowed disabled:opacity-70"
                   >
                     {loading ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : null}
-                    {loading ? 'Sending…' : 'Get my free match'}
+                    {loading ? 'Sending…' : 'Send request'}
                   </button>
 
                   <p className="flex items-center gap-1.5 text-xs text-[#64748b]">

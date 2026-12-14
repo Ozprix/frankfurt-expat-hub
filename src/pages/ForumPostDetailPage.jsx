@@ -9,7 +9,6 @@ import { useToast } from '@/components/ui/use-toast';
 import SEOHead from '@/components/SEOHead';
 import LinkifiedUserContent from '@/components/LinkifiedUserContent';
 import { schemaBreadcrumb } from '@/utils/structuredData';
-import { forumPostsData } from '@/data/forumPostsData';
 
 const isSeedId = (id) => typeof id === 'string' && id.startsWith('seed-');
 
@@ -82,6 +81,13 @@ const ForumPostDetailPage = () => {
       setLoading(true);
       setError(null);
 
+      if (isSeedId(id)) {
+        setPost(null);
+        setError(new Error('Example discussion is not a public forum post.'));
+        setLoading(false);
+        return;
+      }
+
       // Fetch post
       const { data: postData, error: postErr } = await supabaseClient
         .from('forum_posts')
@@ -92,10 +98,9 @@ const ForumPostDetailPage = () => {
       if (cancelled) return;
 
       if (postErr) {
-        const fallback = forumPostsData.find((p) => p.id === id);
-        setError(fallback ? null : postErr);
-        setPost(fallback ? { ...fallback, _isSeed: true } : null);
-        setUpvoteCount(fallback?.upvotes || 0);
+        setError(postErr);
+        setPost(null);
+        setUpvoteCount(0);
       } else {
         const enriched = { ...postData, category: postData.forum_categories?.name || 'General' };
         setPost(enriched);
@@ -248,7 +253,7 @@ const ForumPostDetailPage = () => {
         title={post?.title ? `${post.title} | Frankfurt Expat Forum` : 'Forum Post | Frankfurt Expat Services'}
         description={post?.content ? `${post.content.slice(0, 155)}…` : 'Read Frankfurt expat forum discussions.'}
         canonical={`/forum/post/${id}`}
-        noindex={!post || (post.content || '').length < 120}
+        noindex={isSeedId(id) || !post || (post.content || '').length < 120}
       >
         {post && (
           <script type="application/ld+json">
@@ -278,8 +283,8 @@ const ForumPostDetailPage = () => {
           {/* ── Error ── */}
           {!loading && error && (
             <div className="rounded-xl border border-red-200 bg-red-50 p-8 text-center text-sm text-red-700">
-              This forum post could not be loaded.{' '}
-              <Link to="/forum" className="font-bold underline">Browse all posts</Link>
+              {isSeedId(id) ? 'This example discussion is not a public post.' : 'This forum post could not be loaded.'}{' '}
+              <a href="/answers/" className="font-bold underline">Browse Frankfurt Answers</a>
             </div>
           )}
 
@@ -293,11 +298,6 @@ const ForumPostDetailPage = () => {
                   <span className="rounded-full bg-[#ecfdf5] px-3 py-1 text-xs font-bold text-[#0f766e]">
                     {post.category}
                   </span>
-                  {isSeedId(id) && (
-                    <span className="rounded-full bg-amber-50 px-3 py-1 text-xs font-semibold text-amber-700">
-                      Demo content
-                    </span>
-                  )}
                 </div>
 
                 <h1 className="mt-4 text-2xl font-black leading-tight text-[#0f172a] sm:text-3xl">

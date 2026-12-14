@@ -1,66 +1,52 @@
-
-import React from 'react';
+import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import SEOHead from '@/components/SEOHead';
 import VideoCard from '@/components/VideoCard';
 import { useVideoTutorials } from '@/hooks/useVideoTutorials';
-import { Search } from '@/lib/icons';
+import { publicVideoLink } from '@/utils/publicVideoLink';
 
-const VideoTutorialsPage = () => {
+export default function VideoTutorialsPage() {
   const { videos, loading, error } = useVideoTutorials();
+  const [query, setQuery] = useState('');
+  const published = videos
+    .map((video) => ({ ...video, watchUrl: publicVideoLink(video.youtube_url) }))
+    .filter((video) => video.watchUrl && video.title?.trim());
+  const filtered = published.filter((v) =>
+    [v.title, v.category, v.description].join(' ').toLowerCase().includes(query.trim().toLowerCase()),
+  );
 
   return (
     <>
-      <SEOHead
-        title="Video Tutorials | Frankfurt Expat Services"
-        description="Watch step-by-step video guides covering Anmeldung, opening a German bank account, health insurance, and other Frankfurt relocation essentials."
-        canonical="/tutorials"
-      />
-
-      <div className="bg-gray-900 text-white py-16">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-4xl font-extrabold mb-4">Video Guides</h1>
-          <p className="text-xl text-gray-400 max-w-2xl mx-auto mb-8">
-            Step-by-step video tutorials to help you navigate bureaucracy, housing, and life in Frankfurt.
-          </p>
-          <div className="relative max-w-xl mx-auto">
-            <input 
-              type="text" 
-              placeholder="Search tutorials..." 
-              className="w-full pl-12 pr-4 py-3 rounded-full bg-gray-800 border-gray-700 text-white placeholder-gray-500 focus:ring-2 focus:ring-teal-500 focus:border-transparent outline-none"
-            />
-            <Search className="absolute left-4 top-3.5 text-gray-500 w-5 h-5" />
+      <SEOHead title="Frankfurt Video Guides | Frankfurt Expat Services"
+        description="Frankfurt newcomer videos, when available, and links to the written guides and first-month checklist."
+        canonical="/tutorials" noindex={published.length === 0} />
+      <div className="bg-[#f3f4ef] px-4 py-14 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-5xl">
+          <h1 className="text-4xl font-black text-[#122e2b]">Frankfurt video guides</h1>
+          {published.length > 0 && (
+            <label className="mt-6 block max-w-sm text-sm font-bold text-[#122e2b]">
+              Search videos
+              <input type="search" value={query} onChange={(e) => setQuery(e.target.value)}
+                className="mt-2 block w-full rounded-lg border border-[#dbe1d8] bg-white px-3 py-2" />
+            </label>
+          )}
+          {loading && published.length === 0 ? <p className="mt-4" role="status">Loading video guides…</p> : null}
+          {!loading && published.length === 0 && (
+            <section className="mt-6 rounded-xl border border-[#dbe1d8] bg-white p-6">
+              <h2 className="text-xl font-black">{error ? 'Videos are unavailable right now' : 'No video guides are published here yet'}</h2>
+              <p className="mt-2">Use the written resources in the meantime.</p>
+              <ul className="mt-4 grid gap-2 text-sm font-bold text-[#0f675b] underline underline-offset-4">
+                <li><Link to="/frankfurt-first-30-days-checklist">First 30 Days checklist</Link></li>
+                <li><Link to="/blog/anmeldung-frankfurt-checklist">How to prepare for Anmeldung in Frankfurt</Link></li>
+              </ul>
+            </section>
+          )}
+          {published.length > 0 && filtered.length === 0 && <p className="mt-4" role="status">No videos match that search.</p>}
+          <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {filtered.map((video) => <VideoCard key={video.id} video={video} />)}
           </div>
         </div>
-      </div>
-
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="flex overflow-x-auto gap-2 pb-6 mb-4 hide-scrollbar">
-          {['All', 'Bureaucracy', 'Housing', 'Health', 'Transport', 'Lifestyle'].map((cat, i) => (
-            <button 
-              key={cat} 
-              className={`px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap ${i === 0 ? 'bg-teal-600 text-white' : 'bg-white text-gray-600 hover:bg-gray-100 border border-gray-200'}`}
-            >
-              {cat}
-            </button>
-          ))}
-        </div>
-
-        {loading ? (
-          <div className="text-center py-12">Loading videos...</div>
-        ) : error ? (
-          <div className="text-center py-12 text-red-600">Video guides are unavailable right now.</div>
-        ) : videos.length === 0 ? (
-          <div className="text-center py-12 text-gray-500">No video guides have been published yet.</div>
-        ) : (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-            {videos.map(video => (
-              <VideoCard key={video.id} video={video} />
-            ))}
-          </div>
-        )}
       </div>
     </>
   );
-};
-
-export default VideoTutorialsPage;
+}

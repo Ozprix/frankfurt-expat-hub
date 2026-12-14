@@ -7,12 +7,12 @@ const faqs = [
 	  {
 	    question: 'Are all tools on your website really free?',
 	    answer:
-	      'Yes. The planning tools are free, but you need a free account to use them. Public landing pages and guides remain readable without login.',
+	      'Yes. You can read the guides and download the first-month checklist without an account. Sign in to use the calculators or save checklist progress.',
 	  },
 	  {
 	    question: 'Do I need an account to use the calculators?',
 	    answer:
-	      'Yes. Calculator access now requires a free account so we can focus on real users, retention, and better saved planning workflows.',
+	      'Yes. Calculator access requires a free account. Reading and downloading the first-month checklist does not.',
 	  },
   {
     question: 'How accurate is the German wage tax calculator?',
@@ -22,12 +22,12 @@ const faqs = [
   {
     question: 'How do you verify service providers?',
     answer:
-      'Each provider goes through manual review. We check English support quality, business credibility, relevant expat experience, transparent pricing, and responsiveness before listing.',
+      'The directory helps you find possible providers. Confirm their English support, professional credentials, fees and availability directly before hiring.',
   },
   {
     question: 'How can I list my business?',
     answer:
-      'Use the directory page and submit the listing form. We review submissions and respond within two business days when there is a fit for the current provider categories.',
+      'Use the provider application form. Tell us where you work, what you offer in English and which professional credentials apply. Submission does not guarantee inclusion.',
   },
   {
     question: 'What categories are you onboarding?',
@@ -62,12 +62,12 @@ const faqs = [
   {
     question: 'How can I contact you?',
     answer:
-      'Use the Contact page or email hello@frankfurtexpatservices.com. We typically respond within 24-48 business hours.',
+      'Use the Contact page or email hello@frankfurtexpatservices.com.',
   },
   {
     question: 'How often do you update tools and directory listings?',
     answer:
-      'Directory listings are updated as qualified partners join, and existing listings are reviewed regularly. Tools and guides receive rolling improvements as rules, user needs, and product coverage change.',
+      'Use the official sources linked from guides for current rules. If a listing is outdated or a guide needs correcting, tell us through the Contact page.',
   },
 ];
 
@@ -89,7 +89,7 @@ const FAQPage = () => {
           <p className="text-xs font-black uppercase tracking-[0.2em] text-[#0f766e]">FAQ</p>
           <h1 className="mt-3 text-4xl font-black text-[#0f172a] sm:text-5xl">Frequently Asked Questions</h1>
           <p className="mt-4 text-sm leading-relaxed text-[#475569]">
-            Quick answers about our free toolkit, trusted directory, and how we support Frankfurt&apos;s expat community.
+            What you can use without an account, how directory listings work, and how to contact us.
           </p>
 
           <div className="mt-8 space-y-3">

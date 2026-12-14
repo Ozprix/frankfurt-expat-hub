@@ -25,7 +25,6 @@ const footerLinks = [
       { label: 'Partner Offers', to: '/partners' },
       { label: 'Apartment Finder', to: '/apartments' },
       { label: 'Community Forum', to: '/forum' },
-      { label: 'Video Tutorials', to: '/tutorials' },
       { label: 'Pricing', to: '/pricing' },
       { label: 'How It Works', to: '/how-it-works' },
     ],
@@ -119,7 +118,7 @@ const Layout = ({ children }) => {
           {/* Bottom bar */}
           <div className="flex flex-col items-center justify-between gap-4 border-t border-[#1e3a35] py-6 sm:flex-row">
             <p className="text-xs text-[#64748b]">
-              © {new Date().getFullYear()} Frankfurt Expat Services · Free Tools · Trusted Directory · Community Focused
+              © {new Date().getFullYear()} Frankfurt Expat Services
             </p>
             <div className="flex items-center gap-4">
               <Link to="/privacy-policy" className="text-xs text-[#64748b] transition hover:text-[#94a3b8]">Privacy</Link>

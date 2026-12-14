@@ -49,7 +49,7 @@ const DirectoryProviderPage = () => {
               </section>
 
               <section className="mt-8 rounded-xl bg-[#f0fdfa] p-5">
-                <div className="flex gap-3"><ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#0f766e]" /><div><h2 className="font-black text-[#0f172a]">Directory review standard</h2><p className="mt-1 text-sm leading-relaxed text-[#475569]">We assess listed services for English-language support, clear service information, and fit for Frankfurt newcomers. A listing is not a guarantee of outcomes; always confirm credentials, scope, fees, and availability directly.</p></div></div>
+                <div className="flex gap-3"><ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#0f766e]" /><div><h2 className="font-black text-[#0f172a]">Before contacting this provider</h2><p className="mt-1 text-sm leading-relaxed text-[#475569]">Check the provider’s current services, language support, fees, and availability directly. For regulated work, verify the relevant registration or licence. A listing is not an endorsement.</p></div></div>
               </section>
 
               {provider.url ? <a href={provider.url} target="_blank" rel="noopener noreferrer" onClick={() => trackConversionEvent('directory_provider_website_click', { provider_name: provider.name, provider_category: provider.category, provider_url: provider.url })} className="mt-8 inline-flex items-center gap-2 rounded-lg border border-[#0f766e] px-4 py-2.5 text-sm font-bold text-[#0f766e] hover:bg-[#f0fdfa]">Visit provider website <ExternalLink className="h-4 w-4" /></a> : null}

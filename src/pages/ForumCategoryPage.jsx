@@ -4,7 +4,6 @@ import { ArrowLeft, PlusCircle } from '@/lib/icons';
 import SEOHead from '@/components/SEOHead';
 import ForumPostCard from '@/components/ForumPostCard';
 import { getForumCategoryBySlug } from '@/data/forumCategories';
-import { forumPostsData } from '@/data/forumPostsData';
 import { supabaseClient } from '@/config/supabaseClient';
 import { schemaBreadcrumb } from '@/utils/structuredData';
 import { useAuth } from '@/context/AuthContext';
@@ -30,19 +29,13 @@ const ForumCategoryPage = () => {
         .limit(30);
 
       const keywords = category.keywords.map((keyword) => keyword.toLowerCase());
-      const categoryFallbackPosts = forumPostsData
-        .filter((post) => {
-          const haystack = `${post.category} ${post.title} ${post.content}`.toLowerCase();
-          return keywords.some((keyword) => haystack.includes(keyword));
-        })
-        .sort((a, b) => new Date(b.created_at) - new Date(a.created_at));
-
       if (fetchError) {
         console.error('Forum category fetch error:', fetchError);
-        setError(null);
-        setPosts(categoryFallbackPosts);
+        setError(fetchError);
+        setPosts([]);
       } else {
         const livePosts = (data || [])
+          .filter((post) => !String(post.id).startsWith('seed-'))
           .map((post) => ({
             ...post,
             category: post.forum_categories?.name || 'General',
@@ -51,7 +44,7 @@ const ForumCategoryPage = () => {
             const haystack = `${post.category} ${post.title} ${post.content}`.toLowerCase();
             return keywords.some((keyword) => haystack.includes(keyword));
           });
-        setPosts(livePosts.length ? livePosts : categoryFallbackPosts);
+        setPosts(livePosts);
       }
 
       setLoading(false);
@@ -120,10 +113,9 @@ const ForumCategoryPage = () => {
               </div>
             ) : posts.length === 0 ? (
               <div className="rounded-xl border border-gray-200 bg-white p-8 text-center">
-                <h2 className="font-bold text-gray-900">No useful discussions are indexed here yet.</h2>
+                <h2 className="font-bold text-gray-900">No posts in this category yet.</h2>
                 <p className="mx-auto mt-2 max-w-xl text-sm leading-relaxed text-gray-600">
-                  Start the first high-quality question in this category. Thin forum category pages stay out
-                  of search until there is enough useful content.
+                  Ask a question, or check the <a href="/answers/" className="font-bold text-teal-700 underline">Frankfurt Answers library</a> for source-linked guides.
                 </p>
               </div>
             ) : (

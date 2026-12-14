@@ -2,20 +2,14 @@
 import { useState, useEffect } from 'react';
 import { supabaseClient } from '@/config/supabaseClient';
 import { forumCategoryPages } from '@/data/forumCategories';
-import { forumPostsData } from '@/data/forumPostsData';
 
 const fallbackCategories = forumCategoryPages.map((category) => ({
   id: category.slug,
   slug: category.slug,
   name: category.name,
   description: category.description,
-  post_count: forumPostsData.filter((post) => post.category === category.name).length,
+  post_count: 0,
 }));
-
-const fallbackPosts = forumPostsData
-  .slice()
-  .sort((a, b) => new Date(b.created_at) - new Date(a.created_at))
-  .slice(0, 5);
 
 export const useForum = () => {
   const [categories, setCategories] = useState([]);
@@ -43,15 +37,15 @@ export const useForum = () => {
       if (postsResult.error) throw postsResult.error;
 
       setCategories(categoriesResult.data?.length ? categoriesResult.data : fallbackCategories);
-      setRecentPosts((postsResult.data?.length ? postsResult.data : fallbackPosts).map((post) => ({
+      setRecentPosts((postsResult.data || []).filter((post) => !String(post.id).startsWith('seed-')).map((post) => ({
         ...post,
         category: post.forum_categories?.name || post.category || 'General',
       })));
     } catch (err) {
       console.error('Forum fetch error:', err);
-      setError(null);
+      setError(err);
       setCategories(fallbackCategories);
-      setRecentPosts(fallbackPosts);
+      setRecentPosts([]);
     } finally {
       setLoading(false);
     }

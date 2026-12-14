@@ -23,7 +23,7 @@ export const schemaWebSite = () => ({
   name: ORG_NAME,
   url: BASE_URL,
   description:
-    'Free browser-based tools and a vetted English-speaking service directory for expats settling in Frankfurt, Germany.',
+    'English-language guides for moving to Frankfurt, a free first-month checklist, and a directory of local services.',
 });
 
 /* ── 2. Organization ───────────────────────────────────────────────────── */

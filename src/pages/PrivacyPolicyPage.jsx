@@ -33,7 +33,7 @@ const privacySections = [
 	  {
 	    title: '5. Tools, Cookies, And Local Storage',
 	    body: [
-	      'The relocation tools require a free account. Salary calculator inputs and generated passwords are processed in your browser. Checklist progress, onboarding answers, document checklist status, and reminder preferences may be saved to your account so they work across devices.',
+	      'You can read or download the First 30 Days checklist without an account. The calculators require a free account. Salary calculator inputs and generated passwords are processed in your browser. Checklist progress, onboarding answers, document checklist status, and reminder preferences may be saved to your account so they work across devices.',
 	      'The currency converter loads exchange-rate data from an external API. The QR generator sends the entered QR content to an external QR-code service to create the preview image, so sensitive information should not be entered there.',
 	      'Non-essential analytics, advertising, affiliate tracking, or similar cookies and local storage should only be enabled after a valid consent choice where required. You can reopen the consent controls from Cookie Settings in the footer.',
 	    ],

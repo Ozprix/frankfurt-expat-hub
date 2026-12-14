@@ -49,23 +49,23 @@ const categories = directoryCategories.map((cat) => ({
 const vettingSteps = [
   {
     icon: Globe,
-    title: 'Language Screening',
-    desc: 'We verify each partner can hold consultations and produce documents in English.',
+    title: 'Ask about English support',
+    desc: 'Confirm whether consultations and any documents you need are available in English.',
   },
   {
     icon: Star,
-    title: 'Reputation Check',
-    desc: 'References from at least three expat clients and confirmation of professional credentials.',
+    title: 'Check qualifications',
+    desc: 'For regulated services, ask which professional registration applies and where to check it.',
   },
   {
     icon: Users,
-    title: 'Responsiveness Test',
-    desc: 'Initial enquiries must be answered within 24 business hours — a key pain point for newcomers.',
+    title: 'Ask about availability',
+    desc: 'Confirm who will handle your case, the next available appointment, and how to get in touch.',
   },
   {
     icon: ShieldCheck,
-    title: 'Transparency Review',
-    desc: 'Clear, upfront pricing or an honest "first call free" offer before engagement.',
+    title: 'Get the price in writing',
+    desc: 'Ask what is included and whether the first call, translations, or follow-up work cost extra.',
   },
 ];
 
@@ -357,7 +357,7 @@ const DirectoryPage = () => {
     <>
       <SEOHead
         title="English-Speaking Service Directory Frankfurt | Frankfurt Expat Services"
-        description="Find vetted English-speaking tax consultants, housing agents, financial advisors, and relocation experts serving expats in Frankfurt, Germany."
+        description="Browse English-language tax, housing, relocation, legal and other service listings for Frankfurt. Contact providers directly to confirm scope and fees."
         canonical="/directory"
       />
 
@@ -370,18 +370,17 @@ const DirectoryPage = () => {
               <div>
                 <p className="text-xs font-black uppercase tracking-[0.2em] text-[#0f766e]">Service Directory</p>
                 <h1 className="mt-3 max-w-3xl text-4xl font-black leading-tight text-[#0f172a] sm:text-5xl">
-                  Vetted English-speaking experts for Frankfurt newcomers.
+                  Find English-speaking help in Frankfurt
                 </h1>
                 <p className="mt-4 max-w-xl text-base leading-relaxed text-[#475569]">
-                  Every partner in our directory is screened for language proficiency, professional credentials,
-                  clear service information, and fast response times — so you can skip the guesswork.
+                  Browse providers by the kind of help you need. Listings are a starting point: confirm English support, credentials, fees and availability with the provider before you book.
                 </p>
                 <div className="mt-6 max-w-2xl">
                   <SponsoredDisclosure />
                 </div>
 
-                <div className="mt-6 grid grid-cols-3 gap-4 sm:max-w-sm">
-                  {[['6', 'Service Categories'], ['<24h', 'Response Target'], ['Free', 'To Browse']].map(([v, l]) => (
+                <div className="mt-6 grid grid-cols-2 gap-4 sm:max-w-sm">
+                  {[['6', 'Service Categories'], ['Free', 'To Browse']].map(([v, l]) => (
                     <div key={l} className="rounded-xl border border-[#dbe1d8] bg-white p-4 text-center">
                       <p className="text-xl font-black text-[#0f172a]">{v}</p>
                       <p className="mt-0.5 text-xs font-semibold text-[#64748b]">{l}</p>
@@ -396,10 +395,9 @@ const DirectoryPage = () => {
                     <ShieldCheck className="h-5 w-5" />
                   </div>
                   <div>
-                    <p className="font-black text-[#0f172a]">Our vetting commitment</p>
+                    <p className="font-black text-[#0f172a]">What a listing means</p>
                     <p className="mt-1.5 text-sm leading-relaxed text-[#475569]">
-                      Partners are reviewed for English proficiency, professional credentials, transparent
-                      clear service information, and proven responsiveness to expat clients. We re-evaluate annually.
+                      Inclusion is not a guarantee of qualifications, turnaround, or availability. Check the provider’s own website and ask about your case before you pay.
                     </p>
                   </div>
                 </div>
@@ -459,10 +457,10 @@ const DirectoryPage = () => {
         <section className="border-y border-[#d7ddd3] bg-[#f8faf8] px-4 py-16 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-7xl">
             <div className="mb-10 text-center">
-              <p className="text-xs font-black uppercase tracking-[0.2em] text-[#0f766e]">How We Vet</p>
-              <h2 className="mt-2 text-3xl font-black text-[#0f172a]">What every partner goes through</h2>
+              <p className="text-xs font-black uppercase tracking-[0.2em] text-[#0f766e]">Before you book</p>
+              <h2 className="mt-2 text-3xl font-black text-[#0f172a]">Four questions to ask a provider</h2>
               <p className="mx-auto mt-3 max-w-xl text-base text-[#475569]">
-                We do the due diligence so you don't have to. Partners who don't meet the standard are not listed.
+                Use these checks for any professional you find through the directory.
               </p>
             </div>
 
@@ -496,15 +494,15 @@ const DirectoryPage = () => {
                 <h2 className="mt-4 text-2xl font-black text-[#0f172a]">Join the directory</h2>
                 <p className="mt-2 text-sm leading-relaxed text-[#475569]">
                   Are you an English-speaking professional serving Frankfurt's expat community? Apply to
-                  join our vetted directory. Listing eligibility is reviewed independently from any paid,
+                  be considered for the directory. Listing eligibility is separate from any paid,
                   clearly labelled visibility options.
                 </p>
                 <ul className="mt-5 space-y-3">
                   {[
-                    'Discovery call arranged within 2 business days',
+                    'Share your contact details and service area',
                     'A clear review standard before inclusion',
                     'Optional, labelled visibility opportunities after approval',
-                    'Annual re-verification to maintain trust signal',
+                    'Tell us if your listing changes',
                   ].map((item) => (
                     <li key={item} className="flex items-start gap-2 text-sm text-[#334155]">
                       <Check className="mt-0.5 h-4 w-4 flex-shrink-0 text-[#0f766e]" />

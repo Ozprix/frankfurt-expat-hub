@@ -1,46 +1,15 @@
-
 import React from 'react';
-import { Play, Clock, Star } from '@/lib/icons';
-import { Link } from 'react-router-dom';
-import { formatDuration } from '@/utils/videoUtils';
+import { Play } from '@/lib/icons';
 
-const VideoCard = ({ video }) => {
+export default function VideoCard({ video }) {
   return (
-    <Link to={`/tutorials/${video.id}`} className="group block bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-all border border-gray-100">
-      <div className="relative aspect-video bg-gray-200">
-        <img 
-          src={video.thumbnail_url} 
-          alt={video.title} 
-          className="w-full h-full object-cover"
-        />
-        <div className="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-colors flex items-center justify-center">
-          <div className="bg-white/90 p-3 rounded-full shadow-lg transform group-hover:scale-110 transition-transform">
-            <Play className="w-6 h-6 text-teal-600 fill-current" />
-          </div>
-        </div>
-        <div className="absolute bottom-2 right-2 bg-black/70 text-white text-xs px-2 py-1 rounded">
-          {formatDuration(video.duration)}
-        </div>
-      </div>
-      
-      <div className="p-4">
-        <div className="flex items-center justify-between mb-2">
-          <span className="text-xs font-semibold text-teal-600 uppercase tracking-wider">{video.category}</span>
-          <div className="flex items-center text-amber-500 text-xs">
-            <Star className="w-3 h-3 fill-current mr-1" />
-            {video.rating}
-          </div>
-        </div>
-        <h3 className="font-bold text-gray-900 mb-1 line-clamp-2 group-hover:text-teal-600 transition-colors">
-          {video.title}
-        </h3>
-        <div className="flex items-center text-xs text-gray-500 mt-2">
-          <Clock className="w-3 h-3 mr-1" />
-          <span>{video.views} views</span>
-        </div>
-      </div>
-    </Link>
+    <article className="rounded-xl border border-[#dbe1d8] bg-white p-5">
+      <p className="text-xs font-bold uppercase tracking-wide text-[#0f675b]">{video.category}</p>
+      <h2 className="mt-2 text-xl font-black text-[#122e2b]">{video.title}</h2>
+      {video.description && <p className="mt-2 text-sm leading-relaxed text-[#435c55]">{video.description}</p>}
+      <a href={video.watchUrl} className="mt-4 inline-flex min-h-11 items-center gap-2 text-sm font-bold text-[#0f675b] underline underline-offset-4">
+        <Play aria-hidden="true" className="h-4 w-4" /> Watch on YouTube
+      </a>
+    </article>
   );
-};
-
-export default VideoCard;
+}

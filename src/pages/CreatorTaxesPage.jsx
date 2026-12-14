@@ -13,7 +13,7 @@ import { ArrowLeft, BadgeCheck, CheckCircle, FileCheck, Sparkles, Loader2, Shiel
 
 const PAINS = [
   { icon: Sparkles, title: 'Gifted products & PR samples count', desc: 'In Germany, free products and collaborations can be taxable income. Logging them as you go beats reconstructing a year at deadline.' },
-  { icon: FileCheck, title: 'Your Steuerberater needs it organized', desc: 'Advisors charge by the hour. A clean, categorized pack of income, samples and expenses means less back-and-forth and a lower bill.' },
+  { icon: FileCheck, title: 'Your Steuerberater needs it organized', desc: 'Keep income, samples, expenses and receipts together so an adviser can review the records you have.' },
   { icon: BadgeCheck, title: 'Built for English-speaking creators', desc: 'No German accounting jargon. Track TikTok, Instagram and YouTube income and evidence in plain English.' },
 ];
 
@@ -32,7 +32,7 @@ const FAQ = [
   },
   {
     q: 'Can you connect me with a tax advisor for creators?',
-    a: 'Yes — tell us below and we will aim to match you with a vetted English-speaking Steuerberater who works with creators and freelancers in Germany.',
+    a: 'You can send a request. We will reply if we can suggest a tax adviser who works with creators and offers English-language service.',
   },
 ];
 
@@ -133,10 +133,9 @@ const CreatorTaxesPage = () => {
             {done ? (
               <div className="flex flex-col items-center py-10 text-center">
                 <CheckCircle className="h-12 w-12 text-[#0f766e]" />
-                <h2 className="mt-4 text-2xl font-black text-[#0f172a]">You&apos;re in the queue.</h2>
+                <h2 className="mt-4 text-2xl font-black text-[#0f172a]">Request received</h2>
                 <p className="mt-3 text-sm leading-relaxed text-[#475569]">
-                  Check your inbox for a confirmation. We&apos;ll aim to connect you with an English-speaking Steuerberater
-                  for creators within 24–48 business hours. In the meantime, start logging your records free.
+                  We’ll review your request. You can use Creator Records in the meantime.
                 </p>
                 <Link to="/signup" className="mt-5 text-sm font-bold text-[#0f766e] hover:underline">
                   Create your free account →
@@ -146,7 +145,7 @@ const CreatorTaxesPage = () => {
               <>
                 <h2 className="text-2xl font-black text-[#0f172a]">Want a tax advisor for creators?</h2>
                 <p className="mt-1 text-sm text-[#475569]">
-                  Get matched with a vetted English-speaking Steuerberater. Free to get matched — no obligation.
+                  Ask for an English-speaking tax adviser. Sending a request is free; any adviser fees are separate.
                 </p>
 
                 <form onSubmit={onSubmit} className="mt-6 space-y-4">

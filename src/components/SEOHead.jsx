@@ -20,7 +20,7 @@ import { useLocation } from 'react-router-dom';
 const BASE_URL   = 'https://frankfurtexpatservices.com';
 const DEFAULT_OG = `${BASE_URL}/og-image.jpg`;
 const SITE_NAME  = 'Frankfurt Expat Services';
-const DEFAULT_DESCRIPTION = 'Free browser-based tools and a vetted directory of English-speaking tax consultants, housing agents, and financial advisors for expats in Frankfurt, Germany.';
+const DEFAULT_DESCRIPTION = 'English-language guides for moving to Frankfurt, a free first-month checklist, and a directory of local services.';
 
 const SEOHead = ({
   /** Page <title>. Keep under 60 chars including site suffix if added. */
