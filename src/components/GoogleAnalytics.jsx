@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import { hasConsent } from '@/utils/consent';
+import { approvedFrankfurtCampaign } from '@/utils/frankfurtCampaign';
 
 import { GA_MEASUREMENT_ID as MEASUREMENT_ID } from '@/utils/googleAnalytics';
 
@@ -17,7 +18,8 @@ const removeAnalyticsCookies = () => {
 };
 
 const GoogleAnalytics = () => {
-  const { pathname } = useLocation();
+  const { pathname, search } = useLocation();
+  const campaign = approvedFrankfurtCampaign(pathname, search);
   const [enabled, setEnabled] = useState(() => hasConsent('analytics'));
 
   useEffect(() => {
@@ -39,12 +41,6 @@ const GoogleAnalytics = () => {
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || function gtag() { window.dataLayer.push(arguments); };
     window.gtag('js', new Date());
-    window.gtag('config', MEASUREMENT_ID, {
-      send_page_view: false,
-      allow_google_signals: false,
-      allow_ad_personalization_signals: false,
-    });
-
     if (!document.getElementById(SCRIPT_ID)) {
       const script = document.createElement('script');
       script.id = SCRIPT_ID;
@@ -58,13 +54,25 @@ const GoogleAnalytics = () => {
 
   useEffect(() => {
     if (!enabled || !window.gtag) return;
+    const location = new URL(pathname + campaign, window.location.origin).href;
+    // Configure the same sanitized URL for automatic engagement events as
+    // well as the manual page view. Do not send arbitrary query parameters.
+    const referrer = document.referrer ? new URL(document.referrer) : null;
+    window.gtag('config', MEASUREMENT_ID, {
+      update: true,
+      send_page_view: false,
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
+      page_location: location,
+      ...(referrer ? { page_referrer: referrer.origin + referrer.pathname } : {}),
+    });
     window.gtag('event', 'page_view', {
       page_path: pathname,
-      page_location: new URL(pathname, window.location.origin).href,
+      page_location: location,
       page_title: document.title,
       send_to: MEASUREMENT_ID,
     });
-  }, [enabled, pathname]);
+  }, [enabled, pathname, campaign]);
 
   return null;
 };
