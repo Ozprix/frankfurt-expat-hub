@@ -117,7 +117,8 @@ const BlogPostPage = () => {
   return (
     <>
       <SEOHead
-        title={`${post.title} | Frankfurt Expat Services`}
+        // ponytail: suffix only when it fits Google's ~60-char title width
+        title={post.title.length <= 32 ? `${post.title} | Frankfurt Expat Services` : post.title}
         description={post.description}
         canonical={`/blog/${post.slug}`}
         ogType="article"
@@ -129,6 +130,7 @@ const BlogPostPage = () => {
             description: post.description,
             slug: post.slug,
             datePublished: post.date,
+            dateModified: post.updatedAt,
             image: post.imageUrl,
           }))}
         </script>
@@ -162,6 +164,9 @@ const BlogPostPage = () => {
                   <CalendarDays className="h-4 w-4" />
                   {new Date(post.date).toLocaleDateString()}
                 </span>
+                {post.updatedAt && post.updatedAt !== post.date ? (
+                  <span>Updated {new Date(post.updatedAt).toLocaleDateString()}</span>
+                ) : null}
                 <span>{post.readingTime}</span>
               </div>
             </div>

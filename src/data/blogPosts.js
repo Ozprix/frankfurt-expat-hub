@@ -170,6 +170,7 @@ export const blogPosts = [
       'How life insurance works in Germany: term life (Risikolebensversicherung) vs savings policies, who needs it, how much cover to buy, what drives the price, and how to compare quotes and buy as an expat.',
     category: 'Insurance',
     date: '2026-11-04',
+    updatedAt: '2026-11-24',
     readingTime: '8 min read',
     imageUrl: 'https://images.unsplash.com/photo-1770191351727-e9954b63d910?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Red umbrella held up against a rainy city view',
@@ -1740,6 +1741,7 @@ Vielen Dank und freundliche Grüße
       'Who can get private health insurance (PKV) in Germany, what it costs compared with public cover (GKV), the 2026 income threshold, family cover, deductibles, pre-existing conditions and how hard it is to switch back.',
     category: 'Healthcare',
     date: '2026-04-15',
+    updatedAt: '2026-12-14',
     readingTime: '10 min read',
     imageUrl: 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Doctor consultation',
@@ -2027,34 +2029,65 @@ Vielen Dank und freundliche Grüße
   },
   {
     slug: 'permanent-residence-germany-basics',
-    title: 'Permanent residence in Germany: what Frankfurt expats should plan for',
+    title: 'Permanent residence in Germany: requirements, fast tracks and how to apply',
     description:
-      'The Niederlassungserlaubnis and EU long-term residence — eligibility timelines, language requirements, and financial conditions for Frankfurt expats.',
+      'How to get permanent residence in Germany (Niederlassungserlaubnis): the standard five-year route, faster routes for skilled workers, Blue Card holders and spouses, EU long-term residence, documents, fees and applying in Frankfurt.',
     category: 'Visa',
     date: '2026-04-08',
-    updatedAt: '2026-12-14',
-    readingTime: '5 min read',
+    updatedAt: '2026-12-18',
+    readingTime: '9 min read',
     imageUrl: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1400&q=80',
-    imageAlt: 'Frankfurt city skyline from Sachsenhausen',
+    imageAlt: 'Aeroplane wing above the clouds at sunset',
     sections: [
       {
         heading: 'What permanent residence gives you',
-        body: 'A Niederlassungserlaubnis (NE) is a permanent residence permit. It generally allows employment or self-employment. It is not citizenship, and benefit eligibility depends on the rules for each benefit. Check how extended absences can affect your residence status.',
+        body: 'Germany has two permanent residence permits: the settlement permit (Niederlassungserlaubnis) and the EU long-term residence permit (Erlaubnis zum Daueraufenthalt-EU). Both are unlimited in time, let you work in any job or be self-employed, and are no longer tied to a specific employer or purpose. You no longer need to renew your permit every few years, only the card itself when it expires. Permanent residence is not citizenship: you keep your nationality, cannot vote in federal elections, and can lose the permit if you live abroad for too long.',
       },
       {
-        heading: 'Standard eligibility conditions',
-        body: 'Generally: 5 years of legal residence in Germany with a valid residence permit, sufficient German pension contributions, adequate income without needing social benefits, adequate housing, no serious criminal record, and B1 German language certification. Some conditions can vary by permit type.',
+        heading: 'Standard requirements: the five-year route',
+        body: 'Under the general rule you can apply after holding a residence permit for five years. You also need 60 months of contributions to the German statutory pension insurance (or comparable payments), a secure income that covers your living costs without social benefits, adequate housing for you and your family, German at level B1, basic knowledge of the German legal and social system (usually shown with the Leben in Deutschland test or an integration course), and no relevant criminal record. Time spent studying in Germany generally counts at half its length towards the five years.',
       },
       {
-        heading: 'The Blue Card fast-track',
-        body: 'Eligible EU Blue Card holders can qualify after 27 months of qualifying employment and contributions with A1 German, or 21 months with B1. Check the remaining requirements under section 18c(2) of the Residence Act.',
+        heading: 'Faster route for skilled workers',
+        body: 'Skilled workers with a recognised qualification who hold a work-related residence permit can apply after three years. They need 36 months of pension contributions, German at B1 and the other general requirements. The period can be shorter for people who completed a degree or vocational training in Germany, so check the rule for your situation.',
       },
       {
-        heading: 'Planning ahead',
-        body: 'Start thinking about NE eligibility at least 12 months before your target date. Ensure your pension contributions are documented, language certification is current, and your income projections are solid. An immigration lawyer familiar with Frankfurt cases can review your eligibility and documentation well in advance.',
+        heading: 'Fast track for EU Blue Card holders',
+        body: 'EU Blue Card holders can get a settlement permit after 27 months of qualifying employment and pension contributions with German at level A1, or after 21 months with German at B1. You need to have held the Blue Card job for that period and meet the remaining general requirements, such as a secure income and basic knowledge of the legal and social system.',
+      },
+      {
+        heading: 'Other shorter routes',
+        body: 'Spouses of German citizens can usually apply after three years if the marriage continues and they speak German at B1. Self-employed people can apply after three years if their business is successful and their living costs are secured. Highly qualified specialists can in some cases get permanent residence straight away. Each route has its own conditions, so confirm which one you fall under before you collect documents.',
+      },
+      {
+        heading: 'EU long-term residence permit',
+        body: 'The EU long-term residence permit (Erlaubnis zum Daueraufenthalt-EU) also requires five years of residence, a secure income, health insurance, German at B1 and basic knowledge of the legal and social system. Its advantage is mobility: it makes it easier to move to and work in another EU country later, and you only lose it after 12 consecutive months outside the EU. The settlement permit generally expires after six months abroad unless the immigration office agrees otherwise, though Blue Card holders and their families get 12 months. You can hold both permits at the same time.',
+      },
+      {
+        heading: 'Documents to prepare',
+        body: 'Typical documents are your passport and current residence permit, a biometric photo, your pension insurance record (Versicherungsverlauf, free from the Deutsche Rentenversicherung), your employment contract and recent payslips or, if self-employed, tax assessments and accounts, your rental contract and registration certificate (Meldebescheinigung), proof of health insurance, your German language certificate and your Leben in Deutschland or integration course certificate. The immigration office can ask for more, so check its checklist before your appointment.',
+      },
+      {
+        heading: 'Applying in Frankfurt',
+        body: 'In Frankfurt you apply at the immigration office (Ausländerbehörde), which takes appointment requests online. Waiting times can be long, so request an appointment several months before you become eligible or before your current permit expires. If you apply before your current permit expires, a Fiktionsbescheinigung keeps your right to live and work in Germany while the application is processed. The fee is roughly €110 to €125, depending on the permit type.',
+      },
+      {
+        heading: 'Common reasons for delays or refusals',
+        body: 'Gaps in pension contributions, for example after freelance periods without statutory insurance, are the most common problem, so check your pension record early and fill gaps if possible. Other frequent issues are a language certificate below the required level, income that only just covers living costs for a family, a temporary job contract, or missing documents. Requesting your pension record a year before you plan to apply leaves time to fix errors.',
+      },
+      {
+        heading: 'Permanent residence or citizenship?',
+        body: 'Since June 2024 you can usually apply for German citizenship after five years of residence, and Germany now allows dual citizenship. Many expats therefore compare both options. Permanent residence is often quicker and keeps things simple if your home country does not allow dual citizenship, while citizenship gives you an EU passport, the right to vote and no risk of losing your status by living abroad.',
+      },
+      {
+        heading: 'Is permanent residence in Germany worth it?',
+        body: 'For most people planning to stay long term, yes. You stop renewing permits, you can change jobs or become self-employed freely, and banks and landlords often treat you as a lower risk. Rules and amounts change regularly, so confirm the current requirements with the immigration office or on Make it in Germany, or ask an immigration lawyer to review your case before you apply.',
       },
     ],
     links: [
+      { label: 'EU Blue Card in Frankfurt', href: '/blog/eu-blue-card-frankfurt-guide' },
+      { label: 'German citizenship requirements', href: '/blog/german-citizenship-requirements-expats' },
+      { label: 'Renewing your residence permit', href: '/blog/renew-residence-permit-germany-frankfurt-guide' },
       { label: 'Federal guidance: settlement permits by residence category', href: 'https://www.make-it-in-germany.com/en/arriving-living/long-term/settlement-permit' },
       { label: 'Residence Act: skilled-worker and EU Blue Card routes', href: 'https://www.gesetze-im-internet.de/aufenthg_2004/__18c.html' },
     ],
