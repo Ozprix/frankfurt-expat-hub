@@ -183,6 +183,11 @@ const ApartmentFinderPage = () => {
                   </li>
                 ))}
               </ul>
+              <div className="mt-6 border-t border-[#dbe1d8] pt-5">
+                <h3 className="font-bold">Ready to request a viewing?</h3>
+                <p className="mt-2 text-sm text-[#475569]">Try a German message and compare two flats by rent, bills and travel. The free sample is part of the paid Ozprix Studios rental kit.</p>
+                <a className="mt-3 inline-block font-semibold text-[#0f766e] underline" href="/germany-rental-application-kit/">Try the free rental tools</a>
+              </div>
             </div>
 
             <LeadCaptureForm
