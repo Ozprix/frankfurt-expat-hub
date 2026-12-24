@@ -1225,47 +1225,59 @@ Vielen Dank und freundliche Grüße
   },
   {
     slug: 'open-german-bank-account-frankfurt-expats',
-    title: 'How to open a German bank account as a Frankfurt expat',
+    title: 'How to open a German bank account as a foreigner',
     description:
-      'What newcomers should know about IBANs, Anmeldung, online banks, traditional banks, and using a German bank account for salary, rent, and health insurance.',
+      'Documents you need, opening an account before Anmeldung, online or branch banks, and your legal right to a basic account if a bank says no.',
     category: 'Banking',
     date: '2026-04-17',
-    readingTime: '6 min read',
-    imageUrl:
-      'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=1400&q=80',
+    updatedAt: '2026-12-24',
+    readingTime: '5 min read',
+    imageUrl: 'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Bank card and financial paperwork on a desk',
     sections: [
       {
-        heading: 'Why a German bank account matters',
-        body:
-          'A German bank account makes everyday setup easier. Employers can pay salary to a German IBAN, landlords may prefer it for rent and deposit payments, and health insurance or mobile contracts often expect SEPA direct debit. Some international accounts work, but a local account reduces friction.',
+        heading: 'Do you need a German account?',
+        body: 'A current account (Girokonto) makes daily life easier. Your salary, rent, health insurance and phone contract usually run through it, mostly by direct debit. An account from another EU country can work too: under EU payment rules, companies that take euro transfers or direct debits may not refuse your IBAN because it is from another SEPA country. In practice some still do, and a German IBAN avoids the argument.',
       },
       {
         heading: 'Can you open one before Anmeldung?',
-        body:
-          'Some banks require proof of address or a Meldebescheinigung before opening a full account. Others may allow online onboarding with passport or ID, video verification, and a reachable German address. Check the exact requirements before you rely on the account for salary or rent.',
+        body: 'Sometimes. Many traditional banks want to see your registration certificate (Meldebescheinigung). Some online banks accept a passport and a German address where you can receive post. Check two things first: whether the bank accepts your nationality\'s passport for online identification, and whether your name is on the letterbox, because cards and PINs often arrive by post.',
       },
       {
-        heading: 'Online bank or traditional branch?',
-        body:
-          'Online banks can be faster for newcomers who mainly need a German IBAN, card payments, SEPA transfers, and a simple app. Traditional banks can be better if you need branch support, cash services, complex credit products, or personal advice in Frankfurt.',
+        heading: 'Documents to have ready',
+        body: 'Most banks ask for:\n\n- Your passport or EU identity card\n- Your residence permit or visa, if you need one\n- Your registration certificate, if you already have it\n- Your tax ID, or a promise to send it later\n- Your tax numbers from other countries where you are taxed\n- An employment contract or payslip, especially if you want an overdraft or credit card',
       },
       {
-        heading: 'What to prepare',
-        body:
-          'Prepare your passport or national ID, German address, phone number, email address, tax residency details, and employment status. If you already completed Anmeldung, keep your Meldebescheinigung available. If you are paid soon, ask HR which IBAN formats they accept.',
+        heading: 'Online bank or branch?',
+        body: 'Online banks are quick to open and often free, with an app in English. They suit you if you mainly need a card and transfers. A savings bank (Sparkasse), cooperative bank (Volksbank) or large commercial bank costs more, but gives you a branch, easier cash deposits and someone to talk to about a mortgage. Many newcomers start online and add a second account later.',
       },
       {
-        heading: 'Investment accounts are separate',
-        body:
-          'A bank account is for salary, rent, and daily spending. An investing account is different and should be considered only after your emergency cash, insurance, and tax situation are clear. Newcomers should avoid rushing into products they do not understand.',
+        heading: 'Fees and cards to compare',
+        body: 'Look beyond the monthly fee. Check whether it is only waived above a certain monthly income, what cash withdrawals cost, and which card you get. Some shops and offices still take only cash or the German Girocard, so a Visa or Mastercard debit card alone can be a problem. Also check the interest rate for overdrafts, which is often high.',
+      },
+      {
+        heading: 'Your right to a basic account',
+        body: 'Everyone who is legally in the EU has the right to a basic account (Basiskonto) in Germany. That includes people without a fixed address and asylum seekers. The bank must offer it within ten business days of your complete application. It does not depend on your credit history. You can pay in and withdraw cash, make transfers and pay by card, but you do not normally get an overdraft.',
+      },
+      {
+        heading: 'If a bank refuses you',
+        body: 'Banks can reject a normal account without giving much of a reason, for example because you have no credit history in Germany. In that case, apply in writing for a basic account, using the official form that every bank has to provide. A bank can only refuse that for reasons set out in law, such as when you already have a usable account in Germany. If it still refuses, you can complain to the financial regulator BaFin free of charge.',
+      },
+      {
+        heading: 'Is your money safe?',
+        body: 'By law, deposits at banks in Germany are protected up to €100,000 per person and bank if the bank fails. Banks based in other EU countries have the same level of protection through their home country. Some payment apps are not banks and protect your money in a different way, so check before you keep large sums there.',
+      },
+      {
+        heading: 'After you open the account',
+        body: 'Give your new IBAN to your employer, landlord and health insurer. Never share a PIN or TAN, even with someone who says they work for your bank. When you leave Germany, keep the account open until your deposit, final salary and tax refund have arrived.',
       },
     ],
     links: [
-      { label: 'Open the First 30 Days checklist', href: '/frankfurt-first-30-days-checklist' },
-      { label: 'Browse banking and financial support', href: '/directory/banking-financial-advisors-frankfurt' },
+      { label: 'N26 vs Wise vs a traditional German bank', href: '/blog/n26-vs-wise-vs-german-bank-newcomers' },
+      { label: 'SCHUFA explained for newcomers', href: '/blog/schufa-explained-newcomers-germany' },
+      { label: 'First 30 Days checklist', href: '/frankfurt-first-30-days-checklist' },
+      { label: 'Banking and financial support in Frankfurt', href: '/directory/banking-financial-advisors-frankfurt' },
       { label: 'Ask the banking forum', href: '/forum/banking' },
-      { label: 'View partner offers', href: '/partners' },
     ],
   },
   {
@@ -1286,7 +1298,7 @@ Vielen Dank und freundliche Grüße
       },
       {
         heading: 'Core documents',
-        body: 'Most appointments require: a valid passport, one recent biometric photo, the completed application form, your registration certificate (Meldebescheinigung), your signed employment contract, a job description or employer declaration (Erklärung zum Beschäftigungsverhältnis) if requested, proof of health insurance, and your current visa. Bring originals and one set of copies.',
+        body: 'Most appointments require: a valid passport, a recent biometric photo (now usually taken digitally, so check your appointment letter), the completed application form, your registration certificate (Meldebescheinigung), your signed employment contract, a job description or employer declaration (Erklärung zum Beschäftigungsverhältnis) if requested, proof of health insurance, and your current visa. Bring originals and one set of copies.',
       },
       {
         heading: 'Degree and recognition',
@@ -1469,7 +1481,7 @@ Vielen Dank und freundliche Grüße
       },
       {
         heading: 'Other details on your payslip',
-        body: 'Besides the tax class, ELStAM also holds your church tax status and child allowances. If you registered a religion at your Anmeldung you pay church tax, which is 8% of your wage tax in Hesse. Check the first payslips carefully: a wrong tax class or missing tax ID is easy to fix early and annoying to correct later.',
+        body: 'Besides the tax class, ELStAM also holds your church tax status and child allowances. If you registered a religion at your Anmeldung you pay church tax, which is 9% of your wage tax in Hesse. Check the first payslips carefully: a wrong tax class or missing tax ID is easy to fix early and annoying to correct later.',
       },
       {
         heading: 'When to get professional advice',
@@ -1950,31 +1962,58 @@ Vielen Dank und freundliche Grüße
   },
   {
     slug: 'church-tax-germany-expats',
-    title: 'Church tax in Germany: what expats need to know',
+    title: 'Church tax in Germany: who pays, how much and how to leave',
     description:
-      'How Kirchensteuer works, who it applies to, how to deregister if relevant, and the financial impact on your Frankfurt payslip.',
+      'Who pays church tax in Germany, the 9% rate in Hesse, why your Anmeldung answer matters, and how to leave the church at a Frankfurt Bürgeramt.',
     category: 'Tax',
     date: '2026-04-10',
+    updatedAt: '2026-12-24',
     readingTime: '4 min read',
     imageUrl: 'https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Frankfurt cathedral exterior',
     sections: [
       {
         heading: 'What church tax is',
-        body: 'Kirchensteuer is an additional payroll deduction collected by the German state on behalf of recognised religious institutions. It applies at 8% of your income tax in Bavaria and Baden-Württemberg, and 9% elsewhere in Germany (including Frankfurt/Hessen). It only applies if you are registered as a church member.',
+        body: 'Church tax (Kirchensteuer) is a tax that some religious communities charge their members and the state collects for them. If you are employed, it comes off your salary automatically and appears on your payslip as KiSt or Kirchensteuer. If you are not a member, you do not pay it.',
       },
       {
-        heading: 'Who it applies to',
-        body: 'Church tax applies to members of Catholic, Protestant (Evangelical), and some other recognised churches who are tax residents in Germany. If you are not a member of one of these churches — or declare yourself as konfessionslos (no religious denomination) — you are not subject to Kirchensteuer.',
+        heading: 'How much it costs',
+        body: 'In Hesse, including Frankfurt, church tax is 9% of your income tax. In Bavaria and Baden-Württemberg it is 8%. It is a share of your tax, not of your salary: if you pay €600 of income tax a month, church tax is about €54. If you have children, the calculation takes child allowances into account, which can lower it.',
       },
       {
-        heading: 'Deregistering from a church (Kirchenaustritt)',
-        body: 'You can formally leave a church (and stop paying Kirchensteuer) at the Frankfurt Amtsgericht or Standesamt. There is a small administrative fee. The process typically takes 1–2 weeks and the deduction stops in the following payroll period. This is a personal and spiritual decision — the financial aspect is just one factor to consider.',
+        heading: 'Who has to pay',
+        body: 'You pay if you belong to a community that collects the tax and you live in Germany. These are mainly the Catholic Church, the regional Protestant churches and some smaller communities, including some Jewish ones. Muslims, Hindus, Buddhists and Orthodox Christians usually do not pay, because most of their communities do not collect it.',
       },
       {
-        heading: 'Declaring your status correctly',
-        body: 'When completing the Fragebogen zur steuerlichen Erfassung (tax registration questionnaire) after Anmeldung, you will be asked about church membership. Declare your status accurately. If you are unsure, konfessionslos is the correct declaration if you have no active church membership.',
+        heading: 'Your answer at Anmeldung matters',
+        body: 'The registration form at the Bürgeramt asks for your religion. Your answer goes to the tax office, and your employer uses that information to deduct the tax. Answer truthfully, and read the form before you sign it. If the wrong religion was recorded, ask the Bürgeramt to correct it.',
       },
+      {
+        heading: 'Baptised abroad but not practising?',
+        body: 'Membership does not depend on going to church. If you were baptised Catholic or Protestant in another country and never formally left, the church in Germany may still count you as a member. Writing "none" on the form does not end a membership. The church can check, and tax may be claimed for past years. If you are unsure about your status, get advice before you answer.',
+      },
+      {
+        heading: 'How to leave the church in Frankfurt',
+        body: 'In Frankfurt you declare that you are leaving (Kirchenaustritt) at a Bürgeramt, not at the registry office. You must have your main home in Frankfurt, go in person and bring your ID. The fee is €30. You can also do it in writing, but then your signature has to be certified by a notary or a local court. The city warns against websites that offer to do it for you, because they can add cost and delay.',
+      },
+      {
+        heading: 'When the deductions stop',
+        body: 'In Frankfurt, leaving in person takes effect at the end of the day you sign. Your employer is informed electronically through the tax system, so it can take a payslip or two to show. Keep the certificate you receive for good, because you may have to prove years later that you left. If too much was deducted, you can get it back through your tax return.',
+      },
+      {
+        heading: 'Married couples with different religions',
+        body: 'If only one of you is a church member, the church may charge a special contribution (besonderes Kirchgeld) when you file taxes together and the member earns little or nothing. It is based on your joint income and appears on your tax assessment, which often comes as a surprise. A tax adviser or income tax association can tell you whether it affects you.',
+      },
+      {
+        heading: 'Before you decide',
+        body: 'Church tax you pay counts as a special expense in your tax return, so it lowers your income tax a little. Leaving also has consequences beyond money: you may lose the right to a church wedding or to become a godparent, and some church-run employers expect membership. It is a personal decision, not only a financial one.',
+      },
+    ],
+    links: [
+      { label: 'Anmeldung in Frankfurt: checklist', href: '/blog/anmeldung-frankfurt-checklist' },
+      { label: 'German tax classes explained', href: '/blog/german-tax-class-frankfurt-expats' },
+      { label: 'How to file a German tax return', href: '/blog/german-tax-return-expats-elster-how-to' },
+      { label: 'City of Frankfurt: leaving a church', href: 'https://frankfurt.de/english/service-and-city-hall/service-and-administration/municipal-offices/citizens-office-statistics-and-elections/our-services/deregistration-from-a-church' },
     ],
   },
 
@@ -2055,31 +2094,54 @@ Vielen Dank und freundliche Grüße
   },
   {
     slug: 'haftpflicht-insurance-germany',
-    title: 'Haftpflicht insurance explained for Frankfurt expats',
+    title: 'Personal liability insurance in Germany (Haftpflicht) explained',
     description:
-      'Why personal liability insurance (Haftpflicht) is essential in Germany, what it covers, what it costs, and how to get it quickly after arriving.',
+      'What Privathaftpflicht covers, what it costs, how much cover to choose, and how rental damage, lost keys, children and claims are handled.',
     category: 'Insurance',
     date: '2026-04-13',
+    updatedAt: '2026-12-24',
     readingTime: '4 min read',
     imageUrl: 'https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Handshake agreement',
     sections: [
       {
-        heading: 'What Haftpflicht covers',
-        body: 'Privathaftpflicht covers damage you accidentally cause to other people or their property. Classic scenarios: you spill a drink on a colleague\'s laptop, your child breaks a neighbour\'s window, or you cause a bike accident. Germany\'s civil law makes you personally liable for accidental damage you cause — without insurance, claims can reach tens of thousands of euros.',
+        heading: 'What personal liability insurance is',
+        body: 'Private liability insurance (Privathaftpflichtversicherung) pays when you accidentally injure someone or damage their property. Under German law you have to pay for damage you cause through carelessness, and there is no upper limit. A spilled drink on a laptop is a small claim. A cycling accident that leaves someone unable to work can run into millions.',
       },
       {
-        heading: 'Why it is considered essential',
-        body: 'Unlike in some countries, personal liability insurance in Germany is widely considered as necessary as home contents cover. Many landlords and flat-share communities expect it. It costs roughly €3–8/month for a single person and covers most everyday liability events with limits of €3–15 million.',
+        heading: 'Do you need it?',
+        body: 'It is not required by law, but the German consumer advice centres (Verbraucherzentrale) say everyone should have it. Some landlords also ask about it when you apply for a flat. Of all the optional insurance in Germany, this is usually the one to sort out first, because it is cheap and covers a risk that could ruin you financially.',
       },
       {
-        heading: 'Getting covered quickly',
-        body: 'Check directly whether the insurer offers the application and policy documents in English. Before relying on cover, confirm its start date, what the policy covers, who is included, and any exclusions in writing. If you use a broker, confirm their registration and fee arrangements.',
+        heading: 'What it costs and how much cover to choose',
+        body: 'The consumer advice centres put a good, low-cost policy at roughly €50 to €80 a year. They recommend cover of at least €10 million for injury, property damage and financial loss, and say €50 million is better because it costs only a few euros more. Paying once a year is usually cheaper than paying monthly. An excess (Selbstbeteiligung) often saves too little to be worth it.',
       },
       {
-        heading: 'What Haftpflicht does not cover',
-        body: 'Intentional damage is not covered. Your own property is not covered (that is Hausrat insurance). Vehicles have separate liability insurance (Kfz-Haftpflicht). Professional liability requires a separate business policy.',
+        heading: 'What a good policy includes',
+        body: 'Policies differ, so check the terms for these points:\n\n- Damage to your rented home (Mietsachschäden), with at least €500,000 of cover\n- Lost keys, both for your home and for work\n- Cover worldwide for stays of up to a year\n- Cover for when someone injures you or damages your property and cannot pay (Forderungsausfalldeckung)\n- Damage to things you have borrowed or rented, which is often an optional extra',
       },
+      {
+        heading: 'Singles, couples and children',
+        body: 'A single policy covers only you. A family policy covers a spouse or a partner you live with, and usually your children until they finish their first training or degree. If you are not married, ask for your partner to be named in the policy. Children under seven are not legally liable for damage they cause, so look for a policy that covers it anyway if you want to avoid arguments with neighbours.',
+      },
+      {
+        heading: 'What it does not cover',
+        body: 'Damage you cause on purpose is excluded. Your own belongings are not covered either: that is what contents insurance (Hausratversicherung) is for. Cars need their own liability insurance, which is compulsory. Dog and horse owners need a separate policy, and freelancers may need professional liability insurance for their work.',
+      },
+      {
+        heading: 'What to do when something happens',
+        body: 'Tell your insurer straight away, take photos and keep the damaged item if you can. Do not admit fault in writing or pay anything before the insurer agrees, because this can put your cover at risk. The insurer checks whether the claim is justified. If it is not, the insurer rejects it for you and covers the cost of doing so. For used items it normally pays the current value, not the price of a new one.',
+      },
+      {
+        heading: 'Taking out and cancelling a policy',
+        body: 'You can usually sign up online in a few minutes. Before you rely on it, check the start date, who is covered and whether the documents are available in English. Contracts normally renew for another year unless you cancel in time, often three months before the end of the term. You can also cancel after a claim or a price increase.',
+      },
+    ],
+    links: [
+      { label: 'Finding an apartment in Frankfurt', href: '/blog/frankfurt-apartment-search-first-month' },
+      { label: 'Occupational disability insurance for expats', href: '/blog/berufsunfaehigkeitsversicherung-disability-insurance-expats' },
+      { label: 'Life insurance in Germany for expats', href: '/blog/term-life-insurance-risikolebensversicherung-germany-expats' },
+      { label: 'Verbraucherzentrale: private liability insurance (German)', href: 'https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/private-haftpflichtversicherung-ein-absolutes-muss-fuer-alle-13891' },
     ],
   },
   {
@@ -2174,65 +2236,111 @@ Vielen Dank und freundliche Grüße
   /* ── CLUSTER 5: Visa & Work ───────────────────────────────────────────── */
   {
     slug: 'eu-blue-card-frankfurt-guide',
-    title: 'EU Blue Card Frankfurt: qualifications, process, and timeline',
+    title: 'EU Blue Card Germany: salary 2026/2027, rules and how to apply',
     description:
-      'Everything Frankfurt expats need to know about the EU Blue Card — eligibility, salary thresholds, application steps, and what it leads to.',
+      'EU Blue Card salary thresholds for 2026 and 2027, degree rules, IT jobs without a degree, changing employer, family, and applying in Frankfurt.',
     category: 'Visa',
     date: '2026-04-16',
-    updatedAt: '2026-12-14',
-    readingTime: '7 min read',
+    updatedAt: '2026-12-24',
+    readingTime: '4 min read',
     imageUrl: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Professional at work in an office',
     sections: [
       {
         heading: 'What the EU Blue Card is',
-        body: 'The EU Blue Card (Blaue Karte EU) is a residence title for eligible non-EU nationals taking up qualified employment in Germany. It can shorten the route to a settlement permit for eligible holders. Family members may qualify under separate rules.',
+        body: 'The EU Blue Card (Blaue Karte EU) is a residence permit for people from outside the EU who have a degree, or a comparable qualification, and a matching job in Germany. Its legal basis is section 18g of the Residence Act. Compared with an ordinary work permit, it offers a faster route to permanent residence and easier rules for bringing your family.',
       },
       {
-        heading: 'Eligibility requirements',
-        body: 'In 2026 the standard minimum salary is €50,700 gross per year. A lower threshold of €45,934.20 can apply to eligible shortage occupations and recent graduates, subject to the applicable approval rules. A qualifying job offer generally needs to last at least six months. Special rules apply to some IT professionals without a degree. Check the federal Blue Card page for the salary threshold in the year you apply and for all qualification requirements.',
+        heading: 'Salary thresholds for 2026 and 2027',
+        body: 'In 2026 you need a gross salary of at least €50,700 a year. A lower threshold of €45,934.20 applies to shortage occupations, recent graduates and some IT specialists. The law sets these at 50% and 45.3% of the yearly ceiling for pension contributions, so they change every January. The ceiling planned for 2027 is €106,200, which gives €53,100 and €48,108.60. We had not seen the official 2027 notice when we updated this guide, so check the federal Blue Card page before you apply.',
       },
       {
-        heading: 'The application process at Frankfurt Ausländerbehörde',
-        body: 'Check the Frankfurt foreigners authority for the current application process and its document checklist. Depending on your case, prepare your passport, proof of qualification, employment offer and proof of health insurance. There is no single processing timeline for every application.',
+        heading: 'Who can use the lower threshold',
+        body: 'The lower figure applies if you work in a listed shortage occupation, such as science, engineering, IT, architecture, medicine, nursing or teaching. It also applies in any profession if you finished your degree no more than three years before you apply. In these cases the Federal Employment Agency has to approve the job. The immigration office or embassy normally arranges this as part of your application.',
       },
       {
-        heading: 'What the Blue Card leads to',
-        body: 'Under section 18c(2) of the Residence Act, eligible EU Blue Card holders may qualify for a settlement permit after 27 months of qualifying employment and contributions with A1 German, or after 21 months with B1. Other conditions apply. Naturalisation is a separate process.',
+        heading: 'Degree requirements',
+        body: 'You need a German degree, or a foreign degree that is recognised or comparable to a German one. A higher vocational qualification that took at least three years and is at degree level can also count. The job has to suit your qualification and last at least six months. In regulated professions, such as medicine, you also need the licence to practise or proof that it will be granted.',
+      },
+      {
+        heading: 'IT specialists without a degree',
+        body: 'You can get a Blue Card for an IT job without a degree if you have at least three years of relevant experience at degree level, gained within the last seven years. You must also earn at least the lower salary threshold. Collect detailed reference letters that describe your tasks, because they are your main evidence.',
+      },
+      {
+        heading: 'How to apply',
+        body: 'If you live abroad and need a visa, you apply at the German embassy or consulate first. After you arrive, register your address and apply for the card in Frankfurt before the visa expires. If you already live in Germany on another permit, you apply directly to the Frankfurt Immigration Office. The office takes applications online, and you upload scans of your documents. By law, a new card costs €100.',
+      },
+      {
+        heading: 'How long it lasts and changing jobs',
+        body: 'The card is issued for the length of your contract plus a few months, up to a maximum of four years. You can change employer without waiting for permission, but in the first 12 months you must tell the immigration office. It can pause the change for 30 days and refuse it if the new job does not meet the rules. Check that your new salary is above the threshold before you resign.',
+      },
+      {
+        heading: 'Family and permanent residence',
+        body: 'Your spouse can join you without proving German skills first and is allowed to work. You can apply for a settlement permit after 27 months of qualifying work and pension contributions with A1 German, or after 21 months with B1. Other conditions also apply. Citizenship is a separate process with its own rules.',
       },
     ],
     links: [
-      { label: 'Federal guidance: EU Blue Card qualifications and current salary thresholds', href: 'https://www.make-it-in-germany.com/en/visa-recognition/visa-types/eu-blue-card' },
-      { label: 'Residence Act: settlement permits for skilled workers and Blue Card holders', href: 'https://www.gesetze-im-internet.de/aufenthg_2004/__18c.html' },
+      { label: 'Blue Card appointment: document checklist', href: '/blog/blue-card-appointment-document-checklist-frankfurt' },
+      { label: 'Permanent residence in Germany', href: '/blog/permanent-residence-germany-basics' },
+      { label: 'Family reunification in Germany', href: '/blog/family-reunification-germany-basics' },
+      { label: 'Federal guidance: EU Blue Card and current salary thresholds', href: 'https://www.make-it-in-germany.com/en/visa-recognition/visa-types/eu-blue-card' },
+      { label: 'Residence Act, section 18g (German)', href: 'https://www.gesetze-im-internet.de/aufenthg_2004/__18g.html' },
     ],
   },
   {
     slug: 'residence-permit-appointment-frankfurt',
-    title: 'Preparing for your Frankfurt Ausländerbehörde appointment',
+    title: 'Frankfurt Ausländerbehörde: apply online and get an appointment',
     description:
-      'What to bring, what to expect, and how to prepare for your residence permit appointment at Frankfurt\'s foreigners\' authority.',
+      'How to apply to the Frankfurt Immigration Office, get an appointment, which documents and photos you need, fees, and what to do if your visa expires.',
     category: 'Visa',
     date: '2026-04-14',
-    readingTime: '5 min read',
+    updatedAt: '2026-12-24',
+    readingTime: '4 min read',
     imageUrl: 'https://images.unsplash.com/photo-1554224154-26032ffc0d07?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Government office waiting area',
     sections: [
       {
-        heading: 'Booking the appointment',
-        body: 'Frankfurt\'s Ausländerbehörde appointments are booked online via the city portal. Availability can be limited — book as early as possible. If you are already in Germany on a visa with an expiry date, book your extension appointment well in advance of expiry.',
+        heading: 'What the Frankfurt Immigration Office does',
+        body: 'The Frankfurt Immigration Office (FIO) is the city\'s Ausländerbehörde. It handles residence permits, extensions, settlement permits, formal obligation letters for visitors and certificates that bridge the gap while you wait. It is a different office from the Bürgeramt, where you register your address.',
       },
       {
-        heading: 'Core documents for most appointments',
-        body: 'Bring: valid passport, completed application form for your permit type, biometric photo (Passbild), proof of health insurance, proof of address (Meldebescheinigung), employment contract or income proof, and payment for the processing fee. Check the specific requirements for your permit type on frankfurt.de as they vary.',
+        heading: 'Apply first, then get an appointment',
+        body: 'In Frankfurt you normally submit your application before you get an appointment. The office offers more than 100 online applications and services, which you can also use on your phone. You can book an appointment once you have applied, or the case worker gives you one. Procedures can differ by permit type, so check the office\'s website for yours.',
       },
       {
-        heading: 'Getting documents right',
-        body: 'Foreign documents may need to be officially translated into German by a sworn translator (beeidigter Übersetzer) or apostilled. Incomplete documentation is the most common reason for appointment delays or rejections. An immigration lawyer can review your document set before submission.',
+        heading: 'Submitting the online application',
+        body: 'Scan your documents before you start, because the form can only be sent when it is complete. You can save it and come back later. Keep the automatic confirmation of receipt: it shows the date you applied, which matters if your permit is about to expire. Enquiries are generally handled in the order they arrive, and the office says that sending several does not speed things up.',
       },
       {
-        heading: 'At the appointment',
-        body: 'Arrive early — Frankfurt Ausländerbehörde is busy and queues can form despite appointment systems. Bring originals and copies of every document. Staff will scan or retain copies. If English support is needed, you can ask for an English-speaking officer — availability varies, so bringing key translations is advisable.',
+        heading: 'Documents you usually need',
+        body: 'The exact list depends on your permit, but most applications ask for:\n\n- A valid passport and your current visa or permit\n- Your registration certificate (Meldebescheinigung)\n- Proof of income, such as an employment contract and recent payslips\n- For work permits, a form completed by your employer (Erklärung zum Beschäftigungsverhältnis)\n- Proof of health insurance\n- Certificates for your purpose of stay, such as a degree, university enrolment or marriage certificate',
       },
+      {
+        heading: 'Photos are now digital',
+        body: 'Since 2025, photos for residence cards generally have to be digital. A certified photo studio or a participating drugstore sends the picture to the authorities securely and gives you a code to show. The Frankfurt office also has photo terminals. Check your appointment letter to see which option applies to you before you pay for photos.',
+      },
+      {
+        heading: 'Translations and foreign certificates',
+        body: 'The office may ask for a German translation by a sworn translator. Certificates from some countries also need an apostille or legalisation, which you usually have to get in the country that issued them. This can take weeks, so ask early which of your documents are affected.',
+      },
+      {
+        heading: 'If your visa or permit expires while you wait',
+        body: 'Apply before the expiry date. If you apply in time to extend or change a residence permit or national visa, the law treats it as continuing until the office decides. You are entitled to a certificate confirming this (Fiktionsbescheinigung). This does not work the same way for a short-stay Schengen visa. Before you travel abroad with a certificate, check that it allows you to return.',
+      },
+      {
+        heading: 'Fees',
+        body: 'By law, a first residence permit or Blue Card costs €100. An extension of more than three months costs €93, and changing the purpose of your stay costs €98. Settlement permits cost more, and some groups pay less or nothing.',
+      },
+      {
+        heading: 'On the day',
+        body: 'Bring the originals of everything you uploaded, plus copies. Arrive a little early and have your appointment confirmation ready. Staff check your documents and take your fingerprints for the card, which is then produced and collected later. Do not count on staff speaking English. If you are not confident in German, bring someone who can interpret.',
+      },
+    ],
+    links: [
+      { label: 'Blue Card appointment: document checklist', href: '/blog/blue-card-appointment-document-checklist-frankfurt' },
+      { label: 'Renewing your residence permit in Frankfurt', href: '/blog/renew-residence-permit-germany-frankfurt-guide' },
+      { label: 'Permanent residence in Germany', href: '/blog/permanent-residence-germany-basics' },
+      { label: 'Frankfurt Immigration Office (official site)', href: 'https://frankfurt.de/auslaenderangelegenheiten' },
     ],
   },
   {
