@@ -11,7 +11,7 @@ const essentials = [
     label: '01 / Before you book',
     title: 'Temporary housing and Anmeldung',
     description: 'Know what to ask your accommodation provider before relying on an address for registration.',
-    to: '/answers/temporary-housing-anmeldung',
+    to: '/blog/anmeldung-temporary-housing-frankfurt',
   },
   {
     label: '02 / After you move in',
@@ -24,6 +24,45 @@ const essentials = [
     title: 'What happens after Anmeldung',
     description: 'Plan your next steps for tax ID, banking, and the rest of your Frankfurt setup.',
     to: '/blog/after-anmeldung-what-happens',
+  },
+];
+
+const guideGroups = [
+  {
+    title: 'Housing',
+    guides: [
+      ['Finding an apartment', 'frankfurt-apartment-search-first-month'],
+      ['Rental application checklist', 'frankfurt-renter-packet-checklist-newcomers'],
+      ['Warm rent vs cold rent', 'warm-rent-cold-rent-germany'],
+      ['Avoiding rental scams', 'avoiding-rental-scams-frankfurt'],
+    ],
+  },
+  {
+    title: 'Visa and residence',
+    guides: [
+      ['EU Blue Card', 'eu-blue-card-frankfurt-guide'],
+      ['Immigration office appointments', 'residence-permit-appointment-frankfurt'],
+      ['Permanent residence', 'permanent-residence-germany-basics'],
+      ['Family reunification', 'family-reunification-germany-basics'],
+    ],
+  },
+  {
+    title: 'Tax and money',
+    guides: [
+      ['Tax ID after Anmeldung', 'tax-id-after-anmeldung-germany'],
+      ['German tax classes', 'german-tax-class-frankfurt-expats'],
+      ['Church tax', 'church-tax-germany-expats'],
+      ['Opening a bank account', 'open-german-bank-account-frankfurt-expats'],
+    ],
+  },
+  {
+    title: 'Insurance and health',
+    guides: [
+      ['Private vs public health insurance', 'public-vs-private-health-insurance-germany'],
+      ['Term life insurance', 'term-life-insurance-risikolebensversicherung-germany-expats'],
+      ['Personal liability insurance', 'haftpflicht-insurance-germany'],
+      ['Mental health support', 'mental-health-support-expats-frankfurt'],
+    ],
   },
 ];
 
@@ -67,7 +106,7 @@ export default function HomePage() {
               <p className="mt-3 text-sm leading-relaxed text-[#d3e6df]">
                 Staying in a temporary flat or serviced apartment? Check what the provider can give you for registration before you book.
               </p>
-              <a href="/answers/temporary-housing-anmeldung" className="mt-5 inline-flex min-h-11 items-center gap-2 text-sm font-bold text-white underline underline-offset-4">
+              <a href="/blog/anmeldung-temporary-housing-frankfurt" className="mt-5 inline-flex min-h-11 items-center gap-2 text-sm font-bold text-white underline underline-offset-4">
                 Check temporary housing and Anmeldung <ArrowRight aria-hidden="true" className="h-4 w-4" />
               </a>
             </aside>
@@ -88,9 +127,29 @@ export default function HomePage() {
                 </article>
               ))}
             </div>
-            <a href="/answers/" className="mt-5 inline-flex min-h-11 items-center gap-2 text-sm font-bold text-[#0f675b] underline underline-offset-4">
-              Browse source-linked Frankfurt answers <ArrowRight aria-hidden="true" className="h-4 w-4" />
-            </a>
+          </div>
+        </section>
+
+        <section className="px-4 pt-12 sm:px-6 lg:px-8" aria-labelledby="popular-guides">
+          <div className="mx-auto max-w-7xl">
+            <h2 id="popular-guides" className="text-3xl font-black">Guides by topic</h2>
+            <div className="mt-6 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+              {guideGroups.map((group) => (
+                <div key={group.title}>
+                  <h3 className="text-lg font-black">{group.title}</h3>
+                  <ul className="mt-2">
+                    {group.guides.map(([label, slug]) => (
+                      <li key={slug}>
+                        <Link to={`/blog/${slug}`} className="inline-flex min-h-11 items-center text-sm font-bold text-[#0f675b] underline-offset-4 hover:underline">{label}</Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+            <Link to="/blog" className="mt-5 inline-flex min-h-11 items-center gap-2 text-sm font-bold text-[#0f675b] underline underline-offset-4">
+              Browse all Frankfurt guides <ArrowRight aria-hidden="true" className="h-4 w-4" />
+            </Link>
           </div>
         </section>
 

@@ -1,3 +1,14 @@
 # Merged duplicate guide: keep the old URL working and pass on its SEO value
 /blog/public-vs-private-health-insurance-frankfurt-expats  /blog/public-vs-private-health-insurance-germany  301!
+# The /answers library was merged into the guides
+/answers/anmeldung-frankfurt          /blog/anmeldung-frankfurt-checklist  301!
+/answers/temporary-housing-anmeldung  /blog/anmeldung-temporary-housing-frankfurt  301!
+/answers/wohnungsgeberbestaetigung    /blog/wohnungsgeberbestaetigung-explained  301!
+/answers/buergeramt-appointments      /blog/buergeramt-appointment-frankfurt  301!
+/answers/tax-id-follow-up             /blog/tax-id-did-not-arrive-after-anmeldung  301!
+/answers/renter-packet                /blog/frankfurt-renter-packet-checklist-newcomers  301!
+/answers/health-insurance-first-job   /blog/public-vs-private-health-insurance-germany  301!
+/answers/blue-card-appointment        /blog/blue-card-appointment-document-checklist-frankfurt  301!
+/answers/methodology                  /about  301!
+/answers/*                            /blog  301!
 # SPA fallback rules for known routes are added by scripts/write-netlify-routes.mjs.

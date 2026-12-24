@@ -284,7 +284,7 @@ const ForumPostDetailPage = () => {
           {!loading && error && (
             <div className="rounded-xl border border-red-200 bg-red-50 p-8 text-center text-sm text-red-700">
               {isSeedId(id) ? 'This example discussion is not a public post.' : 'This forum post could not be loaded.'}{' '}
-              <a href="/answers/" className="font-bold underline">Browse Frankfurt Answers</a>
+              <a href="/blog" className="font-bold underline">Browse the Frankfurt guides</a>
             </div>
           )}
 

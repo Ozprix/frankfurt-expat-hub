@@ -115,7 +115,7 @@ const ForumCategoryPage = () => {
               <div className="rounded-xl border border-gray-200 bg-white p-8 text-center">
                 <h2 className="font-bold text-gray-900">No posts in this category yet.</h2>
                 <p className="mx-auto mt-2 max-w-xl text-sm leading-relaxed text-gray-600">
-                  Ask a question, or check the <a href="/answers/" className="font-bold text-teal-700 underline">Frankfurt Answers library</a> for source-linked guides.
+                  Ask a question, or check the <a href="/blog" className="font-bold text-teal-700 underline">Frankfurt guides</a>.
                 </p>
               </div>
             ) : (

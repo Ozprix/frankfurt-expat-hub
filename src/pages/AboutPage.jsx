@@ -22,7 +22,15 @@ export default function AboutPage() {
           </p>
           <h2 className="mt-8 text-2xl font-black">How to use the guides</h2>
           <p className="mt-2 leading-relaxed text-[#435c55]">
-            Use the guides to work out your next step, then confirm current rules with the linked authority or a qualified adviser. The <a href="/answers/methodology" className="underline underline-offset-4">Answers editorial policy</a> explains our source and correction process. Directory entries are starting points, not endorsements.
+            Use the guides to work out your next step, then confirm current rules with the linked authority or a qualified adviser. Directory entries are starting points, not endorsements.
+          </p>
+          <h2 className="mt-8 text-2xl font-black">How we check our guides</h2>
+          <p className="mt-2 leading-relaxed text-[#435c55]">
+            We look for answers in this order: government offices, laws and statutory sources first; then official forms and service portals; then written confirmation from a provider, labelled as such. Community experience is never presented as an official rule. Guides show the date they were last updated.
+          </p>
+          <h2 className="mt-8 text-2xl font-black">Corrections and independence</h2>
+          <p className="mt-2 leading-relaxed text-[#435c55]">
+            If something is wrong or out of date, tell us through the contact page. Partner and referral links are labelled, and payment does not change what our guides say. The guides are general information, not individual legal, tax, insurance or medical advice.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link to="/frankfurt-first-30-days-checklist" className="rounded-lg bg-[#0f766e] px-4 py-3 text-sm font-bold text-white">Open the first-month checklist</Link>

@@ -15,6 +15,12 @@
     Referrer-Policy        = "strict-origin-when-cross-origin"
     Permissions-Policy     = "camera=(), microphone=(), geolocation=()"
 
+# Provider profiles are too thin to index; remove once they have real content
+[[headers]]
+  for = "/directory/provider/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
 # ── HTML — short cache so crawlers always see fresh meta ───────────────────
 [[headers]]
   for = "/index.html"

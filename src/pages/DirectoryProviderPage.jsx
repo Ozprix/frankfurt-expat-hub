@@ -23,6 +23,7 @@ const DirectoryProviderPage = () => {
         title={title}
         description={provider.summary || `Learn about ${provider.name}, an English-speaking service provider for Frankfurt expats.`}
         canonical={`/directory/provider/${providerSlug}`}
+        noindex
       />
       <div className="bg-[#f3f4ef] px-4 py-10 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-5xl">

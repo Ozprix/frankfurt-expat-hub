@@ -94,7 +94,7 @@ const ApartmentFinderPage = () => {
             </p>
 
             <p className="mt-5">
-              <a href="/answers/temporary-housing-anmeldung" className="text-sm font-bold text-[#0f675b] underline underline-offset-4">Booking temporary housing? Check Anmeldung before you pay.</a>
+              <a href="/blog/anmeldung-temporary-housing-frankfurt" className="text-sm font-bold text-[#0f675b] underline underline-offset-4">Booking temporary housing? Check Anmeldung before you pay.</a>
             </p>
           </div>
         </section>

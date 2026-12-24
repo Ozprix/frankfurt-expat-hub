@@ -192,8 +192,7 @@ const BlogPostPage = () => {
                       const linkClass = 'inline-flex items-center justify-between gap-3 rounded-lg border border-[#e2e8f0] px-4 py-3 text-sm font-bold text-[#0f766e] transition hover:border-[#99f6e4] hover:bg-[#ecfdf5]';
                       const content = <>{link.label}<ArrowRight aria-hidden="true" className="h-4 w-4" /></>;
                       const key = `${link.href}-${link.label}`;
-                      // Answers are prebuilt HTML, not React Router pages.
-                      if (link.href.startsWith('/answers/') || /^https?:\/\//i.test(link.href)) {
+                      if (/^https?:\/\//i.test(link.href)) {
                         return <a key={key} href={link.href} className={linkClass}>{content}</a>;
                       }
                       return <Link key={key} to={link.href} className={linkClass}>{content}</Link>;

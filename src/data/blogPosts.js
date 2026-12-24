@@ -1083,7 +1083,7 @@ export const blogPosts = [
       'How to check whether a furnished apartment, serviced flat, sublet, or temporary stay can be used for Anmeldung in Frankfurt.',
     category: 'Bureaucracy',
     date: '2026-04-16',
-    updatedAt: '2026-12-14',
+    updatedAt: '2026-12-24',
     readingTime: '5 min read',
     imageUrl:
       'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1400&q=80',
@@ -1093,6 +1093,10 @@ export const blogPosts = [
         heading: 'The short answer',
         body:
           'A furnished or temporary let can be your registered address if you actually move in as a resident and registration applies to your stay. For a residential move the usual deadline is two weeks after moving in. Short stays and commercial accommodation can have different rules. Ask the Frankfurt Bürgeramt about your situation rather than treating a booking receipt or hotel check-in form as Anmeldung.',
+      },
+      {
+        heading: 'How long can you stay without registering?',
+        body: 'Two exceptions in the Federal Registration Act (§ 27) matter most. If you are already registered at another address in Germany, you do not have to register a second home you use for up to six months. If you normally live abroad and are not registered in Germany, the limit is three months. If you stay longer, you have to register within two weeks after that. If you are moving to Frankfurt to live here, do not rely on these exceptions: you will usually need the registration for your tax ID and residence permit anyway.',
       },
       {
         heading: 'Ask before you book',
@@ -1116,7 +1120,6 @@ export const blogPosts = [
     ],
     links: [
       { label: 'Open the First 30 Days checklist', href: '/frankfurt-first-30-days-checklist' },
-      { label: 'Quick answer: temporary housing and Anmeldung', href: '/answers/temporary-housing-anmeldung' },
       { label: 'Prepare your rental application', href: '/blog/frankfurt-renter-packet-checklist-newcomers' },
       { label: 'Federal registration rules: confirmation from the housing provider (§ 19 BMG)', href: 'https://www.gesetze-im-internet.de/bmg/__19.html' },
       { label: 'Federal registration rules: temporary-stay exceptions (§ 27 BMG)', href: 'https://www.gesetze-im-internet.de/bmg/__27.html' },
@@ -1181,14 +1184,14 @@ Vielen Dank und freundliche Grüße
       'Troubleshooting a German tax ID letter that never arrived after registering in Frankfurt: mailbox and address checks, requesting it again from the BZSt, how long it takes, and how to handle payroll in the meantime.',
     category: 'Tax',
     date: '2026-04-16',
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-24',
     readingTime: '5 min read',
     imageUrl: 'https://images.unsplash.com/photo-1554224154-22dec7ec8818?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Tax letter and paperwork',
     sections: [
       {
         heading: 'How long to wait',
-        body: 'The tax ID letter normally arrives two to four weeks after your Anmeldung. Around the turn of the year and in busy periods it can take longer. If more than four weeks have passed, start checking the points below and then request it again.',
+        body: 'The tax ID letter normally arrives two to four weeks after your Anmeldung. Around the turn of the year and in busy periods it can take longer. After about four weeks, check the points below. The Federal Central Tax Office (BZSt) asks you to request the number again if no letter has arrived within three months of your first registration in Germany.',
       },
       {
         heading: 'Check your mailbox label',
@@ -1200,7 +1203,7 @@ Vielen Dank und freundliche Grüße
       },
       {
         heading: 'Request the tax ID again',
-        body: 'Use the online form on the website of the Federal Central Tax Office (Bundeszentralamt für Steuern, BZSt) to request your tax ID. You enter your name, date of birth and registered address. The number is sent again by post to your registered address, usually within a few weeks. If you already have a tax assessment or payslip from Germany, your tax ID is printed on it.',
+        body: 'If three months have passed, use the online form on the website of the Federal Central Tax Office (Bundeszentralamt für Steuern, BZSt) to request your tax ID. You enter your name, date of birth and registered address. The number is sent again by post to your registered address, usually within a few weeks. The BZSt does not give it out by phone or email. If you have lived in Germany before, your tax ID is still the same: look for it on an old tax assessment or annual wage tax certificate (Lohnsteuerbescheinigung) first.',
       },
       {
         heading: 'If you have moved since registering',
@@ -1212,10 +1215,11 @@ Vielen Dank und freundliche Grüße
       },
       {
         heading: 'When to ask for help',
-        body: 'If two requests have failed, contact the BZSt by phone or ask your local tax office for help. A tax advisor can also help if your payroll has been running in the wrong tax class for several months.',
+        body: 'If two requests have failed, ask the BZSt or your local tax office what is holding it up. A tax advisor can also help if your payroll has been running in the wrong tax class for several months.',
       },
     ],
     links: [
+      { label: 'BZSt: request your tax ID again (in German)', href: 'https://online.portal.bzst.de/SharedDocs/Leistungsbeschreibung/DE/erneute_mitteilung_der_ID-Nr.html' },
       { label: 'What the tax ID is and when it arrives', href: '/blog/tax-id-after-anmeldung-germany' },
       { label: 'German tax classes explained', href: '/blog/german-tax-class-frankfurt-expats' },
       { label: 'Read the Anmeldung checklist', href: '/blog/anmeldung-frankfurt-checklist' },
@@ -1287,7 +1291,7 @@ Vielen Dank und freundliche Grüße
       'Documents to bring to your EU Blue Card or skilled worker appointment at the Frankfurt immigration office: passport, contract, degree recognition, health insurance, registration, plus timing, fees and collecting your residence card.',
     category: 'Visa',
     date: '2026-04-16',
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-24',
     readingTime: '7 min read',
     imageUrl: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Passport and travel documents',
@@ -1299,6 +1303,10 @@ Vielen Dank und freundliche Grüße
       {
         heading: 'Core documents',
         body: 'Most appointments require: a valid passport, a recent biometric photo (now usually taken digitally, so check your appointment letter), the completed application form, your registration certificate (Meldebescheinigung), your signed employment contract, a job description or employer declaration (Erklärung zum Beschäftigungsverhältnis) if requested, proof of health insurance, and your current visa. Bring originals and one set of copies.',
+      },
+      {
+        heading: 'Scans for the online application',
+        body: 'Frankfurt takes the application online, and you can only send it once every requested document is uploaded. Prepare clear scans first. Besides the documents above, the city\'s list includes the employer certificate (Arbeitgeberbescheinigung), your lease and a bank statement showing your current rent. Apply while your visa is still valid, or within 90 days of arrival if you were allowed to enter without a visa.',
       },
       {
         heading: 'Degree and recognition',
@@ -1341,7 +1349,7 @@ Vielen Dank und freundliche Grüße
       'Step-by-step Anmeldung checklist for Frankfurt: the two-week deadline, the landlord confirmation, the registration form, documents for families, booking a Bürgeramt appointment and what you get at the end.',
     category: 'Bureaucracy',
     date: '2026-04-15',
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-24',
     readingTime: '7 min read',
     imageUrl: 'https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Frankfurt skyline at dusk',
@@ -1364,7 +1372,11 @@ Vielen Dank und freundliche Grüße
       },
       {
         heading: 'Step 4: book the appointment',
-        body: 'Book an appointment at a Frankfurt Bürgeramt through the city\'s online appointment service. You can register at any Bürgeramt in Frankfurt, not only the one in your district. New slots often appear at short notice, so check several times a day. If you cannot get an appointment within two weeks, keep proof of your attempts.',
+        body: 'Book an appointment at a Frankfurt Bürgeramt through the city\'s online appointment service, or go without one on a Monday or Wednesday, when the main offices take walk-ins. Expect a long wait on those days. You can register at any Bürgeramt in Frankfurt, not only the one in your district. New slots often appear at short notice, so check several times a day. If you cannot get an appointment within two weeks, keep proof of your attempts.',
+      },
+      {
+        heading: 'Registering online or through someone else',
+        body: 'The city also offers online registration for a main or only residence, but only if you meet its identity requirements. Check those on the city website first. If you cannot go in person, ask the Bürgeramt whether a representative with your written authority can register you.',
       },
       {
         heading: 'Step 5: check the address details',
@@ -1384,7 +1396,7 @@ Vielen Dank und freundliche Grüße
       { label: 'Booking a Bürgeramt appointment', href: '/blog/buergeramt-appointment-frankfurt' },
       { label: 'What happens after Anmeldung', href: '/blog/after-anmeldung-what-happens' },
       { label: 'Frankfurt First 30 Days Checklist', href: '/frankfurt-first-30-days-checklist' },
-      { label: 'Temporary housing and Anmeldung', href: '/answers/temporary-housing-anmeldung' },
+      { label: 'Temporary housing and Anmeldung', href: '/blog/anmeldung-temporary-housing-frankfurt' },
       { label: 'City of Frankfurt: registration of residence', href: 'https://frankfurt.de/english/service-and-city-hall/service-and-administration/municipal-offices/citizens-office-statistics-and-elections/our-services/registration-of-residence' },
       { label: 'City of Frankfurt: confirmation from the landlord', href: 'https://frankfurt.de/english/service-and-city-hall/service-and-administration/municipal-offices/citizens-office-statistics-and-elections/our-services/confirmation-from-the-landlord' },
       { label: 'City of Frankfurt: appointments', href: 'https://frankfurt.de/english/service-and-city-hall/service-and-administration/municipal-offices/citizens-office-statistics-and-elections/our-services/appointment-service' },
@@ -1504,26 +1516,41 @@ Vielen Dank und freundliche Grüße
       'The landlord confirmation form required for Anmeldung in Frankfurt — what it contains, who fills it in, and what happens if your landlord refuses.',
     category: 'Bureaucracy',
     date: '2026-04-10',
+    updatedAt: '2026-12-24',
     readingTime: '4 min read',
     imageUrl: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Apartment building front door',
     sections: [
       {
         heading: 'What the Wohnungsgeberbestätigung is',
-        body: 'It is a standardised landlord confirmation form (§ 19 BMG) that confirms you have moved into a property. Without it, you cannot register your address at the Bürgeramt. Your landlord — or housing provider in the case of serviced apartments or company housing — is legally required to provide it within two weeks of your move-in.',
+        body: 'It is a standardised landlord confirmation form (§ 19 BMG) that confirms you have moved into a property. A rental agreement alone is not enough: the Bürgeramt asks for this form to register your address. Your landlord — or housing provider in the case of serviced apartments or company housing — is legally required to provide it within two weeks of your move-in.',
       },
       {
         heading: 'What the form contains',
         body: 'The form includes the landlord\'s name and address, your full name, the property address, your move-in date, and a signature. It is a single page — not a complex document. Many landlords have their own template, or you can download the official Frankfurt version from the city website.',
       },
       {
+        heading: 'If you sublet',
+        body: 'In a genuine sublet, the main tenant can be your housing provider (Wohnungsgeber) and sign the form. If the person signing does not own the flat, the form also has to name the owner. Agree on who will sign before you move in.',
+      },
+      {
+        heading: 'When to ask and what to check',
+        body: 'The form confirms a move that has already happened, so it is signed after you move in, not when you sign the lease. Check that every person moving in is named, and that the address, move-in date and issuer are right. Take the original to your Anmeldung.',
+      },
+      {
         heading: 'If your landlord refuses or delays',
-        body: 'Legally, refusal is not permitted. If your landlord refuses, you can formally notify the Bürgeramt of the situation. In practice, most delays are resolved by politely explaining the legal requirement and sending the landlord the form template pre-filled with the relevant details.',
+        body: 'Legally, refusal is not permitted. If your landlord refuses or you do not get the form in time, tell the Bürgeramt straight away. In practice, most delays are resolved by politely explaining the legal requirement and sending the landlord the form template pre-filled with the relevant details.',
       },
       {
         heading: 'Temporary or serviced housing',
-        body: 'If you are staying at a hotel or serviced apartment, the provider is your Wohnungsgeber and must issue the confirmation. Many Frankfurt serviced apartment providers are familiar with this requirement. Confirm at booking that they will provide the form.',
+        body: 'Short stays and commercial accommodation such as hotels can follow different registration rules, so do not assume the provider will issue the form. Before you book, ask in writing whether you will get a Wohnungsgeberbestätigung for that exact address after you move in.',
       },
+    ],
+    links: [
+      { label: 'Anmeldung checklist', href: '/blog/anmeldung-frankfurt-checklist' },
+      { label: 'Registering from temporary housing', href: '/blog/anmeldung-temporary-housing-frankfurt' },
+      { label: 'Bürgeramt appointments in Frankfurt', href: '/blog/buergeramt-appointment-frankfurt' },
+      { label: 'City of Frankfurt: confirmation from the landlord', href: 'https://frankfurt.de/english/service-and-city-hall/service-and-administration/municipal-offices/citizens-office-statistics-and-elections/our-services/confirmation-from-the-landlord' },
     ],
   },
   {
@@ -1533,7 +1560,7 @@ Vielen Dank und freundliche Grüße
       'How to book a Frankfurt Bürgeramt appointment online for Anmeldung and other services, tips for finding free slots, what to bring, and what to do if you cannot register within the two-week deadline.',
     category: 'Bureaucracy',
     date: '2026-04-08',
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-24',
     readingTime: '6 min read',
     imageUrl: 'https://images.unsplash.com/photo-1568992687947-868a62a9f521?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Office reception desk',
@@ -1547,16 +1574,20 @@ Vielen Dank und freundliche Grüße
         body: 'Appointments are booked through the City of Frankfurt\'s online appointment service on frankfurt.de. Choose the service you need (for example registration of residence), the number of people, and then a location and time. Book one appointment slot per person unless the system lets you add family members to one booking. You receive a confirmation by email; keep it and cancel if you cannot go, so the slot can be used by someone else.',
       },
       {
+        heading: 'Going without an appointment',
+        body: 'The main Bürgerämter take walk-ins on Mondays and Wednesdays. On Tuesdays, Thursdays and Fridays you need an appointment, and the small branch offices in Fechenheim, Kalbach, Harheim and Nieder-Erlenbach only see people with one. Walk-in days are busiest just after opening, waits can be very long, and the office may stop giving out tickets early. Check the opening hours on frankfurt.de on the day, especially around public holidays.',
+      },
+      {
         heading: 'Tips for finding a free slot',
-        body: 'You can use any Bürgeramt in Frankfurt, not only the one in your district, so search all locations. Cancelled slots are released at short notice, so check several times a day, including early in the morning. Being flexible about the location usually gets you an appointment much sooner than waiting for your nearest office.',
+        body: 'You can use any Bürgeramt in Frankfurt, not only the one in your district, so search all locations. The city opens bookings about two weeks ahead and releases some same-day appointments at 6:00 for urgent matters, so check early in the morning and again during the day. You can also book by phone on 115, but the hotline sees the same slots. Being flexible about the location usually gets you an appointment much sooner than waiting for your nearest office.',
       },
       {
         heading: 'What to bring for Anmeldung',
-        body: 'Bring your passport or national ID card (and visa or residence permit if you have one), the completed registration form, and the landlord confirmation (Wohnungsgeberbestätigung). For family members, bring their passports and marriage or birth certificates. Bring printed documents; do not rely on files on your phone.',
+        body: 'Bring your passport or national ID card (and visa or residence permit if you have one), the completed registration form, and the landlord confirmation (Wohnungsgeberbestätigung). For family members, bring their passports and marriage or birth certificates. Bring printed documents; do not rely on files on your phone. If your German is limited, bring someone who can interpret, as the city recommends.',
       },
       {
         heading: 'If you cannot register within two weeks',
-        body: 'You are required to register within two weeks of moving in. If no appointment is available in time, book the earliest slot you can find and keep a screenshot or email showing when you booked. In practice, offices know about appointment shortages, and showing that you tried to register on time is the best protection against a fine.',
+        body: 'You are required to register within two weeks of moving in. If no appointment is available in time, go on a walk-in day, or book the earliest slot you can find and keep a screenshot or email showing when you booked. In practice, offices know about appointment shortages, and showing that you tried to register on time is the best protection against a fine.',
       },
       {
         heading: 'If you need the registration urgently',
@@ -1568,6 +1599,7 @@ Vielen Dank und freundliche Grüße
       },
     ],
     links: [
+      { label: 'City of Frankfurt: Citizens\' Offices and opening hours', href: 'https://frankfurt.de/english/service-and-city-hall/service-and-administration/municipal-offices/citizens-office-statistics-and-elections/citizens-offices' },
       { label: 'Anmeldung checklist', href: '/blog/anmeldung-frankfurt-checklist' },
       { label: 'Landlord confirmation explained', href: '/blog/wohnungsgeberbestaetigung-explained' },
       { label: 'What happens after Anmeldung', href: '/blog/after-anmeldung-what-happens' },
@@ -2025,7 +2057,7 @@ Vielen Dank und freundliche Grüße
       'Who can get private health insurance (PKV) in Germany, what it costs compared with public cover (GKV), the 2026 income threshold, family cover, deductibles, pre-existing conditions and how hard it is to switch back.',
     category: 'Healthcare',
     date: '2026-04-15',
-    updatedAt: '2026-12-14',
+    updatedAt: '2026-12-24',
     readingTime: '10 min read',
     imageUrl: 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Doctor consultation',
@@ -2072,7 +2104,7 @@ Vielen Dank und freundliche Grüße
       },
       {
         heading: 'Before your first payroll',
-        body: 'Your employer needs to know your insurer when you start, so decide before your first payroll run. If you are unsure, do not commit to a long-term private policy on the strength of the first quoted premium. Ask for a comparison that reflects your family plans, how long you expect to stay in Germany, and the long-term cost.',
+        body: 'Your employer needs to know your insurer when you start, so decide before your first payroll run. If you join a public fund, it confirms your membership (Mitgliedsbescheinigung), and your employer may ask you for a copy. If you are unsure, do not commit to a long-term private policy on the strength of the first quoted premium. Ask for a comparison that reflects your family plans, how long you expect to stay in Germany, and the long-term cost.',
       },
       {
         heading: 'What changes on 1 January 2027',
