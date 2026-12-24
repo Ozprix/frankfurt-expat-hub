@@ -1698,31 +1698,54 @@ Vielen Dank und freundliche Grüße
   },
   {
     slug: 'warm-rent-cold-rent-germany',
-    title: 'Warm rent vs cold rent in Germany: what Frankfurt expats need to know',
+    title: 'Warm rent vs cold rent (Warmmiete vs Kaltmiete) in Germany explained',
     description:
-      'Understanding the difference between Kaltmiete and Warmmiete, what Nebenkosten includes, and how to compare Frankfurt rental listings accurately.',
+      'The difference between Kaltmiete and Warmmiete in Germany, what running costs (Nebenkosten) landlords can charge, how the annual service charge statement works, your rights to check it, and how to compare Frankfurt listings.',
     category: 'Housing',
     date: '2026-04-10',
-    readingTime: '4 min read',
+    updatedAt: '2026-12-18',
+    readingTime: '7 min read',
     imageUrl: 'https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Residential apartment building',
     sections: [
       {
-        heading: 'The difference',
-        body: 'Kaltmiete is the base rent — the amount that goes directly to the landlord for the property itself. Warmmiete is the total you actually pay monthly, including Nebenkosten (ancillary costs): heating, water, waste collection, building insurance, and other shared building expenses. Always budget on Warmmiete.',
+        heading: 'Cold rent and warm rent',
+        body: 'Cold rent (Kaltmiete or Nettokaltmiete) is the rent for the flat itself. Warm rent (Warmmiete) is cold rent plus monthly advance payments for running costs (Nebenkosten or Betriebskosten), usually including heating and hot water. Warm rent is what you transfer to the landlord each month, so always budget and compare flats by warm rent.',
       },
       {
-        heading: 'What Nebenkosten includes',
-        body: 'Common Nebenkosten components include: central heating (Heizkosten), hot and cold water, waste management, building cleaning, lift maintenance, garden upkeep, and building insurance. Electricity and internet are typically not included — you arrange these separately.',
+        heading: 'What landlords can charge as running costs',
+        body: 'Landlords can only pass on running costs that are listed in the lease and allowed by law. These include property tax, water and sewage, heating and hot water, lift, street cleaning and waste collection, building cleaning, garden care, shared lighting, chimney sweeping, building insurance and a caretaker. Repairs, maintenance and management costs cannot be passed on as running costs. Since July 2024, landlords can no longer charge cable TV fees through the running costs.',
       },
       {
-        heading: 'How the annual Nebenkostenabrechnung works',
-        body: 'Your monthly Nebenkosten payment is an advance estimate. Once a year, the landlord sends a Nebenkostenabrechnung — the actual cost reconciliation. If your advance was too low, you owe the difference. If too high, you receive a credit. Always review this document when it arrives.',
+        heading: 'What is not included',
+        body: 'Electricity for your flat is almost never included: you choose a supplier and pay them directly. Internet, phone and the broadcasting fee (Rundfunkbeitrag) are also separate. In older buildings with gas heating in each flat, heating may be billed by the gas supplier rather than the landlord, which makes the warm rent in the listing look lower than it is.',
+      },
+      {
+        heading: 'The annual service charge statement',
+        body: 'Your monthly running cost payments are advances. Once a year the landlord sends a service charge statement (Nebenkostenabrechnung or Betriebskostenabrechnung) with the actual costs. If you paid too little, you pay the difference; if you paid too much, you get money back. The landlord must send it within 12 months of the end of the billing period, otherwise they usually cannot demand back payments. Heating and hot water must be billed largely by actual consumption.',
+      },
+      {
+        heading: 'Checking the statement',
+        body: 'You have the right to see the original bills and receipts behind the statement. Compare it with the previous year, check that the costs and the share allocated to your flat make sense, and that only allowed costs are included. You can object within 12 months of receiving it. Tenants\' associations (Mieterverein) in Frankfurt check statements for members, and errors are common.',
+      },
+      {
+        heading: 'How much to expect',
+        body: 'Running costs depend on the building, heating type and energy prices. As a rough guide, they often add around €2.50 to €3.50 per square metre per month on top of cold rent, so a 60 m² flat might have €150 to €210 in monthly advances. If the advances in a listing look very low, ask for the latest service charge statement, because a large back payment may follow.',
       },
       {
         heading: 'Comparing Frankfurt listings',
-        body: 'Frankfurt rental listing portals (Immobilienscout24, Immowelt, WG-Gesucht) list both Kaltmiete and Warmmiete — but sometimes only Kaltmiete with a separate Nebenkosten figure. Always add the two together. A realistic Frankfurt Nebenkosten for a 60m² apartment is approximately €150–250/month depending on heating type and building age.',
+        body: 'Portals usually show cold rent and the running cost advance separately, and sometimes the warm rent as well. For a fair comparison, add cold rent, running costs including heating, and an estimate for electricity. Furnished and short-term flats often charge an all-inclusive rent (Pauschalmiete), which is simpler but usually more expensive, and there is no annual statement.',
       },
+      {
+        heading: 'Deposit and rent increases',
+        body: 'The deposit is based on cold rent: at most three months\' cold rent. Rent increases also refer to cold rent, while the landlord can adjust the running cost advances after a statement shows they no longer match the actual costs.',
+      },
+    ],
+    links: [
+      { label: 'Finding an apartment in Frankfurt', href: '/blog/frankfurt-apartment-search-first-month' },
+      { label: 'Apartment viewing checklist', href: '/blog/frankfurt-apartment-viewing-checklist' },
+      { label: 'Broadcasting fee (Rundfunkbeitrag)', href: '/blog/rundfunkbeitrag-german-broadcasting-fee-expats' },
+      { label: 'Internet and mobile contracts', href: '/blog/internet-mobile-contracts-germany-newcomers' },
     ],
   },
   {
@@ -1824,31 +1847,58 @@ Vielen Dank und freundliche Grüße
   /* ── CLUSTER 3: Tax & Salary ──────────────────────────────────────────── */
   {
     slug: 'freelancer-tax-basics-frankfurt',
-    title: 'Freelancer tax basics in Frankfurt',
+    title: 'Freelancer taxes in Germany: registration, VAT and prepayments for Frankfurt expats',
     description:
-      'An overview of German tax obligations for freelancers (Freiberufler) and the self-employed in Frankfurt — from registration to quarterly payments.',
+      'How taxes work for freelancers and self-employed expats in Frankfurt: Freiberufler vs trade business, registering with the tax office, VAT and the small business rule, income tax prepayments, trade tax, bookkeeping and insurance.',
     category: 'Tax',
     date: '2026-04-14',
-    readingTime: '6 min read',
+    updatedAt: '2026-12-18',
+    readingTime: '8 min read',
     imageUrl: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Person working on laptop with coffee',
     sections: [
       {
-        heading: 'Freiberufler vs. Gewerbetreibender',
-        body: 'Germany distinguishes between liberal professions (Freiberufler — doctors, lawyers, journalists, architects, IT consultants in some cases) and commercial businesses (Gewerbetreibende). Freiberufler are exempt from Gewerbesteuer (trade tax); Gewerbetreibende must pay it. The Finanzamt determines your classification based on your activity description.',
+        heading: 'Freelancer or trade business?',
+        body: 'Germany separates liberal professions (Freiberufler) from commercial businesses (Gewerbe). Freiberufler include doctors, lawyers, tax advisors, architects, journalists, translators, teachers, artists and many engineers and IT consultants whose work is close to engineering. Most other self-employed work, such as trading goods, agencies or many marketing services, is a trade business. The difference matters: trade businesses must register at the trade office (Gewerbeamt) and can owe trade tax, Freiberufler do not. The tax office decides based on what you actually do.',
       },
       {
-        heading: 'Registering with the Finanzamt',
-        body: 'After Anmeldung, register your freelance activity with your local Frankfurt Finanzamt using the Fragebogen zur steuerlichen Erfassung (tax registration questionnaire). You can now do this online via ELSTER. You will be assigned a Steuernummer and may be eligible to register for VAT (Umsatzsteuer).',
+        heading: 'Check your residence permit first',
+        body: 'If you are not an EU or EEA citizen, your residence permit must allow self-employment. A permit for employment does not automatically allow freelance work on the side. Ask the immigration office before you start, because working without permission can put your permit at risk.',
       },
       {
-        heading: 'Quarterly tax prepayments',
-        body: 'Unlike employees, freelancers pay income tax and VAT in quarterly instalments. The Finanzamt sets your quarterly amounts based on your estimated income. Underpayment can result in interest charges; significant overpayment ties up cash unnecessarily. Accurate income forecasting matters.',
+        heading: 'Registering with the tax office',
+        body: 'Within a month of starting, register with your Frankfurt tax office (Finanzamt) by submitting the tax registration questionnaire (Fragebogen zur steuerlichen Erfassung) online through ELSTER. You estimate your income for the first two years, choose how you handle VAT, and receive a tax number (Steuernummer) for your invoices. If you work with clients in other EU countries, also apply for a VAT ID number (USt-IdNr).',
       },
       {
-        heading: 'The Kleinunternehmerregelung option',
-        body: 'If your annual turnover is below €22,000, you may qualify as a Kleinunternehmer and be exempt from charging VAT. This simplifies invoicing but means you cannot reclaim input VAT either. Discuss with a Steuerberater whether this option suits your business model.',
+        heading: 'VAT and the small business rule',
+        body: 'By default you charge 19% VAT (7% for some services) on your invoices, pay it to the tax office through regular VAT returns and can deduct VAT you paid on business costs. Since 2025, the small business rule (Kleinunternehmerregelung) lets you skip VAT if your turnover was no more than €25,000 in the previous year and stays at or below €100,000 in the current year. It makes invoicing simpler but you cannot reclaim VAT on purchases, and some business clients prefer suppliers who charge VAT.',
       },
+      {
+        heading: 'Income tax prepayments',
+        body: 'Freelancers have no wage tax withheld, so the tax office sets quarterly income tax prepayments (Vorauszahlungen), due on 10 March, 10 June, 10 September and 10 December, based on your estimate or your last tax assessment. Put aside a share of every payment you receive, often 25 to 35% depending on your income, so the prepayments and any back payment after your tax return do not catch you out. If your income changes a lot, you can ask the tax office to adjust the prepayments.',
+      },
+      {
+        heading: 'Trade tax',
+        body: 'Trade businesses owe trade tax (Gewerbesteuer) on profit above an allowance of €24,500 per year for sole traders. The rate depends on the city, and Frankfurt\'s is among the higher ones in Germany. Sole traders can offset most of it against their income tax. Freiberufler do not pay trade tax.',
+      },
+      {
+        heading: 'Bookkeeping and the annual return',
+        body: 'Most freelancers can use a simple cash-basis profit calculation (Einnahmenüberschussrechnung, EÜR): income minus business expenses, filed with the form Anlage EÜR as part of your annual tax return, which is mandatory for the self-employed. Keep every invoice and receipt, number your invoices consecutively, and keep records for up to ten years. Deductible costs include equipment, software, a home office allowance, travel, training and professional insurance.',
+      },
+      {
+        heading: 'Health insurance and pension',
+        body: 'You must have health insurance as a freelancer. You can choose voluntary public insurance, where contributions depend on your income, or private insurance. Most freelancers are not required to pay into the state pension, but some groups are, such as teachers and certain care professions. Artists and publicists may be able to join the artists\' social insurance (Künstlersozialkasse), which pays part of their contributions.',
+      },
+      {
+        heading: 'When to get a tax advisor',
+        body: 'A tax advisor (Steuerberater) is worth it in the first year, when you choose your VAT status and set up your bookkeeping, and whenever you work with foreign clients, have both employment and freelance income, or are unsure whether you count as a Freiberufler. Advisor fees are a deductible business expense.',
+      },
+    ],
+    links: [
+      { label: 'Tax return deadlines', href: '/blog/german-tax-return-deadlines' },
+      { label: 'Tax return with ELSTER', href: '/blog/german-tax-return-expats-elster-how-to' },
+      { label: 'Content creator taxes', href: '/blog/content-creator-taxes-germany-expats' },
+      { label: 'Public vs private health insurance', href: '/blog/public-vs-private-health-insurance-germany' },
     ],
   },
   {
@@ -2034,31 +2084,52 @@ Vielen Dank und freundliche Grüße
   },
   {
     slug: 'mental-health-support-expats-frankfurt',
-    title: 'Mental health support for expats in Frankfurt',
+    title: 'Mental health support for expats in Frankfurt: therapy in English, costs and getting help fast',
     description:
-      'English-speaking therapists, counselling options, and online mental health resources for international residents navigating Frankfurt life.',
+      'How expats in Frankfurt can find mental health support: emergency and crisis numbers, how psychotherapy works on public and private insurance, finding an English-speaking therapist, costs, and online options.',
     category: 'Healthcare',
     date: '2026-04-11',
-    readingTime: '5 min read',
+    updatedAt: '2026-12-18',
+    readingTime: '7 min read',
     imageUrl: 'https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Person sitting in a calming therapy room',
     sections: [
       {
-        heading: 'Why expats often delay seeking support',
-        body: 'Relocation stress, cultural adjustment, language barriers, and being far from existing support networks are all documented risk factors for mental health challenges among expats. Many delay seeking help due to uncertainty about how the German system works — or because they don\'t know English-speaking therapists exist in Frankfurt.',
+        heading: 'If you need help now',
+        body: 'In an emergency, or if you are thinking about harming yourself, call 112 or go to the nearest hospital emergency department. The Telefonseelsorge crisis line is free, anonymous and available around the clock on 0800 111 0 111 or 0800 111 0 222, mainly in German, with chat and email options online. For urgent but non-life-threatening help outside practice hours, call the medical on-call service on 116117.',
       },
       {
-        heading: 'English-speaking therapy options',
-        body: 'Frankfurt has a growing number of therapists offering English-language sessions. Many are listed through Psychology Today Germany (psychologytoday.com), which allows filtering by language and location. The British-German community often shares recommendations through expat groups and the Frankfurt International Community platforms.',
+        heading: 'Why moving abroad can be hard',
+        body: 'Moving to a new country means losing everyday support, dealing with a new language and bureaucracy, and often working long hours in a new job. Loneliness, anxiety, low mood and burnout are common among expats, and many wait too long to look for help because they do not know how the German system works. Getting support early is normal and usually shortens the problem.',
       },
       {
-        heading: 'Insurance coverage for therapy',
-        body: 'GKV (public insurance) covers psychotherapy, but there are often waiting lists for covered therapists. PKV patients typically have shorter waits and more flexible access. Private (self-pay) therapy is also widely available, typically at €80–180/session. Some therapists offer reduced rates for those with financial constraints.',
+        heading: 'Psychotherapy on public health insurance',
+        body: 'With public insurance (GKV) you can go directly to a licensed psychotherapist (psychologischer Psychotherapeut) or a psychiatrist without a referral. You start with a first consultation (psychotherapeutische Sprechstunde), then a few trial sessions, and then the therapist applies to your insurer for longer therapy. Waiting lists for covered therapy are often long. The appointment service of the doctors\' association (116117 or online) can arrange a first consultation within a few weeks.',
       },
       {
-        heading: 'Online and cross-border options',
-        body: 'Online therapy platforms like BetterHelp, Talkspace, and Selfapy (German-language) offer more immediate access. For expats from specific countries, some home-country therapists can work with international clients remotely, depending on licensing rules.',
+        heading: 'If no covered therapist has a place',
+        body: 'If you cannot find a therapist with a public insurance licence within a reasonable time, you can ask your insurer to cover therapy with a private therapist (Kostenerstattungsverfahren). You usually need a confirmation from a first consultation that therapy is necessary and a record of the therapists you contacted who had no place. Ask your insurer for its process before you start, because approval is not automatic.',
       },
+      {
+        heading: 'Private insurance and self-pay',
+        body: 'Private insurance plans cover psychotherapy to very different degrees: some cover a set number of sessions, some need approval first, and some exclude it. Check your policy before booking. If you pay yourself, sessions with a licensed therapist usually cost around €100 to €150, and coaches or counsellors without a therapy licence may charge less but cannot treat mental illness.',
+      },
+      {
+        heading: 'Finding an English-speaking therapist',
+        body: 'Frankfurt has many therapists who work in English and other languages. Directories such as the one run by the doctors\' association (Arztsuche) and Psychology Today let you filter by language. Your GP, your company\'s employee assistance programme, international community groups and university counselling services are also good sources of recommendations. In the first session, check the therapist\'s qualification and whether your insurance covers them.',
+      },
+      {
+        heading: 'Online options',
+        body: 'Online therapy can bridge the waiting time. Some German digital health apps (DiGA) for depression, anxiety or sleep problems can be prescribed by a doctor or therapist and are then paid for by public insurance. International platforms offer video therapy in English but are usually self-pay. If you keep a therapist from your home country, check that they are allowed to treat clients who live in Germany.',
+      },
+      {
+        heading: 'Support at work',
+        body: 'If you are signed off sick by a doctor, your employer pays your full salary for up to six weeks and your employer is not told the diagnosis. Many Frankfurt employers also offer a free, confidential employee assistance programme with counselling sessions. Ask HR or check your intranet.',
+      },
+    ],
+    links: [
+      { label: 'Using your health insurance card', href: '/blog/how-to-use-health-insurance-card-germany' },
+      { label: 'Public vs private health insurance', href: '/blog/public-vs-private-health-insurance-germany' },
     ],
   },
   {
@@ -2166,60 +2237,109 @@ Vielen Dank und freundliche Grüße
   },
   {
     slug: 'family-reunification-germany-basics',
-    title: 'Family reunification in Germany: basics for Frankfurt expats',
+    title: 'Family reunification in Germany: bringing your spouse and children to Frankfurt',
     description:
-      'Bringing a spouse or children to Frankfurt — income requirements, language requirements, application steps, and how long it takes.',
+      'How family reunification works in Germany: who can bring a spouse and children, income and housing rules, the A1 German requirement and its exceptions, the visa process, documents and whether your family can work.',
     category: 'Visa',
     date: '2026-04-12',
-    readingTime: '6 min read',
+    updatedAt: '2026-12-18',
+    readingTime: '8 min read',
     imageUrl: 'https://images.unsplash.com/photo-1511895426328-dc8714191011?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Family in airport arrivals',
     sections: [
       {
-        heading: 'Who can sponsor family to Germany',
-        body: 'If you hold a valid residence permit (Aufenthaltserlaubnis), Blue Card, or permanent residence (Niederlassungserlaubnis), you may be eligible to sponsor your spouse and minor children. The specific permit type and its duration affects eligibility and the ease of the reunification process.',
+        heading: 'Who can bring family to Germany',
+        body: 'If you live in Germany with a residence permit, an EU Blue Card or permanent residence, you can usually bring your spouse or registered partner and your unmarried minor children. Your permit type matters: holders of a Blue Card, a skilled worker permit or permanent residence get the easiest conditions. EU citizens follow separate, simpler freedom-of-movement rules.',
       },
       {
-        heading: 'Income and housing requirements',
-        body: 'You must demonstrate that you can financially support the incoming family members without reliance on social benefits. Housing must be adequate for the number of people — roughly 12m² per person as a general benchmark. Your employment situation and salary will be assessed.',
+        heading: 'Income requirements',
+        body: 'You generally have to show that you can support your family without social benefits. The immigration office looks at your net income, your rent and the size of your family. A permanent employment contract and recent payslips are the usual proof. For Blue Card holders and skilled workers, a salary that meets their own permit\'s requirements is often enough, but it is still checked.',
       },
       {
-        heading: 'Language requirements for spouses',
-        body: 'Spouses from non-EU countries typically need to demonstrate A1 German language proficiency before the visa is issued (with some exceptions including Blue Card holder spouses and citizens of certain countries). The Goethe-Institut and VHS offer A1 courses and testing internationally.',
+        heading: 'Housing',
+        body: 'Your home normally has to be adequate for the number of people living in it. Since March 2024, families of skilled workers and Blue Card holders no longer have to prove sufficient living space, which has made it much easier to bring family before finding a large flat. Other permit holders should check the current rule with the immigration office.',
       },
       {
-        heading: 'Processing time and application path',
-        body: 'Spouses apply for a family reunification visa at the German embassy in their home country. Processing times vary by country but can range from 4 weeks to several months. An immigration lawyer experienced with Frankfurt cases can help coordinate applications and manage timelines effectively.',
+        heading: 'German language for spouses',
+        body: 'Spouses usually need to show basic German at level A1 before the visa is issued. There are important exceptions: spouses of Blue Card holders, skilled workers, researchers and permanent residents in some cases do not need it, nor do spouses who are citizens of countries such as Australia, Canada, Israel, Japan, New Zealand, South Korea, the United Kingdom and the United States. Spouses must also be at least 18.',
       },
+      {
+        heading: 'Children',
+        body: 'Children under 16 can usually join their parents without extra conditions. Children aged 16 or 17 who come on their own, rather than together with their parents, may need to show German at level C1 or that they can integrate well, unless their parent holds a Blue Card or similar permit. Bring the consent of the other parent if they are not coming too.',
+      },
+      {
+        heading: 'How to apply',
+        body: 'Your family applies for a family reunification visa at the German embassy or consulate in their country of residence. The Frankfurt immigration office usually has to agree, which adds time. If you came as a skilled worker through the accelerated skilled worker procedure, your family can be included in it. Processing takes from a few weeks to several months depending on the embassy, so book the visa appointment early.',
+      },
+      {
+        heading: 'Documents to prepare',
+        body: 'Typical documents are passports, biometric photos, the visa application form, your marriage certificate and children\'s birth certificates, often with an apostille or legalisation and a certified translation, proof of your residence permit, employment contract and payslips, your rental contract and registration certificate, proof of health insurance for the family, and the A1 certificate if required. Embassies publish their own checklists.',
+      },
+      {
+        heading: 'After arrival',
+        body: 'Once your family arrives, register them at the Bürgeramt within two weeks, then apply for their residence permits at the Frankfurt immigration office before the visa expires. Spouses who come through family reunification may work in any job. Children can start school, and you can apply for child benefit (Kindergeld).',
+      },
+    ],
+    links: [
+      { label: 'EU Blue Card in Frankfurt', href: '/blog/eu-blue-card-frankfurt-guide' },
+      { label: 'Residence permit appointments', href: '/blog/residence-permit-appointment-frankfurt' },
+      { label: 'Kindergeld for expats', href: '/blog/kindergeld-child-benefit-germany-expats' },
+      { label: 'Anmeldung checklist', href: '/blog/anmeldung-frankfurt-checklist' },
     ],
   },
   {
     slug: 'work-contract-checklist-germany',
-    title: 'German work contract checklist for Frankfurt expats',
+    title: 'German employment contract checklist: what expats should check before signing',
     description:
-      'Key clauses to understand before signing a German employment contract — probation period, notice, working hours, and non-compete provisions.',
+      'What to check in a German employment contract before you sign: salary and bonus, probation, notice periods, working hours and overtime, holidays, sick pay, fixed terms, non-compete clauses and visa-related details.',
     category: 'Visa',
     date: '2026-04-10',
-    readingTime: '5 min read',
+    updatedAt: '2026-12-18',
+    readingTime: '8 min read',
     imageUrl: 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Person reviewing a contract',
     sections: [
       {
+        heading: 'Salary and pay details',
+        body: 'German contracts state gross pay, usually as an annual salary paid in twelve monthly instalments, sometimes with a 13th month salary or holiday pay. Check whether a bonus is guaranteed or discretionary, how it is calculated, and whether you lose it if you leave during the year. Your net pay will be much lower than gross because of tax and social security, so use a salary calculator before you accept.',
+      },
+      {
         heading: 'Probation period (Probezeit)',
-        body: 'German contracts typically include a 3–6 month Probezeit. During this period, notice periods are shorter (typically 2 weeks). After the probation period, standard statutory notice periods apply — usually 4 weeks to end of month, rising with seniority. Understand this period as a two-way evaluation.',
+        body: 'A probation period can last up to six months. During probation either side can end the contract with two weeks\' notice. Germany\'s general protection against unfair dismissal only starts after six months in a company with more than ten employees, so the first six months are less secure in any case.',
+      },
+      {
+        heading: 'Notice periods',
+        body: 'After probation, the legal minimum notice is four weeks to the 15th or the end of a month. For the employer, notice gets longer the longer you have worked there, up to seven months after 20 years. Many contracts set longer notice for both sides, such as three months to the end of a quarter. Check what applies to you, because a long notice period can delay a move to a new job.',
       },
       {
         heading: 'Working hours and overtime',
-        body: 'Standard German working hours are 38–40 hours per week. German law caps maximum working time at 48 hours/week averaged over six months. Overtime arrangements vary: some contracts compensate with time-off-in-lieu, others with additional pay. Check whether overtime is explicitly capped or open-ended.',
+        body: 'Full-time contracts usually say 38 to 40 hours a week. By law, working time is limited to eight hours per working day, which can be extended to ten if it averages out over time, with at least 11 hours of rest between working days. Check how overtime is handled: some contracts say it is included in your salary, which courts only accept within reasonable limits, others pay it or give time off. Employers must record working time.',
       },
       {
-        heading: 'Holiday entitlement',
-        body: 'The legal minimum in Germany is 20 working days per year (based on 5-day week). Most Frankfurt professional contracts offer 25–30 days. German public holidays (about 10 per year in Hessen) are in addition to your contractual leave entitlement.',
+        heading: 'Holidays',
+        body: 'The legal minimum is 20 working days of paid holiday per year on a five-day week. Most professional jobs in Frankfurt offer 25 to 30 days. Public holidays, about ten per year in Hesse, come on top. Check whether unused holiday can be carried over, and until when.',
       },
       {
-        heading: 'Non-compete and post-employment clauses',
-        body: 'German law permits post-employment non-compete clauses (Wettbewerbsverbot), but only if the employer pays at least 50% of your final contractual salary during the restricted period. Unenforceable non-competes are common in German contracts — but understanding what you are signing is still important.',
+        heading: 'Sick pay',
+        body: 'If you are ill, your employer pays your full salary for up to six weeks per illness. After that, public health insurance pays sickness benefit. You usually need a doctor\'s sick note from the fourth day of illness, but your contract can ask for it from the first day. Doctors send it electronically to your insurer, and your employer retrieves it.',
       },
+      {
+        heading: 'Fixed-term contracts',
+        body: 'A fixed-term contract (befristeter Vertrag) ends automatically on the end date. Without a specific reason it can last at most two years in total, including up to three extensions. If you need a residence permit, check that the contract runs long enough for the permit you want, and note that a fixed term can affect a later application for permanent residence.',
+      },
+      {
+        heading: 'Non-compete and other clauses',
+        body: 'A post-employment non-compete clause is only binding if the employer pays you at least half of your last pay for the restricted period, which can last at most two years. Also look for clauses on side jobs (usually allowed if they do not harm your employer, but you may have to report them), confidentiality, repayment of training or relocation costs if you leave early, and a cut-off period for claims (Ausschlussfrist), which can mean you lose unpaid wages if you do not claim them quickly.',
+      },
+      {
+        heading: 'Visa and relocation details',
+        body: 'If your residence permit depends on the job, the job title, salary and start date in the contract must match what the immigration office approved. Ask for relocation support, temporary housing and help with appointments in writing, and check whether you have to pay it back if you leave within a certain time.',
+      },
+    ],
+    links: [
+      { label: 'EU Blue Card in Frankfurt', href: '/blog/eu-blue-card-frankfurt-guide' },
+      { label: 'German tax classes explained', href: '/blog/german-tax-class-frankfurt-expats' },
+      { label: 'Company pension (Betriebsrente)', href: '/blog/company-pension-betriebsrente-germany-expats' },
     ],
   },
   {
