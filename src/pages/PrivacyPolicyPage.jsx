@@ -45,6 +45,7 @@ const privacySections = [
 	      'Netlify hosts and delivers the website. Supabase supports sign-in, account data, forms and site features. Hosting and security systems may receive technical request information such as IP addresses.',
 	      'Where enabled, our email workflows use Resend to deliver messages such as requested checklists and reminders. Pages with externally hosted photos request those images from Unsplash; the image host receives the technical information needed to serve the image.',
 	      'When analytics are on, some events such as saving a checklist can be linked to your account ID if you are signed in. These site events are stored in Supabase.',
+      'With analytics consent, we may record the partner name, source guide and time of an affiliate click in Supabase; we do not attach an account or session identifier to that click record. Without consent, the affiliate link remains usable and we do not record the click. External providers have their own tracking and privacy policies.',
       'Google Analytics receives site usage information only after you opt in to analytics. We do not serve display ads. Links to other websites can take you to services that operate under their own privacy notices.',
 	      'We do not sell personal data. We may disclose data if required by law, to enforce our rights, to protect users, or as part of a business transfer with appropriate safeguards.',
 	    ],
@@ -109,7 +110,7 @@ const PrivacyPolicyPage = () => {
       <div className="bg-[#f3f4ef] px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-5xl rounded-3xl border border-[#dbe1d8] bg-white p-8 sm:p-12">
           <h1 className="text-4xl font-black text-[#0f172a]">Privacy Policy</h1>
-          <p className="mt-3 text-sm text-[#64748b]">Last updated: December 14, 2026</p>
+          <p className="mt-3 text-sm text-[#64748b]">Last updated: December 30, 2026</p>
 
           <p className="mt-5 text-sm text-[#475569]">
             See the <Link className="underline underline-offset-2" to="/imprint">imprint</Link> for operator details, or{' '}

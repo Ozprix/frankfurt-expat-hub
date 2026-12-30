@@ -25,6 +25,7 @@ const CookieConsentBanner = () => {
   const saveConsent = (choices) => {
     if (!choices.analytics) {
       clearAnalyticsVisitorId();
+      try { window.sessionStorage.removeItem('fes_referral_session'); } catch { /* browser storage blocked */ }
     }
 
     try {

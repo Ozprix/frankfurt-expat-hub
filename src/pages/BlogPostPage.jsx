@@ -8,7 +8,7 @@ import { blogPosts as staticBlogPosts, getBlogPostBySlug } from '@/data/blogPost
 import { fetchPostBySlug, fetchAllPosts } from '@/services/contentful';
 import { supabaseClient } from '@/config/supabaseClient';
 import PartnerOffersSection from '@/components/PartnerOffersSection';
-import { findPartnerSlugsForText } from '@/utils/partnerReferrals';
+import { findPartnerSlugsForPost } from '@/utils/partnerReferrals';
 import { getDirectoryCtaForPost } from '@/utils/directoryGuideCtas';
 
 /* ── Related posts: same-category first, up to 4 total ──────────────────── */
@@ -58,13 +58,7 @@ const BlogPostPage = () => {
     let cancelled = false;
 
     const loadPartners = async () => {
-      const text = [
-        post.title,
-        post.description,
-        post.category,
-        ...post.sections.map((section) => `${section.heading} ${section.body}`),
-      ].join(' ');
-      const partnerSlugs = findPartnerSlugsForText(text);
+      const partnerSlugs = findPartnerSlugsForPost(post);
       if (!partnerSlugs.length) {
         setPartners([]);
         return;

@@ -1,4 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
+import { Link } from 'react-router-dom';
+import { activeReferralUrl } from '@/utils/partnerReferrals';
 import SEOHead from '@/components/SEOHead';
 import PartnerReferralCard from '@/components/PartnerReferralCard';
 import { supabaseClient } from '@/config/supabaseClient';
@@ -34,7 +36,7 @@ const PartnersPage = () => {
         setError(fetchError);
         setPartners([]);
       } else {
-        setPartners(data || []);
+        setPartners((data || []).filter(activeReferralUrl));
       }
 
       setLoading(false);
@@ -60,7 +62,7 @@ const PartnersPage = () => {
     <>
       <SEOHead
         title="Recommended Partner Offers for Frankfurt Expats | Frankfurt Expat Services"
-        description="Affiliate partner offers for Frankfurt newcomers, including banking and investing services that may provide user rewards."
+        description="Reviewed partner offers for Frankfurt newcomers, with clear eligibility and advertising disclosures."
         canonical="/partners"
       />
 
@@ -72,8 +74,7 @@ const PartnersPage = () => {
               Useful offers for Frankfurt newcomers
             </h1>
             <p className="mt-4 text-base leading-relaxed text-[#475569]">
-              These partner links may provide a user reward and may also earn Frankfurt Expat Services
-              a referral reward. We label them clearly before you click.
+              When reviewed commercial partner offers are available, we label them and explain their conditions before you click. Our free guides remain available to everyone.
             </p>
           </section>
 
@@ -87,7 +88,8 @@ const PartnersPage = () => {
             </div>
           ) : partners.length === 0 ? (
             <div className="mt-10 rounded-lg border border-[#dbe1d8] bg-white p-8 text-center text-sm font-semibold text-[#64748b]">
-              No partner offers are active yet.
+              <p>We are not currently promoting any paid referral offers.</p>
+              <Link to="/blog/open-german-bank-account-frankfurt-expats" className="mt-4 inline-block underline underline-offset-4">Compare banking options in our free guide</Link>
             </div>
           ) : (
             <div className="mt-10 space-y-10">
@@ -109,10 +111,7 @@ const PartnersPage = () => {
           <section className="mt-12 rounded-lg border border-[#dbe1d8] bg-white p-6">
             <h2 className="text-lg font-black text-[#0f172a]">Affiliate disclosure</h2>
             <p className="mt-2 text-sm leading-relaxed text-[#475569]">
-              Some links on this page are affiliate or referral links. If you open an account through them,
-              we may receive a reward from the partner. This does not change the price you pay and does not
-              replace your own decision-making. Non-essential referral session tracking is only stored after
-              the relevant cookie consent choice.
+              Any commercial offer is labelled. If you qualify through an affiliate link, we may receive a reward. Eligibility and charges are determined by the provider. We record referral clicks only after analytics consent, without attaching an account or session ID. Links still work if you decline analytics.
             </p>
           </section>
         </div>

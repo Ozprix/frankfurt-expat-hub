@@ -3,6 +3,7 @@ import { fileURLToPath } from 'node:url';
 import { createClient } from 'contentful';
 import { loadEnv } from 'vite';
 import { blogPosts } from '../src/data/blogPosts.js';
+import { providerSlug } from '../src/utils/providerSlug.js';
 
 const file = (name) => new URL(`../${name}`, import.meta.url);
 const root = fileURLToPath(file(''));
@@ -16,10 +17,10 @@ const [app, sitemap, redirects] = await Promise.all([
 // Known blog, tool and directory slugs get exact routes instead.
 const liveRoutes = new Set([
   '/forum/post/:id', '/forum/:categorySlug', '/budget/:id/edit',
-  '/tutorials/:id', '/apartments/:id', '/directory/provider/:providerSlug',
+  '/tutorials/:id', '/apartments/:id',
 ]);
 const exactSlugRoutes = new Set([
-  '/blog/:slug', '/directory/:categorySlug', '/tools/:toolSlug',
+  '/blog/:slug', '/directory/:categorySlug', '/directory/provider/:providerSlug', '/tools/:toolSlug',
 ]);
 
 const routes = new Set();
@@ -39,6 +40,12 @@ for (const [, url] of sitemap.matchAll(/<loc>https:\/\/frankfurtexpatservices\.c
 const isSlug = (slug) => typeof slug === 'string' && /^[a-z0-9][a-z0-9_-]*$/i.test(slug);
 for (const { slug } of blogPosts) {
   if (isSlug(slug)) routes.add(`/blog/${slug}`);
+}
+
+const providers = JSON.parse(await readFile(file('src/data/scraped/directory.json'), 'utf8'));
+for (const provider of providers) {
+  const slug = providerSlug(provider);
+  if (isSlug(slug)) routes.add(`/directory/provider/${slug}`);
 }
 
 const env = loadEnv('production', root, 'VITE_CONTENTFUL_');

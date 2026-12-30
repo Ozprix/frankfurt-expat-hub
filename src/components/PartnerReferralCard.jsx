@@ -1,15 +1,12 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { ExternalLink } from '@/lib/icons';
-import { trackAndOpen } from '@/utils/partnerReferrals';
+import { activeReferralUrl, trackReferralClick } from '@/utils/partnerReferrals';
 
 const PartnerReferralCard = ({ partner, sourcePage = '/partners' }) => {
-  const [loading, setLoading] = useState(false);
+  const href = activeReferralUrl(partner);
+  if (!href) return null;
 
-  const handleClick = async () => {
-    setLoading(true);
-    await trackAndOpen(partner.slug, sourcePage);
-    setLoading(false);
-  };
+  const handleClick = () => { void trackReferralClick(partner, sourcePage); };
 
   return (
     <article className="flex h-full flex-col gap-4 rounded-lg border border-[#dbe1d8] bg-white p-6 shadow-sm">
@@ -52,19 +49,20 @@ const PartnerReferralCard = ({ partner, sourcePage = '/partners' }) => {
         </div>
       )}
 
-      <button
-        type="button"
+      <a
+        href={href}
+        target="_blank"
+        rel="sponsored noopener noreferrer"
         onClick={handleClick}
-        disabled={loading}
-        className="mt-auto inline-flex w-full items-center justify-center gap-2 rounded-lg px-4 py-3 text-sm font-bold text-white transition hover:opacity-90 disabled:cursor-wait disabled:opacity-70"
+        className="mt-auto inline-flex w-full items-center justify-center gap-2 rounded-lg px-4 py-3 text-sm font-bold text-white transition hover:opacity-90"
         style={{ backgroundColor: partner.logo_color || '#0f766e' }}
       >
-        {loading ? 'Opening...' : `Open ${partner.name}`}
-        {!loading && <ExternalLink className="h-4 w-4" />}
-      </button>
+        {`Open ${partner.name}`}
+        <ExternalLink className="h-4 w-4" />
+      </a>
 
       <p className="text-center text-xs leading-relaxed text-[#64748b]">
-        Affiliate link. We may earn a reward if you sign up, at no extra cost to you.
+        Advertisement / affiliate link. We may earn a reward if you qualify. Check the provider’s terms.
       </p>
     </article>
   );

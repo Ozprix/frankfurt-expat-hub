@@ -29,11 +29,11 @@ export const first30DaysChecklist = [
   {
     id: 'bank-account',
     dayRange: 'Week 1-2',
-    title: 'Open a German bank account',
+    title: 'Check your current account for German payments',
     description:
-      'Set up a Girokonto for salary, rent, insurance, and recurring payments. Keep IBAN details ready for employers and landlords.',
+      'If your existing EU account supports the euro payments you need, you may not need a new account. Otherwise compare current accounts, fees and identification requirements.',
     category: 'Finance',
-    cta: { label: 'Find banking advisors', to: '/directory/banking-financial-advisors-frankfurt' },
+    cta: { label: 'Read the bank account guide', to: '/blog/open-german-bank-account-frankfurt-expats' },
   },
   {
     id: 'tax-id',

@@ -427,7 +427,7 @@ export const blogPosts = [
       },
       {
         heading: 'Week one',
-        body: 'Book your registration appointment (Anmeldung) at the Bürgeramt and register your address. Your tax ID is posted to you afterwards. Open a bank account with a German IBAN, because employers and landlords usually want one, and make sure your health insurance is in place before your first payroll.',
+        body: 'Book your registration appointment (Anmeldung) at the Bürgeramt and register your address. Your tax ID is posted to you afterwards. If you need a new current account, compare bank fees and identification requirements. Make sure your health insurance is in place before your first payroll.',
       },
       {
         heading: 'Weeks two to four',
@@ -1012,15 +1012,15 @@ export const blogPosts = [
     sections: [
       {
         heading: 'What you actually need in Germany',
-        body: 'Most newcomers need a German IBAN for salary, rent and direct debits (Lastschrift), plus a debit card. Some employers, landlords and utilities reject foreign IBANs, so a German IBAN removes a lot of friction in the first months.',
+        body: 'You need a reachable account for euro payments and a suitable payment card. If you already have a payment account in another EU Member State that supports SEPA euro transfers or direct debits, you generally do not need a German IBAN for those payments. Refusal based only on the country of that account can be IBAN discrimination.',
       },
       {
         heading: 'N26',
-        body: 'N26 is a mobile-first bank with a German licence, English-language app, and a German IBAN. You can usually open an account online in minutes, which makes it practical in your first days, even before you have finished all the paperwork. It has no branches, so complex issues are handled by chat and phone. Fees and features depend on the plan, so check the current price list.',
+        body: 'N26 is a mobile-first bank with a German licence, English-language app, and a German IBAN. You can apply online, but eligibility, identification and the time needed to open an account depend on your circumstances. It has no branches, so complex issues are handled by chat and phone. Fees and features depend on the plan, so check the current price list.',
       },
       {
         heading: 'Wise',
-        body: 'Wise is excellent for international transfers and holding several currencies at low conversion costs. It is usually best as a second account for transfers to and from your home country, rather than as your only salary account, because Wise typically gives EU customers a Belgian IBAN (starting with BE) rather than a German one, and some payers do not accept it.',
+        body: 'Wise offers international transfers and multi-currency balances. Compare the total conversion cost, account features, protections and supported countries with other providers. A reachable EU IBAN can be used for SEPA euro payments; check the account details actually issued to you.',
       },
       {
         heading: 'Traditional banks',
@@ -1028,10 +1028,11 @@ export const blogPosts = [
       },
       {
         heading: 'A sensible setup',
-        body: 'Many newcomers open a quick online account first, add Wise for international transfers, and move to a traditional bank later if they need more services. Compare current fees and conditions before you sign up. Disclosure: we may receive a referral reward if you open an N26 account through our link, at no cost to you.',
+        body: 'If your existing account meets your needs, you may not need to open a new one. Compare account fees, cash access, support, identification requirements and transfer costs before deciding. A branch bank may suit you if you prefer in-person help; a mobile account may suit you if you prefer online service.',
       },
     ],
     links: [
+      { label: 'European Commission: IBAN discrimination', href: 'https://finance.ec.europa.eu/consumer-finance-and-payments/payment-services/payment-services/iban-discrimination_en' },
       { label: 'How to open a German bank account', href: '/blog/open-german-bank-account-frankfurt-expats' },
       { label: 'Open the First 30 Days checklist', href: '/frankfurt-first-30-days-checklist' },
       { label: 'Ask the community forum', href: '/forum' },
@@ -1241,7 +1242,7 @@ Vielen Dank und freundliche Grüße
     sections: [
       {
         heading: 'Do you need a German account?',
-        body: 'A current account (Girokonto) makes daily life easier. Your salary, rent, health insurance and phone contract usually run through it, mostly by direct debit. An account from another EU country can work too: under EU payment rules, companies that take euro transfers or direct debits may not refuse your IBAN because it is from another SEPA country. In practice some still do, and a German IBAN avoids the argument.',
+        body: 'A current account (Girokonto) makes daily life easier. Your salary, rent, health insurance and phone contract usually run through it, mostly by direct debit. An account from another EU country can work too: under EU payment rules, a payer or payee generally may not refuse a reachable account solely because its IBAN is from another EU Member State. In practice some still do, and a German IBAN avoids the argument.',
       },
       {
         heading: 'Can you open one before Anmeldung?',
@@ -1291,14 +1292,14 @@ Vielen Dank und freundliche Grüße
       'Documents to bring to your EU Blue Card or skilled worker appointment at the Frankfurt immigration office: passport, contract, degree recognition, health insurance, registration, plus timing, fees and collecting your residence card.',
     category: 'Visa',
     date: '2026-04-16',
-    updatedAt: '2026-12-24',
+    updatedAt: '2026-12-30',
     readingTime: '7 min read',
     imageUrl: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Passport and travel documents',
     sections: [
       {
         heading: 'Before you book',
-        body: 'If you entered Germany with a national visa for work, you have to apply for your residence permit (such as the EU Blue Card) at the Frankfurt immigration office (Ausländerbehörde) before the visa expires. Book as early as possible, because waiting times can be long. Register your address first, as the immigration office normally needs your registration certificate.',
+        body: 'If you entered Germany with a national visa for work, you have to apply for your residence permit (such as the EU Blue Card) at the Frankfurt immigration office (Ausländerbehörde) before the visa expires. Submit the application through the official channel before your current title expires; booking an appointment is not a substitute. Keep the confirmation of submission. Register your address first, as the immigration office normally needs your registration certificate.',
       },
       {
         heading: 'Core documents',
@@ -1306,11 +1307,11 @@ Vielen Dank und freundliche Grüße
       },
       {
         heading: 'Scans for the online application',
-        body: 'Frankfurt takes the application online, and you can only send it once every requested document is uploaded. Prepare clear scans first. Besides the documents above, the city\'s list includes the employer certificate (Arbeitgeberbescheinigung), your lease and a bank statement showing your current rent. Apply while your visa is still valid, or within 90 days of arrival if you were allowed to enter without a visa.',
+        body: 'Frankfurt takes the application online, and you can only send it once every requested document is uploaded. Prepare clear scans first. Besides the documents above, the city\'s list includes the employer certificate (Arbeitgeberbescheinigung), your lease and a bank statement showing your current rent. Apply before your permitted stay expires through the route relevant to your nationality and status.',
       },
       {
         heading: 'Degree and recognition',
-        body: 'For an EU Blue Card your degree must be a German degree, a recognised foreign degree, or a foreign degree comparable to a German one. Many people show this with an anabin database printout showing the university and degree as comparable, or with a statement of comparability (Zeugnisbewertung) from the Central Office for Foreign Education (ZAB). For regulated professions, such as doctors or engineers in some cases, you may also need a licence or recognition. Getting this sorted is the most common cause of delays.',
+        body: 'An EU Blue Card generally requires a recognised or comparable academic degree or a qualifying equivalent tertiary qualification. Certain IT professionals may qualify through relevant professional experience without a degree. Check the federal requirements for your route. Many people show this with an anabin database printout showing the university and degree as comparable, or with a statement of comparability (Zeugnisbewertung) from the Central Office for Foreign Education (ZAB). For regulated professions, such as doctors or engineers in some cases, you may also need a licence or recognition. Getting this sorted is the most common cause of delays.',
       },
       {
         heading: 'Salary and job details',
@@ -1322,7 +1323,7 @@ Vielen Dank und freundliche Grüße
       },
       {
         heading: 'At the appointment',
-        body: 'The officer checks your documents, takes your fingerprints and may ask questions about your job. If everything is in order, you get a confirmation and the electronic residence card (eAT) is ordered. If your visa expires before the card is ready, you receive a fictional certificate (Fiktionsbescheinigung) that lets you stay and work in the meantime.',
+        body: 'The officer checks your documents, takes your fingerprints and may ask questions about your job. If everything is in order, you get a confirmation and the electronic residence card (eAT) is ordered. If you applied in time, the existing residence title and its employment conditions may continue under section 81 of the Residence Act while a decision is pending. A Fiktionsbescheinigung documents your interim status; do not assume it authorises a new job. Confirm your employment permission with the authority.',
       },
       {
         heading: 'Fees and collecting the card',
@@ -1334,6 +1335,9 @@ Vielen Dank und freundliche Grüße
       },
     ],
     links: [
+      { label: 'Federal EU Blue Card requirements', href: 'https://www.make-it-in-germany.com/en/visa-recognition/visa-types/eu-blue-card' },
+      { label: 'Frankfurt: submit an application', href: 'https://frankfurt.de/auslaenderangelegenheiten/ich-moechte-einen-antrag-stellen' },
+
       { label: 'EU Blue Card in Frankfurt: full guide', href: '/blog/eu-blue-card-frankfurt-guide' },
       { label: 'Residence permit appointments in Frankfurt', href: '/blog/residence-permit-appointment-frankfurt' },
       { label: 'Permanent residence after a Blue Card', href: '/blog/permanent-residence-germany-basics' },
@@ -1409,7 +1413,7 @@ Vielen Dank und freundliche Grüße
       'How to find a rental apartment in Frankfurt as a newcomer: where to search, what to prepare, how viewings work, rent and deposit rules, agent fees, and what to check in the lease before you sign.',
     category: 'Housing',
     date: '2026-04-15',
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-30',
     readingTime: '8 min read',
     imageUrl: 'https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Apartment building facade',
@@ -1428,11 +1432,11 @@ Vielen Dank und freundliche Grüße
       },
       {
         heading: 'Prepare your renter packet',
-        body: 'Before you start viewings, prepare a renter packet: passport or ID copy, employment contract or letter from your employer, your last three payslips (or a confirmation of salary if you have just started), a SCHUFA credit report if you have one, a rent payment confirmation from your previous landlord if available, and a short personal introduction. Keep it as one PDF so you can send it straight after the viewing.',
+        body: 'Prepare your documents privately, but share only what is needed at each stage. For a viewing, provide contact and identification details; showing ID if necessary is different from sending a copy. For an application for a specific flat, provide only relevant information. After the landlord selects you, share necessary proof of income or creditworthiness through a verified channel and redact unrelated details. Do not send a bundle of sensitive documents to unknown listings.',
       },
       {
         heading: 'Viewings',
-        body: 'Treat a viewing like a short interview. Arrive on time, bring your documents, and ask about the warm rent, deposit, move-in date, minimum term, heating type and what stays in the flat, such as the kitchen. Many flats come without a fitted kitchen, and the previous tenant may offer to sell theirs. Send your application the same day.',
+        body: 'Treat a viewing like a short interview. Arrive on time and ask about the warm rent, deposit, move-in date, minimum term, heating type and what stays in the flat, such as the kitchen. Many flats come without a fitted kitchen, and the previous tenant may offer to sell theirs. If you decide to apply, send only the information appropriate to that stage.',
       },
       {
         heading: 'Deposit and agent fees',
@@ -1448,6 +1452,8 @@ Vielen Dank und freundliche Grüße
       },
     ],
     links: [
+      { label: 'German data protection authorities: rental application guidance', href: 'https://www.datenschutzkonferenz-online.de/media/oh/OH_Einholung_von_Selbstauskuenften_Mietinteressenten_V2.pdf' },
+
       { label: 'Renter packet checklist', href: '/blog/frankfurt-renter-packet-checklist-newcomers' },
       { label: 'Apartment viewing checklist', href: '/blog/frankfurt-apartment-viewing-checklist' },
       { label: 'Warm rent vs cold rent', href: '/blog/warm-rent-cold-rent-germany' },
@@ -1560,7 +1566,7 @@ Vielen Dank und freundliche Grüße
       'How to book a Frankfurt Bürgeramt appointment online for Anmeldung and other services, tips for finding free slots, what to bring, and what to do if you cannot register within the two-week deadline.',
     category: 'Bureaucracy',
     date: '2026-04-08',
-    updatedAt: '2026-12-24',
+    updatedAt: '2026-12-30',
     readingTime: '6 min read',
     imageUrl: 'https://images.unsplash.com/photo-1568992687947-868a62a9f521?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Office reception desk',
@@ -1579,7 +1585,7 @@ Vielen Dank und freundliche Grüße
       },
       {
         heading: 'Tips for finding a free slot',
-        body: 'You can use any Bürgeramt in Frankfurt, not only the one in your district, so search all locations. The city opens bookings about two weeks ahead and releases some same-day appointments at 6:00 for urgent matters, so check early in the morning and again during the day. You can also book by phone on 115, but the hotline sees the same slots. Being flexible about the location usually gets you an appointment much sooner than waiting for your nearest office.',
+        body: 'You can use any Bürgeramt in Frankfurt, not only the one in your district, so search all locations. The city releases additional same-day slots at 6:00 for urgent matters; check the current booking window on the appointment service and try again when slots become available. You can also book by phone on 115, but the hotline sees the same slots. Being flexible about the location usually gets you an appointment much sooner than waiting for your nearest office.',
       },
       {
         heading: 'What to bring for Anmeldung',
@@ -1591,7 +1597,7 @@ Vielen Dank und freundliche Grüße
       },
       {
         heading: 'If you need the registration urgently',
-        body: 'Some steps, such as starting a job or a residence permit appointment, depend on your registration certificate. Tell your employer or the immigration office about your appointment date: many will accept the appointment confirmation for a short time. Check the city website for any current special arrangements, such as extra appointment days.',
+        body: 'Some steps, such as starting a job or a residence permit appointment, depend on your registration certificate. Tell your employer or the immigration office about your appointment date: ask whether they can accept the appointment confirmation temporarily; do not assume it replaces registration. Check the city website for any current special arrangements, such as extra appointment days.',
       },
       {
         heading: 'At the counter',
@@ -1631,7 +1637,7 @@ Vielen Dank und freundliche Grüße
       },
       {
         heading: 'Open a bank account',
-        body: 'With your registration certificate you can open an account with any German bank. Some online banks open accounts before registration, but many salary accounts, landlords and contracts expect a German IBAN, so do this early. You need the account for your salary, rent and direct debits.',
+        body: 'If you need a new account, check the bank’s identification and address requirements; registration does not guarantee account approval. An existing reachable EU account can generally be used for SEPA euro transfers and direct debits.',
       },
       {
         heading: 'Health insurance and your employer',
@@ -2489,7 +2495,7 @@ Vielen Dank und freundliche Grüße
       'How to get permanent residence in Germany (Niederlassungserlaubnis): the standard five-year route, faster routes for skilled workers, Blue Card holders and spouses, EU long-term residence, documents, fees and applying in Frankfurt.',
     category: 'Visa',
     date: '2026-04-08',
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-30',
     readingTime: '9 min read',
     imageUrl: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Aeroplane wing above the clouds at sunset',
@@ -2516,7 +2522,7 @@ Vielen Dank und freundliche Grüße
       },
       {
         heading: 'EU long-term residence permit',
-        body: 'The EU long-term residence permit (Erlaubnis zum Daueraufenthalt-EU) also requires five years of residence, a secure income, health insurance, German at B1 and basic knowledge of the legal and social system. Its advantage is mobility: it makes it easier to move to and work in another EU country later, and you only lose it after 12 consecutive months outside the EU. The settlement permit generally expires after six months abroad unless the immigration office agrees otherwise, though Blue Card holders and their families get 12 months. You can hold both permits at the same time.',
+        body: 'The EU long-term residence permit (Erlaubnis zum Daueraufenthalt-EU) also requires five years of residence, a secure income, health insurance, German at B1 and basic knowledge of the legal and social system. It can make moving to another participating EU country easier, but you still need to meet that country’s requirements. The rules on losing status through absence vary by the exact permit, destination and personal circumstances, including special rules for former Blue Card holders. Check the title printed on your card and consult the immigration office before a longer trip or move abroad.',
       },
       {
         heading: 'Documents to prepare',
@@ -2524,7 +2530,7 @@ Vielen Dank und freundliche Grüße
       },
       {
         heading: 'Applying in Frankfurt',
-        body: 'In Frankfurt you apply at the immigration office (Ausländerbehörde), which takes appointment requests online. Waiting times can be long, so request an appointment several months before you become eligible or before your current permit expires. If you apply before your current permit expires, a Fiktionsbescheinigung keeps your right to live and work in Germany while the application is processed. The fee is roughly €110 to €125, depending on the permit type.',
+        body: 'In Frankfurt you apply at the immigration office (Ausländerbehörde), using its official application channel. Apply in good time before your current title expires. An appointment request alone is not an application. Depending on your residence status, a timely application may continue your existing residence and work conditions while the authority decides. Confirm your conditions before starting a new job. The fee is roughly €110 to €125, depending on the permit type.',
       },
       {
         heading: 'Common reasons for delays or refusals',
@@ -2540,6 +2546,9 @@ Vielen Dank und freundliche Grüße
       },
     ],
     links: [
+      { label: 'Frankfurt: submit an application', href: 'https://frankfurt.de/auslaenderangelegenheiten/ich-moechte-einen-antrag-stellen' },
+      { label: 'Residence Act: expiry of residence titles', href: 'https://www.gesetze-im-internet.de/aufenthg_2004/__51.html' },
+
       { label: 'EU Blue Card in Frankfurt', href: '/blog/eu-blue-card-frankfurt-guide' },
       { label: 'German citizenship requirements', href: '/blog/german-citizenship-requirements-expats' },
       { label: 'Renewing your residence permit', href: '/blog/renew-residence-permit-germany-frankfurt-guide' },

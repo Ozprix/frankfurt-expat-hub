@@ -10,5 +10,6 @@
 /answers/health-insurance-first-job   /blog/public-vs-private-health-insurance-germany  301!
 /answers/blue-card-appointment        /blog/blue-card-appointment-document-checklist-frankfurt  301!
 /answers/methodology                  /about  301!
-/answers/*                            /blog  301!
+/answers                              /blog  301!
+/answers/                             /blog  301!
 # SPA fallback rules for known routes are added by scripts/write-netlify-routes.mjs.
