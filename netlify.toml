@@ -21,6 +21,12 @@
   [headers.values]
     X-Robots-Tag = "noindex"
 
+# Keep the empty offers page out of search until commercial offers are approved.
+[[headers]]
+  for = "/partners"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
 # ── HTML — short cache so crawlers always see fresh meta ───────────────────
 [[headers]]
   for = "/index.html"

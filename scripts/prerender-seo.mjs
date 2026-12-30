@@ -14,6 +14,7 @@ const cleanPath = (pathname) => (pathname === '/' ? '/' : pathname.replace(/\/$/
 const sitemap = await readFile(path.join(root, 'public/sitemap.xml'), 'utf8');
 const routes = [...sitemap.matchAll(/<loc>https:\/\/frankfurtexpatservices\.com([^<]*)<\/loc>/g)]
   .map((match) => cleanPath(match[1] || '/'))
+  .filter(route => route !== '/germany-rental-application-kit')
   // Save the homepage last so Vite's previews never inherit its rendered meta.
   .sort((a, b) => Number(a === '/') - Number(b === '/'));
 

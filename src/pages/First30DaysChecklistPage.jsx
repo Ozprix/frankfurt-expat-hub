@@ -9,7 +9,6 @@ import { downloadPDF } from '@/utils/pdfGenerator';
 import { schemaBreadcrumb, schemaHowTo } from '@/utils/structuredData';
 import { useRetentionState } from '@/hooks/useRetentionState';
 import { trackConversionEvent } from '@/utils/conversionTracking';
-import { trackChecklistExportInGA } from '@/utils/googleAnalytics';
 import { supabaseClient } from '@/config/supabaseClient';
 import InlinePartnerCallout from '@/components/InlinePartnerCallout';
 import { findChecklistPartnerSlug } from '@/utils/partnerReferrals';
@@ -100,7 +99,6 @@ const First30DaysChecklistPage = () => {
           description: item.description,
         })),
       });
-      trackChecklistExportInGA(checklistSlug);
       void trackConversionEvent('checklist_export', { checklist: checklistSlug }, { userId: user?.id });
     } catch {
       toast({ title: 'Could not download the checklist', description: 'Try again, or use the checklist below.', variant: 'destructive' });

@@ -64,6 +64,7 @@ const PartnersPage = () => {
         title="Recommended Partner Offers for Frankfurt Expats | Frankfurt Expat Services"
         description="Reviewed partner offers for Frankfurt newcomers, with clear eligibility and advertising disclosures."
         canonical="/partners"
+        noindex
       />
 
       <main className="bg-[#f3f4ef] px-4 py-14 text-[#0f172a] sm:px-6 lg:px-8">

@@ -1,37 +1,46 @@
 export const blogPosts = [
   {
     slug: 'household-contents-insurance-hausrat-germany-expats',
-    title: 'Household contents insurance (Hausratversicherung) in Germany: what it covers and how much cover you need',
+    title: 'Home contents insurance in Germany (Hausrat): renter’s guide',
     description:
-      'What German household contents insurance covers, what it does not, how the sum insured is calculated, and what to check before you buy.',
+      'Renting in Germany? Learn what Hausratversicherung covers, which losses need extra cover, how to estimate your belongings and compare policy costs.',
     category: 'Insurance',
     date: '2026-11-04',
-    readingTime: '5 min read',
+    updatedAt: '2026-12-30',
+    readingTime: '6 min read',
     imageUrl: 'https://images.unsplash.com/photo-1759109220887-6768eda42293?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Living room with sofas, a wood stove and warm lighting',
     sections: [
       {
-        heading: 'What it covers',
-        body: 'Household contents insurance (Hausratversicherung) pays for your belongings if they are damaged or lost. That means furniture, clothes, electronics and other things you own. The standard risks are fire, tap water damage (Leitungswasser), burglary, hail and storm damage, which is usually counted from wind force 8. It covers what is inside your home, not the building itself, which is insured by the owner.',
+        heading: 'What is Hausratversicherung and what does it cover?',
+        body: 'Hausratversicherung protects the movable belongings in your home, such as furniture, clothes and electronics, against the risks named in your policy. Standard cover typically includes fire, damage from escaping tap water (for example a burst pipe), burglary, robbery, storm and hail. It is not building insurance: the building itself is generally the owner’s responsibility.',
       },
       {
-        heading: 'What it does not cover',
-        body: 'It does not cover damage you cause to other people. That is the job of personal liability insurance (Haftpflicht), which is the more essential cover for most newcomers. Damage from flooding and heavy rain (Elementarschäden) is generally a separate add-on that you have to choose, so check whether it is included.',
+        heading: 'What household insurance does not cover',
+        body: 'Hausrat is not the same as Haftpflicht (personal liability), which covers eligible claims when you cause damage to someone else. If your laptop is simply lost or stolen without a burglary or other covered event, do not assume Hausrat will pay. Flooding, heavy rain and sewer backflow commonly require additional natural-hazards cover (Elementarschäden); check the exact policy terms.',
       },
       {
-        heading: 'How much cover you need',
-        body: 'The sum insured should reflect what it would cost to replace your belongings at today\'s prices. Insurers commonly use a minimum of about €650 per square metre of living space as a rule of thumb. If your sum insured is lower than the real value, you are underinsured, and after a loss the insurer pays only part of the damage while you bear the rest. Many insurers offer a waiver of this reduction (Unterversicherungsverzicht) if you choose at least their required sum per square metre, for example €650. Ask whether your tariff includes it and what sum it requires.',
+        heading: 'Estimate the replacement value, not just the rent',
+        body: 'Walk through each room and estimate the cost of replacing your belongings with equivalent new items. Insurers often use €650 per square metre as a starting point, not a legal minimum: 60 m² × €650 = €39,000 of insured value, not an annual premium. If belongings are worth considerably more than the insured sum, § 75 VVG allows proportional reductions. Ask whether your tariff waives this reduction (Unterversicherungsverzicht) and what conditions apply.',
       },
       {
-        heading: 'What to check before you buy',
-        body: 'Ask whether bicycles, jewellery, cash, glass breakage and items on a balcony or in a cellar are covered and up to what limit. Check whether damage from a burglary that happens while you are travelling is included, and what the policy requires for locks and doors. Compare the excess, the premium and the cancellation terms.',
+        heading: 'Compare quotes using the same assumptions',
+        body: 'Enter the same postal code, living area, replacement value, excess (Selbstbeteiligung) and desired extras in each quote. The premium depends on those details and the building, so one price does not apply to all Frankfurt flats. Check limits for jewellery, cash, bicycles and belongings away from home, what counts as a locked cellar, and whether simple bicycle theft outside the home requires extra cover. Also read the cancellation and subletting terms.',
       },
       {
-        heading: 'Do you need it?',
-        body: 'It is not a legal requirement. It is worth considering if replacing your furniture, clothes and electronics would be a real financial burden. If you only have a few belongings, start with liability cover. If you move, tell your insurer your new address and check that the sum insured still fits your new home.',
+        heading: 'Is it compulsory for tenants?',
+        body: 'No general legal requirement makes household contents insurance compulsory. Consider the value of the belongings you would have to replace after a covered loss. In a furnished flat or shared apartment, clarify in writing which belongings your landlord’s policy covers, who is insured under your own policy and whether all residents are included. When you move, notify your insurer and confirm when cover at the new address starts.',
+      },
+      {
+        heading: 'If something happens',
+        body: 'Make sure you are safe, limit further damage if possible and notify your insurer promptly; report a burglary to the police. Keep photographs, receipts and an inventory of damaged or missing belongings. Ask the insurer what it needs before disposing of damaged items, unless immediate disposal is needed for safety.',
       },
     ],
     links: [
+      { label: 'Consumer advice on Hausrat insurance (German)', href: 'https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/hausratversicherung-auf-den-wert-der-einrichtung-kommts-an-13889' },
+      { label: 'Insurance Contract Act: underinsurance (§ 75 VVG)', href: 'https://www.gesetze-im-internet.de/vvg_2008/__75.html' },
+      { label: 'Insurance Contract Act: reducing damage (§ 82 VVG)', href: 'https://www.gesetze-im-internet.de/vvg_2008/__82.html' },
+      { label: 'Free Frankfurt First 30 Days checklist', href: '/frankfurt-first-30-days-checklist' },
       { label: 'Haftpflicht insurance explained', href: '/blog/haftpflicht-insurance-germany' },
       { label: 'Legal expenses insurance (Rechtsschutz)', href: '/blog/legal-expenses-insurance-rechtsschutz-germany-expats' },
       { label: 'Moving to Frankfurt checklist', href: '/blog/moving-to-frankfurt-checklist-first-month' },
@@ -241,41 +250,45 @@ export const blogPosts = [
   },
   {
     slug: 'altersvorsorgedepot-2027-private-pension-reform-germany',
-    title: 'Altersvorsorgedepot: Germany\'s new subsidised private pension from 2027',
+    title: 'Altersvorsorgedepot 2027: Germany’s pension reform explained',
     description:
-      'What the planned Altersvorsorgedepot is, how the new state subsidy works, who can use it, how payouts work, and what happens to existing Riester contracts.',
+      'Germany’s enacted 2027 private pension reform: eligibility, government allowances, investment risk, payout rules and what existing Riester savers need to check.',
     category: 'Insurance',
     date: '2026-10-29',
+    updatedAt: '2026-12-30',
     readingTime: '6 min read',
     imageUrl: 'https://images.unsplash.com/photo-1579621970795-87facc2f976d?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Plant growing out of a glass of coins',
     sections: [
       {
-        heading: 'What is changing',
-        body: 'The Federal Ministry of Finance is reforming subsidised private pensions. Providers can offer the new products, including the Altersvorsorgedepot, from 1 January 2027. The ministry\'s FAQ describes the reform as a bill in the parliamentary process, with a first reading in the Bundestag on 26 February 2026, so check the ministry\'s page for the final law before you decide.',
+        heading: 'What is changing from 2027?',
+        body: 'The Altersvorsorgereformgesetz was published on 29 May 2026 (BGBl. 2026 I No. 156). The main changes to subsidised private retirement savings take effect on 1 January 2027, with further statutory changes in 2028. The Altersvorsorgedepot is a certified retirement contract, not an ordinary unrestricted brokerage account. Check actual provider availability and certification; the law does not mean every standard or public product must be available on day one.',
       },
       {
-        heading: 'The products',
-        body: 'The new depot is return-oriented and can be offered without any guarantee. Anyone who wants more security can choose a guarantee product with a guarantee level of 100% or 80%. For the standard product, called the Standarddepot Altersvorsorge, the average yearly reduction of your return caused by costs is capped at 1.0%.',
+        heading: 'Products, guarantees and investment risk',
+        body: 'The new system allows investment-based depots without a minimum capital guarantee, alongside products with guarantees of 80% or 100% of contributions and allowances at the start of payouts. The standard depot is a simplified investment product with default settings. A depot can lose value; the state allowance does not guarantee a positive return. Ask for the provider’s product information, including investment choices, effective costs, risks and fees.',
       },
       {
-        heading: 'How the subsidy works',
-        body: 'The flat basic allowance of €175 used for Riester is abolished and replaced by a subsidy that grows with your own contributions. For each euro you pay in, up to €360 a year, the state adds 50 cents. For the next euros you pay in, up to €1,440 more, it adds 25 cents each. Parents receive a child allowance of 100% on contributions up to €300 per child per year, which gives up to €300 per child.',
+        heading: 'How the new subsidy works',
+        body: 'For eligible directly entitled savers, the annual basic allowance under the new regime is 50% of contributions up to €360 and 25% of contributions above that up to €1,800. The maximum ordinary basic allowance is €540 annually. A minimum own contribution of €120 a year applies, with up to €300 child allowance per eligible child linked to contributions and Kindergeld. Indirectly eligible spouses and young savers have specific rules. For illustration, a qualifying direct saver contributing €360 receives €180 basic allowance before any child or other allowances. This is a statutory allowance illustration, not an investment return or personal recommendation.',
       },
       {
-        heading: 'Who can use it',
-        body: 'Eligibility is wider than Riester. It includes employees and trainees in compulsory employment, people caring for someone with care level 2 or higher, parents during the three-year child-raising period, minijobbers who did not opt out of pension insurance, and the self-employed with trade or professional income who have filed a tax return. Civil servants can take part if they consent to the data transfer. Check the ministry\'s FAQ for the complete list.',
+        heading: 'Who can qualify?',
+        body: 'The new regime expands eligibility beyond the old Riester rules, including qualifying self-employed people with relevant taxable business or professional income who file a tax return, as well as qualifying members of professional pension schemes. Employees paying compulsory statutory pension contributions and other eligible groups remain covered. Eligibility can depend on age, tax residence, marital status and other criteria; check the Deutsche Rentenversicherung guidance for your circumstances.',
       },
       {
-        heading: 'Payout phase',
-        body: 'Payouts start at 65 at the earliest and 70 at the latest, or earlier if you already receive a state pension before 65. At the start you choose between a lifelong annuity and a payout plan that runs at least until age 85.',
+        heading: 'How payouts work',
+        body: 'The new contracts generally start retirement payments between ages 65 and 70, with an exception where a qualifying statutory retirement benefit starts earlier. There are options for lifelong payments or a payout plan running at least to age 85; the latter can run out. Early withdrawals can trigger repayment of past allowances and tax relief. Check the payout, inheritance and relocation terms before deciding.',
       },
       {
         heading: 'If you already have a Riester contract',
-        body: 'You can keep it with the existing subsidy. You can also switch to the new subsidy with your existing contract, or move to a new contract on the new terms. Compare costs, guarantees and how long you plan to stay in Germany before you switch, and ask providers what happens to your contract if you leave the country.',
+        body: 'The law protects existing certified contracts signed before 1 January 2027 under the old subsidy rules unless you change regimes. An election to use the new subsidy is irreversible and applies across existing contracts; taking out a new certified contract from 2027 can also bring all such contracts under the new rules, with related rules for indirectly eligible spouses. Ask the provider for a written comparison of guarantees, costs, exit and transfer consequences, and get independent advice before switching.',
       },
     ],
     links: [
+      { label: 'Official published reform law, BGBl. 2026 I No. 156', href: 'https://recht.bund.de/bgbl/1/2026/156/VO.html' },
+      { label: 'Deutsche Rentenversicherung: pension reform and existing Riester contracts', href: 'https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Moeglichkeiten-der-Altersvorsorge/Altervorsorgereformgesetz' },
+      { label: 'Federal Ministry of Finance: reform FAQ', href: 'https://www.bundesfinanzministerium.de/Content/DE/FAQ/reform-der-privaten-altersvorsorge.html' },
       { label: 'Riester vs Rürup vs private pension', href: '/blog/riester-ruerup-private-pension-germany-expats' },
       { label: 'Is the German state pension enough?', href: '/blog/german-state-pension-enough-private-rente' },
       { label: 'Getting pension contributions back when you leave', href: '/blog/german-pension-refund-leaving-germany' },
@@ -845,26 +858,27 @@ export const blogPosts = [
   },
   {
     slug: 'riester-ruerup-private-pension-germany-expats',
-    title: 'Riester vs Rürup vs private pension: what expats in Germany should know',
+    title: 'Riester vs Rürup vs private pension in Germany for expats',
     description:
-      'A plain-English comparison of Riester, Rürup (Basisrente), company pension and private pension plans in Germany, and who each one actually suits.',
+      'Compare Germany’s pension options, including the 2027 Riester reform, Rürup, workplace pensions and private savings. Know the costs and relocation rules.',
     category: 'Insurance',
     date: '2026-10-01',
+    updatedAt: '2026-12-30',
     readingTime: '6 min read',
     imageUrl: 'https://images.unsplash.com/photo-1768839721719-c5ed97c1fd58?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Coins dropping into a white piggy bank',
     sections: [
       {
-        heading: 'Why Germans save for retirement privately',
-        body: 'The state pension (gesetzliche Rentenversicherung) replaces only part of your last salary, and the gap is expected to widen as the population ages. That is why the government subsidises several private routes: Riester, Rürup (also called Basisrente), the company pension (bAV), and unsubsidised private pension plans. Each has different rules, and the right one depends mostly on your job status and how long you plan to stay in Germany.',
+        heading: 'Compare the main pension routes',
+        body: 'For many people the statutory pension covers only part of retirement expenses. Germany offers tax-supported retirement products such as Riester, the Rürup (Basisrente) and workplace pensions (bAV), as well as unsubsidised private savings. Their tax treatment, eligibility, guarantees, costs and access to money differ. Compare the options against your actual projected retirement income rather than a headline allowance.',
       },
       {
-        heading: 'Riester: subsidies for employees',
-        body: 'Riester is aimed at people who pay into the state pension as employees. Under the current rules you receive a basic allowance of €175 per year, plus €300 per year for each child born from 2008 (a lower amount applies to older children), when you pay in 4% of your previous year\'s pensionable income minus the allowances, capped at €2,100 per year. It is attractive for families and lower earners. It is generally not open to freelancers. The Federal Ministry of Finance has announced a reform of subsidised private pensions with new products from 1 January 2027, replacing the flat allowance with one that grows with your contributions. Existing contracts are not affected by the announcement, but check the current status before signing anything.',
+        heading: 'Riester: existing contracts and the 2027 change',
+        body: 'Under the old Riester rules, eligible direct savers can receive €175 a year plus €300 for each eligible child born from 2008 (or €185 for those born earlier), subject to contribution requirements. The usual minimum for full allowance is 4% of prior pensionable income including allowances, capped at €2,100, with allowances deducted and a minimum own contribution of €60. The reform is enacted, with the new subsidy regime and Altersvorsorgedepot starting from January 2027; existing contracts are generally protected. Switching subsidy regimes is irreversible and can affect all contracts, so check the dedicated reform guide before signing.',
       },
       {
-        heading: 'Rürup (Basisrente): tax deduction for higher earners and freelancers',
-        body: 'Rürup contributions are tax deductible up to a yearly limit, which makes it popular with self-employed people and higher earners who have no access to Riester. The trade-offs: the money is locked until retirement, it cannot be paid out as a lump sum, and inheritance is very limited. If you may leave Germany within a few years, that inflexibility matters.',
+        heading: 'Rürup (Basisrente): tax treatment and access',
+        body: 'Eligible Basisrente contributions may be tax deductible within statutory limits, including other relevant pension contributions. The contract is designed to provide a lifelong retirement income, not freely withdrawable savings; access, transfer and inheritance are restricted. Some contracts offer qualifying survivor benefits. If you expect to move abroad, ask about tax treatment in both countries before committing.',
       },
       {
         heading: 'Company pension (bAV)',
@@ -875,11 +889,14 @@ export const blogPosts = [
         body: 'Fund-based or classic private pension insurance (private Rentenversicherung) is flexible and available to almost everyone, but without subsidies the main benefit is discipline and optional guarantees. Costs and guarantees differ greatly between products, so compare total costs, not just the headline return.',
       },
       {
-        heading: 'How to choose',
-        body: 'Start with three questions: Are you an employee or self-employed? How long will you realistically stay in Germany? How much flexibility do you need? A short intro call with an advisor can map your answers to the right mix. There is no single best product, and the cheapest-looking option is not always the best fit for someone who may relocate.',
+        heading: 'Questions to ask before deciding',
+        body: 'Check your eligibility, projected statutory pension and employer benefits first. Compare each product’s costs, guarantees, contribution flexibility, accessibility and payout terms, including any effects of relocating outside Germany. Ask an independent qualified adviser to explain your options. A tax deduction or allowance is not by itself proof that a product is suitable.',
       },
     ],
     links: [
+      { label: 'Deutsche Rentenversicherung: Riester allowance rules', href: 'https://riester.deutsche-rentenversicherung.de/DE/Lohnt-sich-Riester/Staatliche-Foerderung-fuer-Sie/staatliche-foerderung-fuer-sie.html' },
+      { label: '2027 pension reform and the Altersvorsorgedepot', href: '/blog/altersvorsorgedepot-2027-private-pension-reform-germany' },
+      { label: 'Official law: basis pension tax treatment (§ 10 EStG)', href: 'https://www.gesetze-im-internet.de/estg/__10.html' },
       { label: 'Is the German state pension enough?', href: '/blog/german-state-pension-enough-private-rente' },
       { label: 'Getting pension contributions back when you leave', href: '/blog/german-pension-refund-leaving-germany' },
       { label: 'Ask the community forum', href: '/forum' },
@@ -1348,39 +1365,39 @@ Vielen Dank und freundliche Grüße
   },
   {
     slug: 'anmeldung-frankfurt-checklist',
-    title: 'Anmeldung in Frankfurt: checklist of documents and steps to register your address',
+    title: 'Anmeldung Frankfurt: address registration checklist',
     description:
-      'Step-by-step Anmeldung checklist for Frankfurt: the two-week deadline, the landlord confirmation, the registration form, documents for families, booking a Bürgeramt appointment and what you get at the end.',
+      'New to Frankfurt? Check the two-week deadline, required original documents, landlord confirmation, online options and free Bürgeramt registration.',
     category: 'Bureaucracy',
     date: '2026-04-15',
-    updatedAt: '2026-12-24',
+    updatedAt: '2026-12-30',
     readingTime: '7 min read',
     imageUrl: 'https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Frankfurt skyline at dusk',
     sections: [
       {
-        heading: 'Who has to register and by when',
-        body: 'If you move into a flat in Germany, you must register your address (Anmeldung) at the registration office within two weeks of moving in. This applies to Germans and foreigners alike. Registering late can lead to a fine, but more importantly many other steps, such as your tax ID, bank account and residence permit, depend on it, so do it as soon as you can.',
+        heading: 'Do I need Anmeldung, and when?',
+        body: 'If you move into a home in Germany and are required to register, the usual deadline is two weeks after moving in (§ 17 BMG). There are limited exceptions for temporary stays (§ 27 BMG), so ask the Citizens’ Office if your accommodation is unclear. Registration helps with tax and other administrative steps; it does not by itself give you a residence permit or work authorisation.',
       },
       {
-        heading: 'Step 1: get the landlord confirmation',
-        body: 'Ask your landlord or housing provider for the landlord confirmation (Wohnungsgeberbestätigung). It confirms who moved in, the address and the move-in date, and the landlord is legally required to give it to you. If you sublet, the main tenant can issue it with the landlord\'s details. Without this document the Bürgeramt cannot register you.',
+        heading: 'Step 1: ask for your Wohnungsgeberbestätigung',
+        body: 'Get the housing provider’s confirmation of your actual move-in date, address and the people moving in. A valid sublet can be confirmed by the main tenant if they are the housing provider; the owner must also be named if different from the issuer. A rental contract alone is not enough. If the confirmation is late or refused, notify the Bürgeramt promptly rather than waiting beyond the deadline.',
       },
       {
-        heading: 'Step 2: fill in the registration form',
-        body: 'Download the registration form (Anmeldung bei der Meldebehörde) from the City of Frankfurt website and fill it in before your appointment. Enter names exactly as in your passport, your new address and the date you moved in. The form also asks about your religion: if you register as Catholic or Protestant, church tax will be deducted from your salary.',
+        heading: 'Step 2: prepare the registration form',
+        body: 'Use the city’s official registration form. Enter names as on your passport, the move-in date and address. If you have previously lived in Germany and are moving from abroad, give the city your last registered German address as well as the country you moved from. Give accurate information about religious affiliation; the form is not a way to opt out of an existing church-tax obligation.',
       },
       {
-        heading: 'Step 3: gather the documents',
-        body: 'Bring your passport or national ID card, plus your visa or residence permit if you have one, the landlord confirmation and the completed form. For a spouse, bring your marriage certificate; for children, their birth certificates. Documents in languages other than German or English may need a certified translation. Bring printouts, not just files on your phone.',
+        heading: 'Step 3: bring original documents',
+        body: 'Bring original ID or passport for each person being registered, the original housing provider confirmation, the completed form where required and your electronic residence title if available. Depending on your household, the office may request marriage or birth certificates, including a birth certificate for a child who has no ID yet. Frankfurt generally requires translations of foreign documents by a translator authorised for German courts and authorities. Check the official document list for your situation; phone photos alone are not a substitute for originals.',
       },
       {
-        heading: 'Step 4: book the appointment',
-        body: 'Book an appointment at a Frankfurt Bürgeramt through the city\'s online appointment service, or go without one on a Monday or Wednesday, when the main offices take walk-ins. Expect a long wait on those days. You can register at any Bürgeramt in Frankfurt, not only the one in your district. New slots often appear at short notice, so check several times a day. If you cannot get an appointment within two weeks, keep proof of your attempts.',
+        heading: 'Step 4: choose an appointment or walk-in',
+        body: 'Use Frankfurt’s official appointment service. The main Citizens’ Offices normally accept walk-ins on Mondays and Wednesdays, but smaller branches need an appointment. Any Frankfurt location can handle your Anmeldung. Check current hours, including public-holiday changes. If you cannot get a slot within two weeks, keep evidence of your attempts and contact the office about how to register in time.',
       },
       {
-        heading: 'Registering online or through someone else',
-        body: 'The city also offers online registration for a main or only residence, but only if you meet its identity requirements. Check those on the city website first. If you cannot go in person, ask the Bürgeramt whether a representative with your written authority can register you.',
+        heading: 'Can I register online or use a representative?',
+        body: 'Use the official online residence registration service to check if you qualify for the digital process. It covers certain main or sole residence moves and has identity requirements; not every person arriving from abroad can use it. The city also provides for representation with a written authorisation and the required original documents. Check the exact requirements before sending someone on your behalf.',
       },
       {
         heading: 'Step 5: check the address details',
@@ -1391,11 +1408,16 @@ Vielen Dank und freundliche Grüße
         body: 'The appointment usually takes only a few minutes. The clerk checks your documents, enters your details and prints your registration certificate (Meldebescheinigung). Anmeldung is free. Check the certificate for spelling mistakes before you leave.',
       },
       {
-        heading: 'After the appointment',
-        body: 'Keep the registration certificate safe and make copies. Your tax ID will arrive by post within a few weeks, and you can now open a bank account, give your details to your employer and book your residence permit appointment if you need one.',
+        heading: 'After registration: check the next steps',
+        body: 'Keep the official registration confirmation (Meldebestätigung) and make a secure copy. If this is your first registration in Germany, a tax identification number is normally assigned and sent by post; if you already have one, it remains the same. You can show the confirmation when an organisation needs evidence of your address. Bank account requirements vary. If you need a residence permit, follow the immigration office’s official application process before your current title expires; an appointment booking alone is not an application.',
       },
     ],
     links: [
+      { label: 'Official Frankfurt registration service and forms (German)', href: 'https://frankfurt.de/leistungen/Umzug-8958631/Abmeldungen-Ummeldungen-Anmeldungen-8958634/Anmeldung-einer-Wohnung' },
+      { label: 'Federal Registration Act: two-week deadline (§ 17 BMG)', href: 'https://www.gesetze-im-internet.de/bmg/__17.html' },
+      { label: 'Federal Registration Act: temporary-stay exceptions (§ 27 BMG)', href: 'https://www.gesetze-im-internet.de/bmg/__27.html' },
+      { label: 'Online residence registration: check eligibility', href: 'https://wohnsitzanmeldung.gov.de/' },
+      { label: 'Bank account options in Germany', href: '/blog/open-german-bank-account-frankfurt-expats' },
       { label: 'Landlord confirmation explained', href: '/blog/wohnungsgeberbestaetigung-explained' },
       { label: 'Booking a Bürgeramt appointment', href: '/blog/buergeramt-appointment-frankfurt' },
       { label: 'What happens after Anmeldung', href: '/blog/after-anmeldung-what-happens' },
@@ -1517,42 +1539,49 @@ Vielen Dank und freundliche Grüße
   /* ── CLUSTER 1: Anmeldung & Registration ──────────────────────────────── */
   {
     slug: 'wohnungsgeberbestaetigung-explained',
-    title: 'Wohnungsgeberbestätigung explained: what it is and how to get it',
+    title: 'Wohnungsgeberbestätigung: Frankfurt landlord form for Anmeldung',
     description:
-      'The landlord confirmation form required for Anmeldung in Frankfurt — what it contains, who fills it in, and what happens if your landlord refuses.',
+      'Download the official Frankfurt landlord confirmation form. Find out who can sign, which details are required and what to do if the document is delayed.',
     category: 'Bureaucracy',
     date: '2026-04-10',
-    updatedAt: '2026-12-24',
-    readingTime: '4 min read',
+    updatedAt: '2026-12-30',
+    readingTime: '5 min read',
     imageUrl: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1400&q=80',
     imageAlt: 'Apartment building front door',
     sections: [
       {
-        heading: 'What the Wohnungsgeberbestätigung is',
-        body: 'It is a standardised landlord confirmation form (§ 19 BMG) that confirms you have moved into a property. A rental agreement alone is not enough: the Bürgeramt asks for this form to register your address. Your landlord — or housing provider in the case of serviced apartments or company housing — is legally required to provide it within two weeks of your move-in.',
+        heading: 'What is the Wohnungsgeberbestätigung?',
+        body: 'This is the housing provider’s confirmation that you actually moved into a home. When you are required to register, § 19 BMG requires the housing provider (Wohnungsgeber) or authorised representative to confirm your move within the two-week registration period. Frankfurt requires evidence of the move; your signed rental contract alone is not sufficient. The city provides a form below.',
       },
       {
-        heading: 'What the form contains',
-        body: 'The form includes the landlord\'s name and address, your full name, the property address, your move-in date, and a signature. It is a single page — not a complex document. Many landlords have their own template, or you can download the official Frankfurt version from the city website.',
+        heading: 'Download the form and check these details',
+        body: 'Use the City of Frankfurt PDF linked below. The required details are the name and address of the housing provider, the owner’s name if different, the property address, the actual move-in date and names of everyone required to register. The housing provider or authorised person signs the written confirmation; an owner moving into their own home can declare this themselves. The law also provides for electronic confirmations where supported by the authority.',
       },
       {
         heading: 'If you sublet',
         body: 'In a genuine sublet, the main tenant can be your housing provider (Wohnungsgeber) and sign the form. If the person signing does not own the flat, the form also has to name the owner. Agree on who will sign before you move in.',
       },
       {
-        heading: 'When to ask and what to check',
-        body: 'The form confirms a move that has already happened, so it is signed after you move in, not when you sign the lease. Check that every person moving in is named, and that the address, move-in date and issuer are right. Take the original to your Anmeldung.',
+        heading: 'Before and after moving in',
+        body: 'Ask before signing a lease whether the provider will issue the confirmation after you move in. On move-in, request the signed document. Check every person’s name as on their ID, the full address, the date and the issuer. At an in-person appointment, bring the original. Never pay for a fictitious registration address: offering one without an actual or intended move is prohibited.',
       },
       {
-        heading: 'If your landlord refuses or delays',
-        body: 'Legally, refusal is not permitted. If your landlord refuses or you do not get the form in time, tell the Bürgeramt straight away. In practice, most delays are resolved by politely explaining the legal requirement and sending the landlord the form template pre-filled with the relevant details.',
+        heading: 'If the form is late or refused',
+        body: 'If the form has been refused or does not arrive in time, § 19(2) BMG requires you to notify the registration office promptly. Keep copies of your written requests and ask the Bürgeramt which steps to take. Do not invent a signature or substitute a rental agreement; the office can explain the procedure.',
       },
       {
         heading: 'Temporary or serviced housing',
         body: 'Short stays and commercial accommodation such as hotels can follow different registration rules, so do not assume the provider will issue the form. Before you book, ask in writing whether you will get a Wohnungsgeberbestätigung for that exact address after you move in.',
       },
+      {
+        heading: 'A short German request to your housing provider',
+        body: 'You can write: Könnten Sie mir bitte nach dem Einzug die Wohnungsgeberbestätigung für die Anmeldung ausstellen? (Could you please issue the housing provider confirmation after I move in?) Include your actual move-in date and the names of the people moving in when requesting the form. Do not send sensitive identity documents to an unverified recipient.',
+      },
     ],
     links: [
+      { label: 'Official City of Frankfurt Wohnungsgeberbestätigung (PDF)', href: 'https://frankfurt.de/-/media/frankfurtde/service-und-rathaus/verwaltung/aemter-und-institutionen/buergeramt-statistik-wahlen/buergeraemter/pdf/meldewesen/wohnungsgeberbestaetigung.pdf' },
+      { label: 'City of Frankfurt: housing provider confirmation', href: 'https://frankfurt.de/leistungen/Wohnen-und-Verbrauchen-8958652/Sonstiges-8958667/Wohnungsgeberbestaetigung' },
+      { label: 'Federal Registration Act: provider confirmation (§ 19 BMG)', href: 'https://www.gesetze-im-internet.de/bmg/__19.html' },
       { label: 'Anmeldung checklist', href: '/blog/anmeldung-frankfurt-checklist' },
       { label: 'Registering from temporary housing', href: '/blog/anmeldung-temporary-housing-frankfurt' },
       { label: 'Bürgeramt appointments in Frankfurt', href: '/blog/buergeramt-appointment-frankfurt' },
@@ -1561,9 +1590,9 @@ Vielen Dank und freundliche Grüße
   },
   {
     slug: 'buergeramt-appointment-frankfurt',
-    title: 'How to get a Bürgeramt appointment in Frankfurt (and what to do if none are free)',
+    title: 'Bürgeramt Frankfurt appointments: booking and walk-in days',
     description:
-      'How to book a Frankfurt Bürgeramt appointment online for Anmeldung and other services, tips for finding free slots, what to bring, and what to do if you cannot register within the two-week deadline.',
+      'Book a Frankfurt Bürgeramt appointment on the official city portal. Find out when slots open, when walk-ins are available and what to bring for Anmeldung.',
     category: 'Bureaucracy',
     date: '2026-04-08',
     updatedAt: '2026-12-30',
@@ -1576,28 +1605,28 @@ Vielen Dank und freundliche Grüße
         body: 'The Bürgeramt is the city\'s citizens\' office. Newcomers mostly go there to register their address (Anmeldung), but it also handles re-registration after a move, deregistration when you leave, ID documents for German citizens, certificates of good conduct and registration certificates. Frankfurt has several Bürgerämter across the city.',
       },
       {
-        heading: 'Book online through the city portal',
-        body: 'Appointments are booked through the City of Frankfurt\'s online appointment service on frankfurt.de. Choose the service you need (for example registration of residence), the number of people, and then a location and time. Book one appointment slot per person unless the system lets you add family members to one booking. You receive a confirmation by email; keep it and cancel if you cannot go, so the slot can be used by someone else.',
+        heading: 'Book through the official appointment service',
+        body: 'Open Frankfurt’s official appointment service linked below, choose the correct service (such as Anmeldung), indicate how many people need it and select a location and time. All services needed for each attending person must be booked in advance, according to the city. Keep the confirmation email and use its cancellation link if you cannot attend. You can also check whether your service is available online.',
       },
       {
         heading: 'Going without an appointment',
         body: 'The main Bürgerämter take walk-ins on Mondays and Wednesdays. On Tuesdays, Thursdays and Fridays you need an appointment, and the small branch offices in Fechenheim, Kalbach, Harheim and Nieder-Erlenbach only see people with one. Walk-in days are busiest just after opening, waits can be very long, and the office may stop giving out tickets early. Check the opening hours on frankfurt.de on the day, especially around public holidays.',
       },
       {
-        heading: 'Tips for finding a free slot',
-        body: 'You can use any Bürgeramt in Frankfurt, not only the one in your district, so search all locations. The city releases additional same-day slots at 6:00 for urgent matters; check the current booking window on the appointment service and try again when slots become available. You can also book by phone on 115, but the hotline sees the same slots. Being flexible about the location usually gets you an appointment much sooner than waiting for your nearest office.',
+        heading: 'When do new appointments become available?',
+        body: 'The city’s German-language appointment page says regular appointments open at 6:00 on working days for the corresponding day two weeks later. Extra appointments for urgent matters on the same day are released at 6:00, and the city also lists an additional Monday release around 8:00; check the current city page for the precise booking window. If none are available, submit your preferred appointment through the city booking system for an automatic email suggestion, or check another location. These are normal release times, not a guarantee of an appointment.',
       },
       {
-        heading: 'What to bring for Anmeldung',
-        body: 'Bring your passport or national ID card (and visa or residence permit if you have one), the completed registration form, and the landlord confirmation (Wohnungsgeberbestätigung). For family members, bring their passports and marriage or birth certificates. Bring printed documents; do not rely on files on your phone. If your German is limited, bring someone who can interpret, as the city recommends.',
+        heading: 'Bring the originals for registration',
+        body: 'For in-person Anmeldung, bring your original passport or national ID, original housing provider confirmation (Wohnungsgeberbestätigung), your electronic residence title if available and any other required forms or family documents. Check Frankfurt’s official document list for your household. Foreign certificates generally need an authorised translation. If you need help with German, the city recommends bringing someone who can interpret.',
       },
       {
-        heading: 'If you cannot register within two weeks',
-        body: 'You are required to register within two weeks of moving in. If no appointment is available in time, go on a walk-in day, or book the earliest slot you can find and keep a screenshot or email showing when you booked. In practice, offices know about appointment shortages, and showing that you tried to register on time is the best protection against a fine.',
+        heading: 'If the two-week deadline is approaching',
+        body: 'The usual deadline is two weeks from moving into a home where registration is required. If no appointment is available, check the main Citizens’ Offices for walk-in days or ask the office for the correct next step. Save your appointment confirmation or screenshots of attempts. An appointment booking does not itself register your address, and evidence of attempts does not automatically remove the legal deadline.',
       },
       {
-        heading: 'If you need the registration urgently',
-        body: 'Some steps, such as starting a job or a residence permit appointment, depend on your registration certificate. Tell your employer or the immigration office about your appointment date: ask whether they can accept the appointment confirmation temporarily; do not assume it replaces registration. Check the city website for any current special arrangements, such as extra appointment days.',
+        heading: 'If you urgently need a proof of address',
+        body: 'Ask the person or organisation requesting the registration confirmation whether they will accept alternative evidence temporarily. An appointment confirmation is not registration. Do not rely on an address-registration appointment to preserve your right to stay or work; if you need to apply for a residence title, use the immigration office’s official channel before your existing title expires.',
       },
       {
         heading: 'At the counter',
@@ -1605,6 +1634,8 @@ Vielen Dank und freundliche Grüße
       },
     ],
     links: [
+      { label: 'Official Frankfurt appointment service and booking link (German)', href: 'https://frankfurt.de/service-und-rathaus/verwaltung/aemter-und-institutionen/buergeramt-statistik-und-wahlen/buergeraemter/terminservice' },
+      { label: 'City of Frankfurt: registration documents', href: 'https://frankfurt.de/english/service-and-city-hall/service-and-administration/municipal-offices/citizens-office-statistics-and-elections/our-services/registration-of-residence' },
       { label: 'City of Frankfurt: Citizens\' Offices and opening hours', href: 'https://frankfurt.de/english/service-and-city-hall/service-and-administration/municipal-offices/citizens-office-statistics-and-elections/citizens-offices' },
       { label: 'Anmeldung checklist', href: '/blog/anmeldung-frankfurt-checklist' },
       { label: 'Landlord confirmation explained', href: '/blog/wohnungsgeberbestaetigung-explained' },

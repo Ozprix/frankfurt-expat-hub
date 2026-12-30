@@ -54,9 +54,10 @@ const corePages = [
     priority: '0.8',
   },
   {
-    path: '/partners',
-    title: 'Recommended Frankfurt Expat Partner Offers',
-    description: 'Clearly labelled referral partner offers for banking and investing services that may help Frankfurt expats during setup.',
+    path: '/germany-rental-application-kit/',
+    title: 'German Rental Application Message and Cost Comparison',
+    description: 'Free German viewing message, editable monthly cost comparison and sample PDF for apartment seekers.',
+    lastmod: '2026-12-30',
     changefreq: 'monthly',
     priority: '0.7',
   },
@@ -152,7 +153,7 @@ function escapeXml(value) {
 }
 
 function normalizePath(urlPath) {
-  return urlPath === '/' ? '/' : `/${urlPath.replace(/^\/+|\/+$/g, '')}`;
+  return urlPath === '/' || urlPath === '/germany-rental-application-kit/' ? urlPath : `/${urlPath.replace(/^\/+|\/+$/g, '')}`;
 }
 
 function toAbsoluteUrl(urlPath) {
@@ -193,7 +194,7 @@ function writeLlmsTxt(pages) {
   const priorityGroups = [
     {
       heading: 'Core Pages',
-      pages: pages.filter((page) => ['/', '/frankfurt-first-30-days-checklist', '/directory', '/jobs', '/tools', '/partners', '/blog', '/forum', '/apartments'].includes(page.path)),
+      pages: pages.filter((page) => ['/', '/frankfurt-first-30-days-checklist', '/directory', '/jobs', '/tools', '/germany-rental-application-kit/', '/blog', '/forum', '/apartments'].includes(page.path)),
     },
     {
       heading: 'Directory Categories',
@@ -216,7 +217,7 @@ function writeLlmsTxt(pages) {
   const content = [
     '# Frankfurt Expat Services',
     '',
-    'Frankfurt Expat Services helps international residents settle in Frankfurt with practical guides, free account tools, a curated provider directory, official job links, public discussions, and clearly labelled partner offers.',
+    'Frankfurt Expat Services helps international residents settle in Frankfurt with practical guides, free account tools, a curated provider directory, official job links, and public discussions. Commercial offers are clearly labelled when available.',
     '',
     ...priorityGroups.flatMap((group) => [
       `## ${group.heading}`,

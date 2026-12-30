@@ -32,7 +32,7 @@ For a fresh Supabase project, run `src/database/schema.sql` first, then the laun
 2. `src/database/account_retention_state.sql`
 3. `src/database/forum_moderation.sql`
 4. `src/database/reminder_email_jobs.sql`
-5. `src/database/conversion_events.sql`
+5. `src/database/conversion_daily_counts.sql`
 6. `src/database/checklist_delivery_requests.sql`
 7. `src/database/contact_messages_schema.sql`
 8. `src/database/blog_automation.sql`
@@ -44,7 +44,7 @@ select to_regclass('public.notification_preferences') as notification_preference
 select to_regclass('public.user_checklist_state') as user_checklist_state;
 select to_regclass('public.user_document_checklist') as user_document_checklist;
 select to_regclass('public.reminder_email_events') as reminder_email_events;
-select to_regclass('public.conversion_events') as conversion_events;
+select to_regclass('public.conversion_daily_counts') as conversion_daily_counts;
 select to_regclass('public.checklist_delivery_requests') as checklist_delivery_requests;
 select to_regclass('public.contact_messages') as contact_messages;
 select to_regclass('public.blog_topic_queue') as blog_topic_queue;
@@ -57,7 +57,7 @@ where schemaname = 'public'
     'user_checklist_state',
     'user_document_checklist',
     'reminder_email_events',
-    'conversion_events',
+    'conversion_daily_counts',
     'checklist_delivery_requests',
     'contact_messages',
     'blog_topic_queue',

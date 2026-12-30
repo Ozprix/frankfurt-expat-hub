@@ -6,7 +6,6 @@ import Layout from '@/components/layout/Layout';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import ProtectedAdminRoute from '@/components/layout/ProtectedAdminRoute';
 import ScrollToTop from '@/components/ScrollToTop';
-import AnswerAttributionTracker from '@/components/AnswerAttributionTracker';
 import DatabaseErrorBoundary from '@/components/DatabaseErrorBoundary';
 import GoogleAnalytics from '@/components/GoogleAnalytics';
 import NotFoundPage from '@/pages/NotFoundPage';
@@ -102,7 +101,6 @@ function App() {
       <AuthProvider>
         <Router>
           <GoogleAnalytics />
-          <AnswerAttributionTracker />
           <ScrollToTop />
           <Suspense fallback={<PageFallback />}>
             <Routes>

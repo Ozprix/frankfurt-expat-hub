@@ -1,4 +1,4 @@
-import { copyFile, readFile, writeFile } from 'node:fs/promises';
+import { copyFile, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { createClient } from 'contentful';
 import { loadEnv } from 'vite';
@@ -35,7 +35,7 @@ for (const route of appRoutes) {
 }
 for (const [, url] of sitemap.matchAll(/<loc>https:\/\/frankfurtexpatservices\.com([^<]*)<\/loc>/g)) {
   const route = url.replace(/\/$/, '');
-  if (route) routes.add(route);
+  if (route && route !== '/germany-rental-application-kit') routes.add(route);
 }
 const isSlug = (slug) => typeof slug === 'string' && /^[a-z0-9][a-z0-9_-]*$/i.test(slug);
 for (const { slug } of blogPosts) {
@@ -49,6 +49,18 @@ for (const provider of providers) {
 }
 
 const env = loadEnv('production', root, 'VITE_CONTENTFUL_');
+// The rental kit is a standalone HTML route. Copy the identical shared runtime and policy
+// rather than tracking it through the SPA or duplicating the allowlist.
+await mkdir(file('dist/measurement'), {recursive:true});
+await Promise.all([
+  copyFile(file('src/utils/frankfurtCampaign.js'), file('dist/measurement/frankfurtCampaign.js')),
+  copyFile(file('src/utils/measurementRuntime.js'), file('dist/measurement/measurementRuntime.js')),
+  copyFile(file('supabase/functions/track-conversion-event/policy.js'), file('dist/measurement/conversion-policy.js')),
+]);
+const measurementEnv = loadEnv('production', root, ['VITE_GA_MEASUREMENT_ID', 'VITE_SUPABASE_URL']);
+const measurementId = measurementEnv.VITE_GA_MEASUREMENT_ID || 'G-1V4VT4RGBT';
+const conversionEndpoint = (measurementEnv.VITE_SUPABASE_URL || 'https://gvxnqqyaegfamcnjloqp.supabase.co').replace(/\/$/, '') + '/functions/v1/track-conversion-event';
+await writeFile(file('dist/measurement/config.js'), 'export const measurementId = ' + JSON.stringify(measurementId) + ';\nexport const conversionEndpoint = ' + JSON.stringify(conversionEndpoint) + ';\n');
 const { VITE_CONTENTFUL_SPACE_ID: space, VITE_CONTENTFUL_ACCESS_TOKEN: accessToken } = env;
 if (space || accessToken) {
   if (!space || !accessToken) throw new Error('Contentful is only partially configured; refusing to build incomplete blog routes.');
