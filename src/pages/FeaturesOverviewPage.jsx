@@ -6,14 +6,15 @@ const resources = [
   { title: 'First 30 Days checklist', to: '/frankfurt-first-30-days-checklist', text: 'Read or download the steps for housing, Anmeldung, tax ID, health insurance and banking. An account is only needed to save progress.' },
   { title: 'Frankfurt housing guide', to: '/apartments', text: 'Find links to rental portals and review what to check at a viewing before you pay a deposit.' },
   { title: 'English-speaking provider directory', to: '/directory', text: 'Browse local services and check each provider’s credentials, scope, fees and availability directly.' },
-  { title: 'Account-only planning tools', to: '/tools', text: 'Sign in to use the tools. The salary calculator is an illustration based on 2025 assumptions, not a current payroll quote.' },
+  { title: 'Free 2026 salary calculator', to: '/tools/german-tax-calculator-frankfurt', text: 'Estimate take-home pay for regular 2026 employment without an account. This is a budgeting estimate, not a payslip or 2027 forecast.' },
+  { title: 'Other free planning tools', to: '/tools', text: 'A free account unlocks currency conversion, QR codes, password generation and saved checklist progress.' },
 ];
 
 export default function FeaturesOverviewPage() {
   return (
     <>
       <SEOHead title="Frankfurt Relocation Resources | Frankfurt Expat Services"
-        description="Find the public first-month checklist, rental guidance, provider directory and free account tools for Frankfurt." canonical="/features" />
+        description="Find the public first-month checklist, rental guidance, provider directory and free salary calculator for Frankfurt." canonical="/features" />
       <div className="bg-[#f3f4ef] px-4 py-14 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-5xl">
           <h1 className="text-4xl font-black text-[#122e2b]">Frankfurt relocation resources</h1>

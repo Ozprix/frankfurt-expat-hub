@@ -1,13 +1,13 @@
 # Frankfurt Expat Services
 
-Frankfurt Expat Services helps international residents settle in Frankfurt with practical guides, free account tools, a curated provider directory, official job links, and public discussions. Commercial offers are clearly labelled when available.
+Frankfurt Expat Services helps international residents settle in Frankfurt with practical guides, free public and account tools, a curated provider directory, official job links, and public discussions. Commercial offers are clearly labelled when available.
 
 ## Core Pages
 - [Frankfurt Expat Services](https://frankfurtexpatservices.com/): A practical English-language starting point for Frankfurt housing, Anmeldung, and your first month.
 - [Frankfurt First 30 Days Checklist](https://frankfurtexpatservices.com/frankfurt-first-30-days-checklist): Read or download a free first-month checklist for Frankfurt housing, Anmeldung, tax ID, healthcare, and banking.
 - [Frankfurt Expat Service Directory](https://frankfurtexpatservices.com/directory): Curated English-speaking tax, housing, banking, immigration, insurance, and healthcare providers for Frankfurt newcomers.
 - [Finding Work in Frankfurt: Job Search Resources](https://frankfurtexpatservices.com/jobs): Official job search links for Frankfurt and Rhine-Main, with practical questions about language and location.
-- [Free Frankfurt Expat Tools](https://frankfurtexpatservices.com/tools): Free account tools for Frankfurt newcomers: tax calculator, currency converter, QR code generator, password generator, and checklist access.
+- [Free Frankfurt Expat Tools](https://frankfurtexpatservices.com/tools): Free 2026 salary calculator and first-month checklist without an account; other tools and saved progress with a free account.
 - [German Rental Application Message and Cost Comparison](https://frankfurtexpatservices.com/germany-rental-application-kit/): Free German viewing message, editable monthly cost comparison and sample PDF for apartment seekers.
 - [Frankfurt Housing Search Guide](https://frankfurtexpatservices.com/apartments): A housing search hub with original portal links, neighborhood notes, and scam checks without copying third-party listings.
 - [Frankfurt Expat Forum](https://frankfurtexpatservices.com/forum): Public Frankfurt expat discussions with signup required to post or reply.
@@ -22,7 +22,7 @@ Frankfurt Expat Services helps international residents settle in Frankfurt with 
 - [English-Speaking Doctors & Healthcare in Frankfurt](https://frankfurtexpatservices.com/directory/english-speaking-doctors-frankfurt): Find English-speaking GPs, dentists, therapists, and specialists in Frankfurt. Healthcare providers experienced with international patients, expat insurance, and multilingual consultations.
 
 ## Tool Landing Pages
-- [2026 German Salary Calculator for Frankfurt Expats](https://frankfurtexpatservices.com/tools/german-tax-calculator-frankfurt): Estimate German take-home pay in 2026 for a regular employee with statutory health insurance. Includes wage tax, solidarity surcharge and social contributions.
+- [2026 German Salary Calculator for Frankfurt Expats](https://frankfurtexpatservices.com/tools/german-tax-calculator-frankfurt): Free German gross-to-net salary calculator for 2026. Estimate wage tax and employee social contributions in your browser. No account needed.
 - [Currency Converter for Frankfurt Expats](https://frankfurtexpatservices.com/tools/currency-converter-frankfurt): Free currency converter for Frankfurt expats using live ECB reference rates. Convert GBP, USD, CHF, and other currencies to EUR for salary comparisons, rent budgeting, and cost planning.
 - [Free QR Code Generator](https://frankfurtexpatservices.com/tools/qr-code-generator): Free browser-based QR code generator for signed-in users. Create QR codes for URLs, contact cards, and text with no watermarks. Useful for Frankfurt expats sharing contact details and links.
 - [Secure Password Generator](https://frankfurtexpatservices.com/tools/password-generator): Free secure password generator. Create strong random passwords for German government portals, banking, and insurance accounts. Runs entirely in your browser — no data sent to servers.

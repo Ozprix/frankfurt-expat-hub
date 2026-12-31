@@ -1,7 +1,7 @@
 /**
  * ToolLandingPage.jsx
  * Public SEO landing page for each tool.
- * Explains the tool, answers FAQs, then CTAs to /tools (or signup gate).
+ * Offers the guest salary calculator directly; other tools retain their account gate.
  * Route: /tools/:toolSlug
  */
 
@@ -12,6 +12,7 @@ import SEOHead from '@/components/SEOHead';
 import { schemaFAQ, schemaBreadcrumb, schemaSoftwareApp } from '@/utils/structuredData';
 import { getToolPageBySlug } from '@/data/toolLandingPages';
 import { useAuth } from '@/context/AuthContext';
+import SalaryCalculator2026 from '@/components/SalaryCalculator2026';
 
 /* ── FAQ accordion ───────────────────────────────────────────────────────── */
 const FAQItem = ({ question, answer, isOpen, onToggle }) => (
@@ -38,6 +39,7 @@ const ToolLandingPage = () => {
   const { isAuthenticated } = useAuth();
 
   if (!tool) return <Navigate to="/tools" replace />;
+  const isPublicSalary = tool.toolId === 'tax';
 
   const breadcrumbs = [
     { name: 'Home', path: '/' },
@@ -61,12 +63,18 @@ const ToolLandingPage = () => {
           </script>
         )}
         <script type="application/ld+json">
-          {JSON.stringify(schemaSoftwareApp())}
+          {JSON.stringify(isPublicSalary ? {
+            ...schemaSoftwareApp(),
+            name: tool.heading,
+            url: 'https://frankfurtexpatservices.com/tools/' + tool.slug,
+            description: tool.metaDescription,
+            applicationCategory: 'FinanceApplication',
+          } : schemaSoftwareApp())}
         </script>
       </SEOHead>
 
       {/* ── Hero ───────────────────────────────────────────────────────── */}
-      <div className="bg-[#f3f4ef] px-4 pb-14 pt-10 sm:px-6 lg:px-8">
+      <div className={isPublicSalary ? "bg-[#f3f4ef] px-4 pb-6 pt-6 sm:px-6 lg:px-8" : "bg-[#f3f4ef] px-4 pb-14 pt-10 sm:px-6 lg:px-8"}>
         <div className="mx-auto max-w-4xl">
           <Link
             to="/tools"
@@ -76,11 +84,11 @@ const ToolLandingPage = () => {
             All free tools
           </Link>
 
-          <div className="mt-6 flex items-start gap-4">
-            <span className="text-4xl" aria-hidden="true">{tool.icon}</span>
+          <div className={isPublicSalary ? "mt-4 flex items-start gap-3 sm:mt-6 sm:gap-4" : "mt-6 flex items-start gap-4"}>
+            <span className={isPublicSalary ? "hidden text-4xl sm:inline" : "text-4xl"} aria-hidden="true">{tool.icon}</span>
             <div>
-              <p className="text-xs font-black uppercase tracking-[0.18em] text-[#0f766e]">Free Tool</p>
-              <h1 className="mt-2 text-4xl font-black leading-tight text-[#0f172a] sm:text-5xl">
+              <p className="text-xs font-black uppercase tracking-[0.18em] text-[#0f766e]">{isPublicSalary ? 'Free · No account needed' : 'Free Tool'}</p>
+              <h1 className={isPublicSalary ? "mt-2 text-3xl font-black leading-tight text-[#0f172a] sm:text-5xl" : "mt-2 text-4xl font-black leading-tight text-[#0f172a] sm:text-5xl"}>
                 {tool.heading}
               </h1>
               <p className="mt-3 max-w-2xl text-base leading-relaxed text-[#475569]">
@@ -89,15 +97,27 @@ const ToolLandingPage = () => {
             </div>
           </div>
 
-          {/* Primary CTA — jump straight to the tool */}
-	          <Link
-	            to={isAuthenticated ? `/tools#${tool.toolId}` : '/signup'}
-	            className="mt-8 inline-flex items-center gap-2 rounded-lg bg-[#0f766e] px-6 py-3 text-sm font-bold text-white shadow hover:bg-[#115e59]"
-	          >
-	            {isAuthenticated ? 'Use the tool now' : 'Create free account to use tool'} <ArrowRight className="h-4 w-4" />
-	          </Link>
+          {/* The public calculator stays on this canonical page. */}
+          {isPublicSalary ? (
+            <a href="#tax" className="mt-5 inline-flex min-h-11 items-center gap-2 rounded-lg bg-[#0f766e] px-5 py-3 text-sm font-bold text-white hover:bg-[#115e59]">
+              Calculate your 2026 take-home pay <ArrowRight className="h-4 w-4" />
+            </a>
+          ) : (
+            <Link
+              to={isAuthenticated ? `/tools#${tool.toolId}` : '/signup'}
+              className="mt-8 inline-flex items-center gap-2 rounded-lg bg-[#0f766e] px-6 py-3 text-sm font-bold text-white shadow hover:bg-[#115e59]"
+            >
+              {isAuthenticated ? 'Use the tool now' : 'Create free account to use tool'} <ArrowRight className="h-4 w-4" />
+            </Link>
+          )}
         </div>
       </div>
+
+      {isPublicSalary && (
+        <div className="mx-auto max-w-4xl px-4 pt-5 sm:px-6 lg:px-8">
+          <SalaryCalculator2026 />
+        </div>
+      )}
 
       <div className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid gap-12 lg:grid-cols-[1fr_260px]">
@@ -119,25 +139,34 @@ const ToolLandingPage = () => {
               </section>
             )}
 
-            {/* Signup CTA mid-page */}
-            <div className="my-10 rounded-xl border border-[#dbe1d8] bg-[#ecfdf5] p-6">
-              <h3 className="text-lg font-black text-[#0f172a]">{tool.ctaHeading}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-[#475569]">{tool.ctaBody}</p>
-              <div className="mt-4 flex flex-wrap gap-3">
-                <Link
-                  to="/signup"
-                  className="inline-flex items-center gap-2 rounded-lg bg-[#0f766e] px-5 py-2.5 text-sm font-bold text-white hover:bg-[#115e59]"
-                >
-                  Create free account <ArrowRight className="h-4 w-4" />
+            {isPublicSalary ? (
+              <div className="my-10 rounded-xl border border-[#dbe1d8] bg-[#ecfdf5] p-6">
+                <h3 className="text-lg font-black text-[#0f172a]">Plan your first month in Frankfurt</h3>
+                <p className="mt-2 text-sm leading-relaxed text-[#475569]">Once you have a take-home estimate, use the free newcomer checklist to plan housing, registration, insurance and banking. An account is only needed if you want to save checklist progress across devices.</p>
+                <Link to="/frankfurt-first-30-days-checklist" className="mt-4 inline-flex min-h-11 items-center gap-2 rounded-lg bg-[#0f766e] px-5 py-2.5 text-sm font-bold text-white hover:bg-[#115e59]">
+                  Open free checklist <ArrowRight className="h-4 w-4" />
                 </Link>
-	                <Link
-	                  to={isAuthenticated ? `/tools#${tool.toolId}` : '/login'}
-	                  className="inline-flex items-center gap-2 rounded-lg border border-[#0f766e] px-5 py-2.5 text-sm font-bold text-[#0f766e] hover:bg-[#f0fdf4]"
-	                >
-	                  {isAuthenticated ? 'Open tool' : 'Log in to use tool'}
-	                </Link>
               </div>
-            </div>
+            ) : (
+              <div className="my-10 rounded-xl border border-[#dbe1d8] bg-[#ecfdf5] p-6">
+                <h3 className="text-lg font-black text-[#0f172a]">{tool.ctaHeading}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-[#475569]">{tool.ctaBody}</p>
+                <div className="mt-4 flex flex-wrap gap-3">
+                  <Link
+                    to="/signup"
+                    className="inline-flex items-center gap-2 rounded-lg bg-[#0f766e] px-5 py-2.5 text-sm font-bold text-white hover:bg-[#115e59]"
+                  >
+                    Create free account <ArrowRight className="h-4 w-4" />
+                  </Link>
+                   <Link
+                     to={isAuthenticated ? `/tools#${tool.toolId}` : '/login'}
+                     className="inline-flex items-center gap-2 rounded-lg border border-[#0f766e] px-5 py-2.5 text-sm font-bold text-[#0f766e] hover:bg-[#f0fdf4]"
+                   >
+                     {isAuthenticated ? 'Open tool' : 'Log in to use tool'}
+                   </Link>
+                </div>
+              </div>
+            )}
 
             {/* FAQ section */}
             {tool.faqs?.length > 0 && (
@@ -160,26 +189,33 @@ const ToolLandingPage = () => {
 
           {/* ── Sidebar ──────────────────────────────────────────────────── */}
           <aside className="space-y-5">
-            {/* Use the tool */}
-            <div className="rounded-xl bg-[#0c2622] p-6 text-white">
-              <span className="text-3xl" aria-hidden="true">{tool.icon}</span>
-              <h3 className="mt-3 text-lg font-black">Try it now</h3>
-	              <p className="mt-2 text-sm text-[#94a3b8]">
-	                Free with an account. Sensitive inputs stay in your browser.
-	              </p>
-	              <Link
-	                to={isAuthenticated ? `/tools#${tool.toolId}` : '/signup'}
-	                className="mt-4 block rounded-lg bg-[#0f766e] px-4 py-2.5 text-center text-sm font-bold text-white hover:bg-[#0d9488]"
-	              >
-	                {isAuthenticated ? 'Open tool' : 'Create account'}
-	              </Link>
-              <Link
-                to="/signup"
-                className="mt-2 block rounded-lg border border-[#1e3a35] px-4 py-2.5 text-center text-sm font-medium text-[#94a3b8] hover:text-white"
-              >
-                Create free account
-              </Link>
-            </div>
+            {isPublicSalary ? (
+              <div className="rounded-xl bg-[#0c2622] p-6 text-white">
+                <h3 className="text-lg font-black">Calculate privately</h3>
+                <p className="mt-2 text-sm text-[#cbd5e1]">No account or analytics consent is required. Your salary entries and estimated pay stay in this browser.</p>
+                <a href="#tax" className="mt-4 block rounded-lg bg-[#0f766e] px-4 py-2.5 text-center text-sm font-bold text-white hover:bg-[#0d9488]">Back to calculator</a>
+              </div>
+            ) : (
+              <div className="rounded-xl bg-[#0c2622] p-6 text-white">
+                <span className="text-3xl" aria-hidden="true">{tool.icon}</span>
+                <h3 className="mt-3 text-lg font-black">Try it now</h3>
+                 <p className="mt-2 text-sm text-[#94a3b8]">
+                   Free with an account. Sensitive inputs stay in your browser.
+                 </p>
+                 <Link
+                   to={isAuthenticated ? `/tools#${tool.toolId}` : '/signup'}
+                   className="mt-4 block rounded-lg bg-[#0f766e] px-4 py-2.5 text-center text-sm font-bold text-white hover:bg-[#0d9488]"
+                 >
+                   {isAuthenticated ? 'Open tool' : 'Create account'}
+                 </Link>
+                <Link
+                  to="/signup"
+                  className="mt-2 block rounded-lg border border-[#1e3a35] px-4 py-2.5 text-center text-sm font-medium text-[#94a3b8] hover:text-white"
+                >
+                  Create free account
+                </Link>
+              </div>
+            )}
 
             {/* Related directory */}
             {tool.relatedDirectory && (

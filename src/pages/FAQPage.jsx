@@ -7,17 +7,17 @@ const faqs = [
 	  {
 	    question: 'Are all tools on your website really free?',
 	    answer:
-	      'Yes. You can read the guides and download the first-month checklist without an account. Sign in to use the calculators or save checklist progress.',
+	      'Yes. Read the guides, download the first-month checklist and use the salary calculator without an account. Sign in to use the other account tools or save checklist progress.',
 	  },
 	  {
-	    question: 'Do I need an account to use the calculators?',
+	    question: 'Do I need an account to use the salary calculator?',
 	    answer:
-	      'Yes. Calculator access requires a free account. Reading and downloading the first-month checklist does not.',
+	      'No. The 2026 salary calculator works directly in your browser with no account and no optional analytics consent. The currency converter, QR and password generators remain free account tools.',
 	  },
   {
     question: 'How accurate is the German wage tax calculator?',
     answer:
-      'It is an estimate using simplified 2025 assumptions for income tax, social insurance, church tax, and common contribution limits. It is useful for planning, but it is not binding tax, payroll, legal, or financial advice.',
+      'It estimates regular 2026 monthly wages using the Federal Ministry of Finance’s official 2026 payroll specification and employee social insurance rates. It is not a 2027 forecast, a payslip or binding tax advice.',
   },
   {
     question: 'How do you verify service providers?',

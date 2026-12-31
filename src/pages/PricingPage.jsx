@@ -15,6 +15,7 @@ export default function PricingPage() {
               <h2 className="text-xl font-black">No account needed</h2>
               <ul className="ml-5 mt-3 list-disc space-y-2 text-sm text-[#435c55]">
                 <li>Read the newcomer guides.</li>
+                <li><Link className="underline underline-offset-4" to="/tools/german-tax-calculator-frankfurt">Use the 2026 salary calculator.</Link></li>
                 <li>Open or download the First 30 Days checklist.</li>
                 <li>Browse providers in the directory.</li>
               </ul>
@@ -23,7 +24,7 @@ export default function PricingPage() {
               <h2 className="text-xl font-black">Free account needed</h2>
               <ul className="ml-5 mt-3 list-disc space-y-2 text-sm text-[#435c55]">
                 <li>Save checklist progress in your dashboard.</li>
-                <li>Use the account-only calculators and tools.</li>
+                <li>Use the currency converter, QR and password generators.</li>
                 <li>Post questions in the forum.</li>
               </ul>
             </section>

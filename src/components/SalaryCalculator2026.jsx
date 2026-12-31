@@ -63,7 +63,7 @@ const SalaryCalculator2026 = () => {
   ];
 
   return (
-    <section id="tax" aria-labelledby="tax-heading" className="rounded-2xl border border-[#dbe1d8] bg-white p-6 shadow-sm sm:p-8">
+    <section id="tax" aria-labelledby="tax-heading" className="scroll-mt-24 rounded-2xl border border-[#dbe1d8] bg-white p-5 shadow-sm sm:p-8">
       <div className="mb-6 flex items-start gap-3">
         <div className="rounded-xl bg-[#ecfdf5] p-3 text-[#0f766e]">
           <Calculator aria-hidden="true" className="h-5 w-5" />

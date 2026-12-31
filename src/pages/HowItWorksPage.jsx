@@ -27,7 +27,7 @@ const steps = [
   },
   {
     title: 'Use free tools along the way',
-    description: 'Create a free account to estimate your German net salary, convert your relocation budget, generate QR codes, and keep checklist progress available across devices.',
+    description: 'Estimate your 2026 German net salary without an account. Create a free account to convert your relocation budget, generate QR codes and keep checklist progress available across devices.',
     icon: FileText,
   },
 ];

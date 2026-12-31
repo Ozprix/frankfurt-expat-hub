@@ -2,18 +2,19 @@
  * toolLandingPages.js
  * Public SEO content for each tool landing page.
  * These pages explain the tool, show example output, answer FAQs,
- * and CTA into signup — so search users get value before registering.
+ * and offer direct guest access where available.
  */
 
 export const toolLandingPages = [
   {
     slug: 'german-tax-calculator-frankfurt',
     toolId: 'tax',
+    lastmod: '2026-12-31',
     title: '2026 German Gross-to-Net Salary Calculator | Frankfurt Expat Services',
     heading: '2026 German Salary Calculator for Frankfurt Expats',
-    tagline: 'See what a gross salary offer could mean for your monthly budget. Estimate your 2026 take-home pay after wage tax and employee social contributions.',
+    tagline: 'Estimate your monthly take-home pay after 2026 wage tax and employee social contributions. No signup needed.',
     metaDescription:
-      'Estimate German take-home pay in 2026 for a regular employee with statutory health insurance. Includes wage tax, solidarity surcharge and social contributions.',
+      'Free German gross-to-net salary calculator for 2026. Estimate wage tax and employee social contributions in your browser. No account needed.',
     icon: '🧮',
     questions: [
       {
@@ -40,11 +41,9 @@ export const toolLandingPages = [
       },
       {
         question: 'Do I have to share or save my salary?',
-        answer: 'No. You need a free account to open the tools, but the salary calculation runs in your browser. The calculator does not save or send what you enter.',
+        answer: 'No. You can use the salary calculator without signing in or accepting optional analytics. The calculation runs in your browser and does not save or send what you enter.',
       },
     ],
-    ctaHeading: 'Estimate your monthly take-home pay',
-    ctaBody: 'Create a free account to use the 2026 calculator and the other relocation tools.',
     relatedDirectory: { label: 'Find a tax advisor', path: '/directory/tax-advisors-frankfurt' },
     relatedBlog: [
       { label: 'German tax class basics for expats', slug: 'german-tax-class-frankfurt-expats' },
@@ -137,7 +136,7 @@ export const toolLandingPages = [
       },
     ],
     ctaHeading: 'More free tools for Frankfurt expats',
-	    ctaBody: 'Create a free account to try the German salary calculator, currency converter, QR generator, and checklist tools.',
+	    ctaBody: 'Try the salary calculator without an account. Create a free account for the currency converter, QR generator, password generator and saved checklist progress.',
     relatedDirectory: null,
     relatedBlog: [],
   },
@@ -172,7 +171,7 @@ export const toolLandingPages = [
       },
     ],
 	    ctaHeading: 'All expat tools with a free account',
-	    ctaBody: 'The salary calculator, currency converter, QR generator, and password generator are free after signup.',
+	    ctaBody: 'The salary calculator is available without an account; the currency converter, QR generator and password generator are free after signup.',
     relatedDirectory: null,
     relatedBlog: [],
   },

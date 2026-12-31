@@ -49,7 +49,8 @@ const corePages = [
   {
     path: '/tools',
     title: 'Free Frankfurt Expat Tools',
-    description: 'Free account tools for Frankfurt newcomers: tax calculator, currency converter, QR code generator, password generator, and checklist access.',
+    description: 'Free 2026 salary calculator and first-month checklist without an account; other tools and saved progress with a free account.',
+    lastmod: '2026-12-31',
     changefreq: 'monthly',
     priority: '0.8',
   },
@@ -174,6 +175,7 @@ function getPublicPages() {
     path: `/tools/${tool.slug}`,
     title: tool.heading || tool.title,
     description: tool.metaDescription || tool.tagline,
+    ...(tool.lastmod ? { lastmod: tool.lastmod } : {}),
     changefreq: 'monthly',
     priority: tool.toolId === 'tax' ? '0.9' : '0.7',
   }));
@@ -217,7 +219,7 @@ function writeLlmsTxt(pages) {
   const content = [
     '# Frankfurt Expat Services',
     '',
-    'Frankfurt Expat Services helps international residents settle in Frankfurt with practical guides, free account tools, a curated provider directory, official job links, and public discussions. Commercial offers are clearly labelled when available.',
+    'Frankfurt Expat Services helps international residents settle in Frankfurt with practical guides, free public and account tools, a curated provider directory, official job links, and public discussions. Commercial offers are clearly labelled when available.',
     '',
     ...priorityGroups.flatMap((group) => [
       `## ${group.heading}`,

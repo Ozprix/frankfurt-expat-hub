@@ -422,53 +422,63 @@ const tools = [
 
 const ToolSignupGate = () => (
   <div className="bg-[#f3f4ef] px-4 py-16 text-[#0f172a] sm:px-6 lg:px-8">
-    <div className="mx-auto grid max-w-7xl gap-6 lg:grid-cols-[1.05fr_0.95fr] lg:items-start">
-      <section className="rounded-2xl border border-[#dbe1d8] bg-white p-8 shadow-sm sm:p-10">
-        <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-[#ecfdf5] text-[#0f766e]">
-          <Lock className="h-6 w-6" />
-        </div>
-        <p className="mt-5 text-xs font-black uppercase tracking-[0.2em] text-[#0f766e]">Free Account Required</p>
-        <h1 className="mt-3 max-w-3xl text-4xl font-black leading-tight sm:text-5xl">
-          Create a free account to use the relocation tools.
-        </h1>
-        <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[#475569]">
-          The tools stay free, but access now requires signup. This helps us understand real demand,
-          improve the toolkit, and build the audience before introducing newsletters or paid placements.
-        </p>
-        <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-          <Link
-            to="/signup"
-            className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#0f766e] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#115e59]"
-          >
-            <UserPlus className="h-4 w-4" />
-            Create Free Account
-          </Link>
-          <Link
-            to="/login"
-            className="inline-flex items-center justify-center rounded-lg border border-[#dbe1d8] bg-white px-5 py-3 text-sm font-bold text-[#0f172a] transition hover:bg-[#f8faf8]"
-          >
-            Log In
-          </Link>
-        </div>
+    <div className="mx-auto max-w-7xl">
+      <h1 className="text-4xl font-black leading-tight sm:text-5xl">Free Frankfurt expat tools</h1>
+      <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#475569]">Start with the public salary calculator and first-month checklist. Sign in only when you need the other tools or want to save checklist progress.</p>
+      <section id="tax" className="mt-6 scroll-mt-24 rounded-2xl border border-[#a8c9bd] bg-white p-6 shadow-sm sm:p-8">
+        <p className="text-xs font-black uppercase tracking-wide text-[#0f766e]">Free · No account needed</p>
+        <h2 className="mt-2 text-2xl font-black">2026 German salary calculator</h2>
+        <p className="mt-2 max-w-2xl text-sm leading-relaxed text-[#475569]">Estimate regular monthly take-home pay privately in your browser using the 2026 payroll rules.</p>
+        <Link to="/tools/german-tax-calculator-frankfurt" className="mt-4 inline-flex min-h-11 items-center gap-2 rounded-lg bg-[#0f766e] px-5 py-3 text-sm font-bold text-white hover:bg-[#115e59]">Open salary calculator</Link>
+        <Link to="/frankfurt-first-30-days-checklist" className="mt-3 block text-sm font-bold text-[#0f766e] underline underline-offset-4">Open free First 30 Days checklist</Link>
       </section>
+      <div className="mt-6 grid gap-6 lg:grid-cols-[1.05fr_0.95fr] lg:items-start">
+        <section className="rounded-2xl border border-[#dbe1d8] bg-white p-8 shadow-sm sm:p-10">
+          <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-[#ecfdf5] text-[#0f766e]">
+            <Lock className="h-6 w-6" />
+          </div>
+          <p className="mt-5 text-xs font-black uppercase tracking-[0.2em] text-[#0f766e]">Free Account Required</p>
+          <h2 className="mt-3 max-w-3xl text-2xl font-black leading-tight sm:text-3xl">
+            Unlock the account tools.
+          </h2>
+          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[#475569]">
+            Create an account to use the currency converter, QR-code generator, password generator, and save your checklist progress across devices.
+          </p>
+          <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+            <Link
+              to="/signup"
+              className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#0f766e] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#115e59]"
+            >
+              <UserPlus className="h-4 w-4" />
+              Create Free Account
+            </Link>
+            <Link
+              to="/login"
+              className="inline-flex items-center justify-center rounded-lg border border-[#dbe1d8] bg-white px-5 py-3 text-sm font-bold text-[#0f172a] transition hover:bg-[#f8faf8]"
+            >
+              Log In
+            </Link>
+          </div>
+        </section>
 
-      <aside className="rounded-2xl border border-[#dbe1d8] bg-white p-6 shadow-sm">
-        <p className="text-sm font-black text-[#0f172a]">Included free tools</p>
-        <div className="mt-4 grid gap-3 sm:grid-cols-2">
-          {tools.map(({ id, icon: Icon, label, color }) => (
-            <div key={id} className="rounded-lg border border-[#e2e8f0] bg-[#fafaf7] p-4">
-              <span className={`mb-3 inline-flex rounded-md p-2 ${color}`}>
-                <Icon className="h-4 w-4" />
-              </span>
-              <p className="text-sm font-bold text-[#0f172a]">{label}</p>
-            </div>
-          ))}
-        </div>
-        <p className="mt-4 text-xs leading-relaxed text-[#64748b]">
-          Newsletter signup will come later as an explicit opt-in. Creating an account does not automatically
-          subscribe visitors to marketing emails.
-        </p>
-      </aside>
+        <aside className="rounded-2xl border border-[#dbe1d8] bg-white p-6 shadow-sm">
+          <p className="text-sm font-black text-[#0f172a]">Included with a free account</p>
+          <div className="mt-4 grid gap-3 sm:grid-cols-2">
+            {tools.filter(({ id }) => id !== 'tax').map(({ id, icon: Icon, label, color }) => (
+              <div key={id} className="rounded-lg border border-[#e2e8f0] bg-[#fafaf7] p-4">
+                <span className={`mb-3 inline-flex rounded-md p-2 ${color}`}>
+                  <Icon className="h-4 w-4" />
+                </span>
+                <p className="text-sm font-bold text-[#0f172a]">{label}</p>
+              </div>
+            ))}
+          </div>
+          <p className="mt-4 text-xs leading-relaxed text-[#64748b]">
+            Newsletter signup will come later as an explicit opt-in. Creating an account does not automatically
+            subscribe visitors to marketing emails.
+          </p>
+        </aside>
+      </div>
     </div>
   </div>
 );
@@ -489,7 +499,7 @@ const ToolsPage = () => {
       <>
       <SEOHead
 	        title="Free Frankfurt Expat Tools | Frankfurt Expat Services"
-	        description="Free account tools for Frankfurt expats: 2026 German gross-to-net salary calculator, live EUR currency converter, QR code generator, secure password generator, and relocation checklist."
+	        description="Free 2026 German salary calculator and newcomer checklist without an account; currency conversion, QR codes, secure passwords, and saved progress with a free account."
 	        canonical="/tools"
 	      />
         <ToolSignupGate />
@@ -501,7 +511,7 @@ const ToolsPage = () => {
     <>
       <SEOHead
 	        title="Free Frankfurt Expat Tools | Frankfurt Expat Services"
-	        description="Free account tools for Frankfurt expats: 2026 German gross-to-net salary calculator, live EUR currency converter, QR code generator, secure password generator, and relocation checklist."
+	        description="Free 2026 German salary calculator and newcomer checklist without an account; currency conversion, QR codes, secure passwords, and saved progress with a free account."
 	        canonical="/tools"
       >
         <script type="application/ld+json">{JSON.stringify(schemaSoftwareApp())}</script>
@@ -517,8 +527,8 @@ const ToolsPage = () => {
               5 free tools for your Frankfurt move.
             </h1>
 	            <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#475569]">
-	              Use free account helpers for checklist tracking, salary planning, currency conversion, QR codes,
-	              and secure passwords. Checklist progress is saved to your account; sensitive calculator inputs and
+	              Use free tools for checklist tracking, salary planning, currency conversion, QR codes,
+	              and secure passwords. Your salary calculator also works without an account. Checklist progress is saved to your account; sensitive calculator inputs and
 	              generated passwords stay in this browser.
 	            </p>
             <div className="mt-5 flex w-fit items-center gap-2 rounded-xl border border-[#dbe1d8] bg-white px-5 py-3 text-sm text-[#475569] shadow-sm">
