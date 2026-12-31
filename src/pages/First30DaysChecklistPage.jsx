@@ -12,6 +12,7 @@ import { trackConversionEvent } from '@/utils/conversionTracking';
 import { supabaseClient } from '@/config/supabaseClient';
 import InlinePartnerCallout from '@/components/InlinePartnerCallout';
 import { findChecklistPartnerSlug } from '@/utils/partnerReferrals';
+import RentalKitCallout from '@/components/RentalKitCallout';
 
 const ChecklistItem = ({ item, index, partner }) => (
   <article className="rounded-xl border border-[#dbe1d8] bg-white p-5 shadow-sm">
@@ -249,6 +250,12 @@ const First30DaysChecklistPage = () => {
               <li><Link to="/blog/frankfurt-renter-packet-checklist-newcomers" className="underline underline-offset-4">Rental application checklist and German viewing message</Link></li>
               <li><Link to="/blog/anmeldung-frankfurt-checklist" className="underline underline-offset-4">What to bring for Frankfurt Anmeldung</Link></li>
               <li><Link to="/directory/housing-relocation-frankfurt" className="underline underline-offset-4">Find English-speaking housing help</Link></li>
+            </ul>
+            <div className="mt-5 max-w-2xl"><RentalKitCallout /></div>
+            <ul className="mt-5 flex flex-wrap gap-x-6 gap-y-3 text-sm font-bold text-[#0f675b]">
+              <li><Link to="/blog/frankfurt-mietspiegel-rent-index-english" className="underline underline-offset-4">Check comparable rent in Frankfurt</Link></li>
+              <li><Link to="/blog/apartment-handover-checklist-germany-frankfurt" className="underline underline-offset-4">Prepare for key handover</Link></li>
+              <li><Link to="/blog/register-electricity-moving-in-frankfurt" className="underline underline-offset-4">Arrange electricity for your new home</Link></li>
             </ul>
           </div>
         </section>

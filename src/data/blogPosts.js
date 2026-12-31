@@ -1,4 +1,7 @@
+import { q1HousingGuides } from './q1HousingGuides.js';
+
 export const blogPosts = [
+  ...q1HousingGuides,
   {
     slug: 'household-contents-insurance-hausrat-germany-expats',
     title: 'Home contents insurance in Germany (Hausrat): renter’s guide',
@@ -414,6 +417,7 @@ export const blogPosts = [
       },
     ],
     links: [
+      { label: 'Register household electricity', href: '/blog/register-electricity-moving-in-frankfurt' },
       { label: 'What happens after Anmeldung', href: '/blog/after-anmeldung-what-happens' },
       { label: 'Frankfurt apartment search: your first month', href: '/blog/frankfurt-apartment-search-first-month' },
       { label: 'Ask the community forum', href: '/forum' },
@@ -456,6 +460,7 @@ export const blogPosts = [
       },
     ],
     links: [
+      { label: 'Arrange electricity for your new flat', href: '/blog/register-electricity-moving-in-frankfurt' },
       { label: 'Anmeldung in Frankfurt checklist', href: '/blog/anmeldung-frankfurt-checklist' },
       { label: 'What happens after Anmeldung', href: '/blog/after-anmeldung-what-happens' },
       { label: 'First 30 days checklist', href: '/frankfurt-first-30-days-checklist' },
@@ -1474,6 +1479,7 @@ Vielen Dank und freundliche Grüße
       },
     ],
     links: [
+      { label: 'What to check when you receive the keys', href: '/blog/apartment-handover-checklist-germany-frankfurt' },
       { label: 'German data protection authorities: rental application guidance', href: 'https://www.datenschutzkonferenz-online.de/media/oh/OH_Einholung_von_Selbstauskuenften_Mietinteressenten_V2.pdf' },
 
       { label: 'Renter packet checklist', href: '/blog/frankfurt-renter-packet-checklist-newcomers' },
@@ -1823,6 +1829,8 @@ Vielen Dank und freundliche Grüße
       },
     ],
     links: [
+      { label: 'Apartment handover: printable bilingual record', href: '/blog/apartment-handover-checklist-germany-frankfurt' },
+      { label: 'Check Frankfurt’s official rent index', href: '/blog/frankfurt-mietspiegel-rent-index-english' },
       { label: 'Finding an apartment in Frankfurt', href: '/blog/frankfurt-apartment-search-first-month' },
       { label: 'Apartment viewing checklist', href: '/blog/frankfurt-apartment-viewing-checklist' },
       { label: 'Broadcasting fee (Rundfunkbeitrag)', href: '/blog/rundfunkbeitrag-german-broadcasting-fee-expats' },

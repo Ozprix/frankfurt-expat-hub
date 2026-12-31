@@ -2,6 +2,7 @@ import React from 'react';
 import SEOHead from '@/components/SEOHead';
 import { AlertTriangle, CheckCircle, ExternalLink, Home, MapPin, Search } from '@/lib/icons';
 import LeadCaptureForm from '@/components/LeadCaptureForm';
+import RentalKitCallout from '@/components/RentalKitCallout';
 
 const searchPortals = [
   {
@@ -96,6 +97,7 @@ const ApartmentFinderPage = () => {
             <p className="mt-5">
               <a href="/blog/anmeldung-temporary-housing-frankfurt" className="text-sm font-bold text-[#0f675b] underline underline-offset-4">Booking temporary housing? Check Anmeldung before you pay.</a>
             </p>
+            <div className="mt-6 max-w-2xl"><RentalKitCallout /></div>
           </div>
         </section>
 
@@ -183,11 +185,7 @@ const ApartmentFinderPage = () => {
                   </li>
                 ))}
               </ul>
-              <div className="mt-6 border-t border-[#dbe1d8] pt-5">
-                <h3 className="font-bold">Ready to request a viewing?</h3>
-                <p className="mt-2 text-sm text-[#475569]">Try a German message and compare two flats by rent, bills and travel. The free sample is part of the paid Ozprix Studios rental kit.</p>
-                <a className="mt-3 inline-block font-semibold text-[#0f766e] underline" href="/germany-rental-application-kit/">Try the free rental tools</a>
-              </div>
+
             </div>
 
             <LeadCaptureForm

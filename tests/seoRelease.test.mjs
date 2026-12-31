@@ -5,10 +5,10 @@ import { blogPosts } from '../src/data/blogPosts.js';
 import { providerSlug } from '../src/utils/providerSlug.js';
 const read = path => readFile(new URL('../' + path, import.meta.url), 'utf8');
 const slugs = new Set(blogPosts.map(p => p.slug));
-test('all 16 homepage guide links resolve to published local guide slugs', async () => {
+test('all 19 homepage guide links resolve to published local guide slugs', async () => {
   const home = await read('src/pages/HomePage.jsx');
   const links = [...home.matchAll(/\['[^']+', '([^']+)'\]/g)].map(m=>m[1]);
-  assert.equal(links.length, 16);
+  assert.equal(links.length, 19);
   for (const slug of links) assert.ok(slugs.has(slug), slug);
 });
 test('legacy Answers redirect only exact known paths to accessible destinations', async () => {

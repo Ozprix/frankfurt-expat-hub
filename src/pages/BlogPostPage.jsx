@@ -10,6 +10,8 @@ import { supabaseClient } from '@/config/supabaseClient';
 import PartnerOffersSection from '@/components/PartnerOffersSection';
 import { findPartnerSlugsForPost } from '@/utils/partnerReferrals';
 import { getDirectoryCtaForPost } from '@/utils/directoryGuideCtas';
+import RentalKitCallout from '@/components/RentalKitCallout';
+import { isNativeRentalKitLink, rentalKitVariantForGuide } from '@/utils/rentalKitLinks';
 
 /* ── Related posts: same-category first, up to 4 total ──────────────────── */
 const getRelatedPosts = (post, allPosts, count = 4) => {
@@ -104,6 +106,9 @@ const BlogPostPage = () => {
   const relatedPosts = getRelatedPosts(post, allPosts);
   const isChecklist = CHECKLIST_SLUGS.has(post.slug);
   const directoryCta = getDirectoryCtaForPost(post);
+  const rentalKitVariant = rentalKitVariantForGuide(post.slug);
+  const socialImage = post.ogImage ? new URL(post.ogImage, 'https://frankfurtexpatservices.com').href : post.imageUrl;
+  const compactHousing = Boolean(rentalKitVariant || post.imageUrl?.startsWith('/guides/'));
   // ponytail: keyword match; swap for an explicit post.advisorCta flag if it misfires
   const showAdvisorCta = /rente|pension|retirement|insurance/i.test(`${post.category} ${post.title}`);
   const advisorMailto = `mailto:hello@frankfurtexpatservices.com?subject=${encodeURIComponent(`Intro call request: ${post.title}`)}`;
@@ -116,7 +121,7 @@ const BlogPostPage = () => {
         description={post.description}
         canonical={`/blog/${post.slug}`}
         ogType="article"
-        ogImage={post.imageUrl}
+        ogImage={socialImage}
       >
         <script type="application/ld+json">
           {JSON.stringify(schemaArticle({
@@ -125,7 +130,7 @@ const BlogPostPage = () => {
             slug: post.slug,
             datePublished: post.date,
             dateModified: post.updatedAt,
-            image: post.imageUrl,
+            image: socialImage,
           }))}
         </script>
         {isChecklist && (
@@ -145,14 +150,14 @@ const BlogPostPage = () => {
 
       <main className="bg-[#f3f4ef] text-[#0f172a]">
         <article>
-          <section className="px-4 py-12 sm:px-6 lg:px-8">
+          <section className={compactHousing ? "px-4 py-8 sm:px-6 sm:py-12 lg:px-8" : "px-4 py-12 sm:px-6 lg:px-8"}>
             <div className="mx-auto max-w-4xl">
               <Link to="/blog" className="inline-flex items-center gap-2 text-sm font-bold text-[#0f766e]">
                 <ArrowLeft className="h-4 w-4" />
                 Guides
               </Link>
-              <p className="mt-8 text-xs font-black uppercase tracking-[0.2em] text-[#0f766e]">{post.category}</p>
-              <h1 className="mt-3 text-4xl font-black leading-tight text-[#0f172a] sm:text-5xl">{post.title}</h1>
+              <p className={compactHousing ? "mt-5 text-xs font-black uppercase tracking-[0.2em] text-[#0f766e] sm:mt-8" : "mt-8 text-xs font-black uppercase tracking-[0.2em] text-[#0f766e]"}>{post.category}</p>
+              <h1 className={compactHousing ? "mt-3 text-3xl font-black leading-tight text-[#0f172a] sm:text-5xl" : "mt-3 text-4xl font-black leading-tight text-[#0f172a] sm:text-5xl"}>{post.title}</h1>
               <div className="mt-5 flex flex-wrap items-center gap-4 text-sm font-semibold text-[#64748b]">
                 <span className="flex items-center gap-1.5">
                   <CalendarDays className="h-4 w-4" />
@@ -166,16 +171,27 @@ const BlogPostPage = () => {
             </div>
           </section>
 
-          <img src={post.imageUrl} alt={post.imageAlt} className="h-[420px] w-full object-cover" />
+          <img src={post.imageUrl} alt={post.imageAlt} className={post.imageUrl?.startsWith('/guides/') ? "h-auto max-h-[420px] w-full bg-[#eaf0e7] object-contain" : rentalKitVariant ? "h-[220px] w-full object-cover sm:h-[420px]" : "h-[420px] w-full object-cover"} />
 
-          <section className="px-4 py-14 sm:px-6 lg:px-8">
+          <section className={compactHousing ? "px-4 py-8 sm:px-6 sm:py-14 lg:px-8" : "px-4 py-14 sm:px-6 lg:px-8"}>
             <div className="mx-auto max-w-3xl space-y-9">
               <p className="text-xl font-semibold leading-relaxed text-[#334155]">{post.description}</p>
-              {post.sections.map((section) => (
-                <section key={section.heading}>
-                  <h2 className="text-2xl font-black text-[#0f172a]">{section.heading}</h2>
-                  <p className="mt-3 whitespace-pre-line text-base leading-8 text-[#475569]">{section.body}</p>
-                </section>
+              {post.sections.map((section, index) => (
+                <React.Fragment key={section.heading}>
+                  <section>
+                    <h2 className="text-2xl font-black text-[#0f172a]">{section.heading}</h2>
+                    <p className="mt-3 whitespace-pre-line text-base leading-8 text-[#475569]">{section.body}</p>
+                  </section>
+                  {index === 0 && rentalKitVariant && <RentalKitCallout variant={rentalKitVariant} />}
+                  {index === 0 && post.download?.href === '/guides/apartment-handover-checklist.pdf' && (
+                    <aside aria-label="Free printable handover record" className="rounded-2xl border border-[#a8c9bd] bg-[#edf6f1] p-5 sm:p-6">
+                      <p className="text-xs font-black uppercase tracking-[0.14em] text-[#0f675b]">Free printable · English and German</p>
+                      <h2 className="mt-2 text-xl font-black text-[#163d35]">Take a blank record to the key handover</h2>
+                      <p className="mt-2 text-sm leading-relaxed text-[#435c55]">Two A4 pages for room condition, meter readings, keys and agreed repairs. Print it and fill it in privately; no account or upload needed.</p>
+                      <a href={post.download.href} download className="mt-3 inline-flex min-h-11 items-center gap-2 text-sm font-bold text-[#0f675b] underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">{post.download.label}<ArrowRight aria-hidden="true" className="h-4 w-4 shrink-0" /></a>
+                    </aside>
+                  )}
+                </React.Fragment>
               ))}
 
               {post.links && post.links.length > 0 && (
@@ -186,7 +202,7 @@ const BlogPostPage = () => {
                       const linkClass = 'inline-flex items-center justify-between gap-3 rounded-lg border border-[#e2e8f0] px-4 py-3 text-sm font-bold text-[#0f766e] transition hover:border-[#99f6e4] hover:bg-[#ecfdf5]';
                       const content = <>{link.label}<ArrowRight aria-hidden="true" className="h-4 w-4" /></>;
                       const key = `${link.href}-${link.label}`;
-                      if (/^https?:\/\//i.test(link.href)) {
+                      if (/^https?:\/\//i.test(link.href) || isNativeRentalKitLink(link.href)) {
                         return <a key={key} href={link.href} className={linkClass}>{content}</a>;
                       }
                       return <Link key={key} to={link.href} className={linkClass}>{content}</Link>;

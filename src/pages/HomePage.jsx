@@ -4,6 +4,7 @@ import SEOHead from '@/components/SEOHead';
 import LeadCaptureForm from '@/components/LeadCaptureForm';
 import { ArrowRight, FileCheck, Home } from '@/lib/icons';
 import { schemaOrganization, schemaWebSite } from '@/utils/structuredData';
+import { RENTAL_KIT_PATH } from '@/utils/rentalKitLinks';
 
 const checklistPath = '/frankfurt-first-30-days-checklist';
 const essentials = [
@@ -35,6 +36,9 @@ const guideGroups = [
       ['Rental application checklist', 'frankfurt-renter-packet-checklist-newcomers'],
       ['Warm rent vs cold rent', 'warm-rent-cold-rent-germany'],
       ['Avoiding rental scams', 'avoiding-rental-scams-frankfurt'],
+      ['Frankfurt rent index in English', 'frankfurt-mietspiegel-rent-index-english'],
+      ['Apartment handover checklist', 'apartment-handover-checklist-germany-frankfurt'],
+      ['Electricity setup when moving in', 'register-electricity-moving-in-frankfurt'],
     ],
   },
   {
@@ -97,6 +101,7 @@ export default function HomePage() {
                 <Link to="/directory" className={secondary}>Find English-speaking help</Link>
               </div>
               <p className="mt-3 text-sm text-[#435c55]">No account needed to read or download the checklist.</p>
+              <p className="mt-2 text-sm text-[#435c55]">Already searching for a flat? <a href={RENTAL_KIT_PATH} className="inline-flex min-h-11 items-center font-bold text-[#0f675b] underline underline-offset-4">Try the free rental tools</a>.</p>
             </div>
 
             <aside className="rounded-3xl bg-[#163d35] p-6 text-white sm:p-8" aria-label="Where to begin">
